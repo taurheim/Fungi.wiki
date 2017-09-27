@@ -5,7 +5,7 @@ Imprisoned and awaiting harvestation, one human will flee for their hair. Morall
 # Defining Features
 
 - Two-player, highly asymmetric co-op gameplay
-- One player plays as the human prisoner, navigating through a 3D level with a first-person view, while the other plays as the alien, directing them from a terminal presented as a 2D view including a map
+- One player navigates through a 3D level with a first-person view, while the other player directs them from a 2D view which includes a map
 - A continuous story which unfolds throughout the game
 - High pressure, challenging gameplay which tests the player’s attention to detail and short term memory
 - Stealth elements such as sneaking around, hiding from guards, tricking aliens through non-linear narrative events
