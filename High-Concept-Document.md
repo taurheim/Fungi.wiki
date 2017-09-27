@@ -1,6 +1,6 @@
 # High Concept
 
-Imprisoned and awaiting harvestation, one human will flee for their hair. Morally opposed to the mass harvesting of human hair, one alien activist will try to help their favourite human escape. Bald and desperate for luscious hair, alien harvesters will do anything to protect their resources. _GAME NAME HERE_ is a story of humans and aliens, harvesters and activists, and the struggle for the most precious resource in the known universe.
+Imprisoned and awaiting harvestation, one human will flee for their hair. Morally opposed to the mass harvesting of human hair, one alien activist will try to help their favourite human escape. Bald and desperate for luscious hair, alien harvesters will do anything to protect their resources. Follicle Abduction is a story of humans and aliens, harvesters and activists, and the struggle for the most precious resource in the known universe.
 
 # Defining Features
 
@@ -21,15 +21,15 @@ Imprisoned and awaiting harvestation, one human will flee for their hair. Morall
 
 # Genre
 
-_GAME NAME HERE_ is an adventure/puzzle game. It presents an exciting world for the players to discover and explore, unlocking new areas by completing puzzles, and learning more about game-universe as they go, similar to other adventure/puzzle games like Portal 2 and The Legend of Zelda franchise.
+Follicle Abduction is an adventure/puzzle game. It presents an exciting world for the players to discover and explore, unlocking new areas by completing puzzles, and learning more about game-universe as they go, similar to other adventure/puzzle games like Portal 2 and The Legend of Zelda franchise.
 
 # Target Market
 
-_GAME NAME HERE_ is designed to appeal to new and experienced gamers alike. The gameplay is not overly technical and presents mechanics in an easy to understand way, rewarding players for their performance. More experienced players will find _GAME NAME HERE_’s mechanics rewarding and difficult to master, and may find an extra challenge in the unique asymmetric gameplay. Due to being very accessible to all levels of experience with games, _GAME NAME HERE_ provides an enjoyable experience that gamers can share with their less experienced friends. The silly, lighthearted story along with the bright, cartoonish style is welcoming to children (ages 12 and up) and adults alike. A subset of our target market includes people with an interest in science fiction themes- although anyone can enjoy alien stories, this group may get the most kick out of it, and there will be some poking at sci-fi tropes along the way. 
+Follicle Abduction is designed to appeal to new and experienced gamers alike. The gameplay is not overly technical and presents mechanics in an easy to understand way, rewarding players for their performance. More experienced players will find Follicle Abduction’s mechanics rewarding and difficult to master, and may find an extra challenge in the unique asymmetric gameplay. Due to being very accessible to all levels of experience with games, Follicle Abduction provides an enjoyable experience that gamers can share with their less experienced friends. The silly, lighthearted story along with the bright, cartoonish style is welcoming to children (ages 12 and up) and adults alike. A subset of our target market includes people with an interest in science fiction themes- although anyone can enjoy alien stories, this group may get the most kick out of it, and there will be some poking at sci-fi tropes along the way. 
 
 # The Game World 
 
-The story of a _GAME NAME HERE_ takes place in the near future. It has been discovered that the human race has been planted on Earth by the aliens a very long time ago. We are meant to populate the Earth and then be harvested by the aliens. Not to be slaves, but for our hair. Like humans, aliens are social beings, and treat human hair a luxury item since they are bald. 
+The story of a Follicle Abduction takes place in the near future. It has been discovered that the human race has been planted on Earth by the aliens a very long time ago. We are meant to populate the Earth and then be harvested by the aliens. Not to be slaves, but for our hair. Like humans, aliens are social beings, and treat human hair a luxury item since they are bald. 
 
 Our protagonist finds himself on an alien ship as he has been captured by the aliens. While in line to get his luscious hair harvested by the alien barber, he captures the attention of a female alien guard. As it turns out, the guard is an alien activist who believes in free range hair. Taking pity on the poor human, the guard decides to assist the human in his escape so that he may roam free. 
 
@@ -39,11 +39,11 @@ as they must coordinate to sneak by loyal guards, solve intricate puzzles, and e
 
 # Player Motivations
 
-Players of _GAME NAME HERE_ will find many reasons to play. As a game primarily focused around a fun and engaging co-op experience, the primary motivation will be to share a fast-paced and challenging game as the alien and human. In addition to the co-op experience, players with an interest in story will enjoy the exploration and completion of the game’s levels to uncover more details about the game world. Finally, duos with a more “hardcore” mentality will find challenges in the game that push them to explore and master the game mechanics as a pair, improving their communication and coordination as they do so.
+Players of Follicle Abduction will find many reasons to play. As a game primarily focused around a fun and engaging co-op experience, the primary motivation will be to share a fast-paced and challenging game as the alien and human. In addition to the co-op experience, players with an interest in story will enjoy the exploration and completion of the game’s levels to uncover more details about the game world. Finally, duos with a more “hardcore” mentality will find challenges in the game that push them to explore and master the game mechanics as a pair, improving their communication and coordination as they do so.
 
 # Graphic, Sound, and Music Style
 
-The look and feel of _GAME NAME HERE_ is integral to providing the experience we envision for our players. The visual and audio style should reflect the silliness of the game story. For this reason, we envision a colourful and cartoonish vibe for the game, which can be achieved in 3D using simple, low-poly models with minimal textures and toon-shading. Some examples of inspirational graphics are below:
+The look and feel of Follicle Abduction is integral to providing the experience we envision for our players. The visual and audio style should reflect the silliness of the game story. For this reason, we envision a colourful and cartoonish vibe for the game, which can be achieved in 3D using simple, low-poly models with minimal textures and toon-shading. Some examples of inspirational graphics are below:
 
 
 | Necropolis       | The Legend of Zelda: Wind Waker | Caffeine |
@@ -87,21 +87,21 @@ The players should experience a shift in experience as they move from one level 
 
 ### Keep Talking and Nobody Explodes
 
-One of the pivotal mechanics to our game is that of asymmetric gameplay between the alien and the human. “Keep talking and nobody explodes” is a game that revolves around a central mechanic of each player only having a part of the information needed to complete challenges, forcing them to communicate and work together to win. _GAME NAME HERE_ takes inspiration from the cooperative nature of “Keep talking and nobody explodes”, testing player’s abilities to communicate efficiently and effectively. The puzzles in “Keep talking and nobody explodes” often involve difficult to explain concepts such as similar sounding words (uh huh vs. uh uh) as well as a time constraint that adds extra urgency to the challenges.
+One of the pivotal mechanics to our game is that of asymmetric gameplay between the alien and the human. “Keep talking and nobody explodes” is a game that revolves around a central mechanic of each player only having a part of the information needed to complete challenges, forcing them to communicate and work together to win. Follicle Abduction takes inspiration from the cooperative nature of “Keep talking and nobody explodes”, testing player’s abilities to communicate efficiently and effectively. The puzzles in “Keep talking and nobody explodes” often involve difficult to explain concepts such as similar sounding words (uh huh vs. uh uh) as well as a time constraint that adds extra urgency to the challenges.
 
 ### Hacktag
 
-Thematically, Hacktag is very similar to _GAME NAME HERE_ - one player is controlling a character that exists in the game world, while the other player is given the ability to control parts of the game world from the outside. Many of the challenges in _GAME NAME HERE_ are also similar to Hacktag, such as opening doors or avoiding enemies. In Hacktag, the “hacker” role traverses a network of computer nodes that can be sequentially hacked. One of the alien’s views is that of a network that needs to be traversed to gain access to new areas.
+Thematically, Hacktag is very similar to Follicle Abduction - one player is controlling a character that exists in the game world, while the other player is given the ability to control parts of the game world from the outside. Many of the challenges in Follicle Abduction are also similar to Hacktag, such as opening doors or avoiding enemies. In Hacktag, the “hacker” role traverses a network of computer nodes that can be sequentially hacked. One of the alien’s views is that of a network that needs to be traversed to gain access to new areas.
 
 
 ### Overcooked
 
-Overcooked is a co-op game that delivers a great co-op experience for the players. While _GAME NAME HERE_ doesn’t share any mechanics with Overcooked, it aims to deliver a similar experience to the player. Overcooked emphasises teamwork in a time-constrained situation, forcing players to adapt while playing due to in-game events. Overcooked presents challenges to the player with a “minimum bar” for completion of a level as well as an indication of a “mastery score” for performing exceptionally well. This system allows players to tailor their game experience to their wishes.
+Overcooked is a co-op game that delivers a great co-op experience for the players. While Follicle Abduction doesn’t share any mechanics with Overcooked, it aims to deliver a similar experience to the player. Overcooked emphasises teamwork in a time-constrained situation, forcing players to adapt while playing due to in-game events. Overcooked presents challenges to the player with a “minimum bar” for completion of a level as well as an indication of a “mastery score” for performing exceptionally well. This system allows players to tailor their game experience to their wishes.
 
 ### The Legend of Zelda
 
-The Legend of Zelda is an RPG that provides various challenges for the player including fighting and puzzles. These challenges are grouped into dungeons for the player to complete. In _GAME NAME HERE_, levels are laid out similarly to dungeons in zelda, where there are many paths to completion and challenges along the way. As with zelda, when the alien in _GAME NAME HERE_ enters a new room, the player is required to do a quick assessment of the environment to determine what tools can be used to solve the next puzzle. This provides the player with a feeling of discovery and autonomy that leads to an enjoyable game experience.
+The Legend of Zelda is an RPG that provides various challenges for the player including fighting and puzzles. These challenges are grouped into dungeons for the player to complete. In Follicle Abduction, levels are laid out similarly to dungeons in zelda, where there are many paths to completion and challenges along the way. As with zelda, when the alien in Follicle Abduction enters a new room, the player is required to do a quick assessment of the environment to determine what tools can be used to solve the next puzzle. This provides the player with a feeling of discovery and autonomy that leads to an enjoyable game experience.
 
 ### Portal 2 (co-op)
 
-Portal 2 provides a co-op puzzle experience in which players are given a linear series of levels to complete together. While playing through these levels, the story of the game is given to the characters in a way that immersion is not broken - the player rarely loses control of their character in order to tell the story. Not having to interrupt gameplay to experience the story means that players do not have the story forced to them, instead they experience it organically through gameplay. _GAME NAME HERE_ draws inspiration from Portal 2 and tells its story as the game is played through, while also providing extra story in the form of items and decor for those seeking it.
+Portal 2 provides a co-op puzzle experience in which players are given a linear series of levels to complete together. While playing through these levels, the story of the game is given to the characters in a way that immersion is not broken - the player rarely loses control of their character in order to tell the story. Not having to interrupt gameplay to experience the story means that players do not have the story forced to them, instead they experience it organically through gameplay. Follicle Abduction draws inspiration from Portal 2 and tells its story as the game is played through, while also providing extra story in the form of items and decor for those seeking it.
