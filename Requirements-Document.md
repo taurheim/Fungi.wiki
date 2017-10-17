@@ -137,15 +137,33 @@ Description, Rationale, Fit Criterion, and Priority.
 - Requirements relating to feel, style, and theme. Should include ID, related PUC,
 Originator, Description, Rationale, Fit Criterion, and Priority.
 
-| ID: 10-1 | Type: Non-functional (Look and Feel - Appearance) |
-|----------|---------------------------------------------------|
-| PUC: | Originator: Joseph Manalo (October 16, 2017) |
-| Description | test |
-| Rationale | test |
-| Fit Criterion | test |
-| Satisfaction: | Dissatisfaction: |
-| Priority: | Conflicts: |
-
+<table>
+  <tr>
+    <td>ID: 10-1</td>
+    <td colspan="2">Type: Non-functional (Look and Feel - Appearance)</td>
+  </tr>
+  <tr>
+    <td>PUC: </td>
+    <td colspan="2">Originator: Joseph Manalo (October 16, 2017)</td>
+  </tr>
+  <tr>
+    <td>Rationale</td>
+    <td colspan="2"> - </td>
+  </tr>
+  <tr>
+    <td>Fit Criterion</td>
+    <td colspan="2"> - </td>
+  </tr>
+  <tr>
+    <td>Satisfaction: </td>
+    <td>Dissatisfaction: </td>
+    <td>Priority: </td>
+  </tr>
+  <tr>
+    <td>Conflicts: </td>
+    <td colspan="2">Supporting Material: </td>
+  </tr>
+</table>
 
 ### Appearance Requirements
 
