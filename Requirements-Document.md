@@ -136,8 +136,9 @@ Description, Rationale, Fit Criterion, and Priority.
 ## Look and Feel Requirements
 - Requirements relating to feel, style, and theme. Should include ID, related PUC,
 Originator, Description, Rationale, Fit Criterion, and Priority.
+
 | ID: 10-1 | Type: Non-functional (Look and Feel - Appearance) |
-|---------|---------------------------------------------------|
+|----------|---------------------------------------------------|
 | PUC: | Originator: Joseph Manalo (October 16, 2017) |
 | Description | test |
 | Rationale | test |
