@@ -147,21 +147,140 @@ Originator, Description, Rationale, Fit Criterion, and Priority.
     <td colspan="2">Originator: Joseph Manalo (October 16, 2017)</td>
   </tr>
   <tr>
+    <td>Description: </td>
+    <td colspan="2">UI icons for the alien player should be clear and distinct</td>
+  </tr>
+  <tr>
     <td>Rationale</td>
-    <td colspan="2"> - </td>
+    <td colspan="2"> The alien player needs to be able to easily identify<br>which UI icons are important for the situation</td>
   </tr>
   <tr>
     <td>Fit Criterion</td>
-    <td colspan="2"> - </td>
+    <td colspan="2"> 
+      <ul>
+        <li>Icons will each have a unique colour</li>
+        <li>Icons will each have a unique symbol</li>
+      </ul> 
+    </td>
   </tr>
   <tr>
-    <td>Satisfaction: </td>
-    <td>Dissatisfaction: </td>
-    <td>Priority: </td>
+    <td>Priority: High</td>
+    <td>Satisfaction: 4</td>
+    <td>Dissatisfaction: 4</td>
   </tr>
   <tr>
-    <td>Conflicts: </td>
-    <td colspan="2">Supporting Material: </td>
+    <td>Conflicts: N/A</td>
+    <td colspan="2">Supporting Material: N/A</td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <td>ID: 10-2</td>
+    <td colspan="2">Type: Non-functional (Look and Feel - Appearance)</td>
+  </tr>
+  <tr>
+    <td>PUC: </td>
+    <td colspan="2">Originator: Joseph Manalo (October 16, 2017)</td>
+  </tr>
+  <tr>
+    <td>Description: </td>
+    <td colspan="2">The human model should be easily differentiable from<br>alien guards  </td>
+  </tr>
+  <tr>
+    <td>Rationale</td>
+    <td colspan="2"> The alien player should be able to quickly identify the<br>human player </td>
+  </tr>
+  <tr>
+    <td>Fit Criterion</td>
+    <td colspan="2"> 
+      <ul>
+        <li>The guards and human player use different colour<br>schemes</li>
+      </ul> 
+    </td>
+  </tr>
+  <tr>
+    <td>Priority: High</td>
+    <td>Satisfaction: 3</td>
+    <td>Dissatisfaction: 4</td>
+  </tr>
+  <tr>
+    <td>Conflicts: N/A</td>
+    <td colspan="2">Supporting Material: N/A</td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <td>ID: 10-3</td>
+    <td colspan="2">Type: Non-functional (Look and Feel - Appearance)</td>
+  </tr>
+  <tr>
+    <td>PUC: </td>
+    <td colspan="2">Originator: Joseph Manalo (October 16, 2017)</td>
+  </tr>
+  <tr>
+    <td>Description: </td>
+    <td colspan="2">Level objects should be clearly marked for both players</td>
+  </tr>
+  <tr>
+    <td>Rationale</td>
+    <td colspan="2">The players should be able to identify the level objectives<br>with confidence</td>
+  </tr>
+  <tr>
+    <td>Fit Criterion</td>
+    <td colspan="2"> 
+      <ul>
+        <li>A special icon is used to mark the level objective</li>
+      </ul> 
+    </td>
+  </tr>
+  <tr>
+    <td>Priority: High</td>
+    <td>Satisfaction: 3</td>
+    <td>Dissatisfaction: 3</td>
+  </tr>
+  <tr>
+    <td>Conflicts: N/A</td>
+    <td colspan="2">Supporting Material: N/A</td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <td>ID: 10-4</td>
+    <td colspan="2">Type: Non-functional (Look and Feel - Appearance)</td>
+  </tr>
+  <tr>
+    <td>PUC: </td>
+    <td colspan="2">Originator: Joseph Manalo (October 16, 2017)</td>
+  </tr>
+  <tr>
+    <td>Description: </td>
+    <td colspan="2">The game should have a bright visual style</td>
+  </tr>
+  <tr>
+    <td>Rationale</td>
+    <td colspan="2">The game visuals should reflect the comedic and<br>light-hearted story of the game</td>
+  </tr>
+  <tr>
+    <td>Fit Criterion</td>
+    <td colspan="2"> 
+      <ul>
+        <li>Bright colours are used for map and model textures</li>
+        <li>Animations are fluid and exaggerated</li>
+        <li>Polygon counts for models can be easily seen</li>
+      </ul> 
+    </td>
+  </tr>
+  <tr>
+    <td>Priority: High</td>
+    <td>Satisfaction: 3</td>
+    <td>Dissatisfaction: 2</td>
+  </tr>
+  <tr>
+    <td>Conflicts: N/A</td>
+    <td colspan="2">Supporting Material: N/A</td>
   </tr>
 </table>
 
