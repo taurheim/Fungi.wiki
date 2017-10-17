@@ -143,7 +143,7 @@ Originator, Description, Rationale, Fit Criterion, and Priority.
 | Rationale | test |
 | Fit Criterion | test |
 | Satisfaction: | Dissatisfaction: |
-| Priority: | Conflicts: 
+| Priority: | Conflicts: |
 
 
 ### Appearance Requirements
