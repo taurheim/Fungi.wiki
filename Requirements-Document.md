@@ -1088,6 +1088,38 @@ Requirements in this section are specific to when the player is playing the role
 </tr>
 </table>
 
+<table>
+<tr>
+<td><b>ID: </b>9-36</td>
+<td colspan=2><b>Type:</b> Functional</td>
+</tr>
+<tr>
+<td><b>PUC: </b>6,10</td>
+<td colspan=2><b>Originator:</b> Joseph Manalo</td>
+</tr>
+<tr>
+<td><b>Description</b></td>
+<td colspan=2>When a guard is done investigating, it returns to patrolling.</td>
+</tr>
+<tr>
+<td><b>Rationale</b></td>
+<td colspan=2>Guards should only be temporarily distracted.</td>
+</tr>
+<tr>
+<td><b>Fit Criterion</b></td>
+<td colspan=2>The guard resumes patrolling if no further destinations are set.</td>
+</tr>
+<tr>
+<td><b>Satisfaction: </b>3</td>
+<td><b>Dissatisfaction: </b>4</td>
+<td><b>Priority: </b>High</td>
+</tr>
+<tr>
+<td><b>Conflicts:</b> N/A</td>
+<td colspan=2><b>Supporting Material:</b> N/A</td>
+</tr>
+</table>
+
 
 ### Menus and other Systems
 
