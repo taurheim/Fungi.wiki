@@ -100,25 +100,32 @@ Requirements: 9-10, 9-11
 
 #### Being Caught By Guard Restarts Level
 Requirements: 9-13
-- Once an enemy guard comes within range of the human player, the player is caught and sent back to the level start
+- Enemy guard is in pursuit of stationary human player
+- Once within range, the guard captures the player
+- The player is sent back to level start once captured
 
 #### Guards Check for Human Within Detection Cone
 Requirements: 9-14
 - Enemy guard constantly checks for detection targets in front of it
-- If a player is within detection range, they are detected
+- Human player is placed directly in front o guard
+- Human player is detected by the guard
 
 #### Human Can Move Behind Guard Without Being Detected
 Requirements: 9-14
-- Enemy guard only checks for detection targets in front of it
+- Enemy guard constantly checks for detection targets in front of it
+- Human player is placed directly behind the guard
+- Human player is not detected by the guard
 
 #### Enemy Guard Resumes Patrolling After Investiging
 Requirements: 9-12, 9-36
-- Guard goes back to his previous patrol destination
+- Guard is placed on last known location of human player
+- Human is placed far from detection cone
+- Guard resumes patrolling
 
 #### Enemy Guard Catches Human Within Catch Range
 Requirements: 9-13
-- Enemy guards capture a human after detection and chasing
-
+- Enemy guard is in pursuit of stationary human player
+- Once within range, the guard captures the player
 
 ### Menu Tests
 
