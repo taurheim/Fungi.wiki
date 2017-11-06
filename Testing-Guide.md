@@ -79,12 +79,20 @@ Requirements: 9-5
 - The system tests for a successful win condition
 - Upon successful win condition, the "Congratulations" message is printed to the players.
 
-#### The player must be able to move their character with a first-person style interaction.
+#### Player Moves Character With a First-Person Style Interaction.
 Requirements: 9-8
 - Human is set at the origin
 - Virtual input is used to simulate keypress input
 - Change in location is tested for both horizontal and vertical axis.
 - position displacement should only occur within tested axis
+
+#### Player Interacts With Objects To Complete Puzzle
+Requirements: 9-10, 9-11
+- Human is set at the origin
+- Human walks up to available buttons beside door
+- Human hits key, pressing incorrect button, door does not open
+- Human hits key, pressing correct button, door opens
+- More information appears to Alien as door opens
 
 
 ### Enemy Tests
