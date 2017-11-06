@@ -1,3 +1,4 @@
 **Documents**
  * [High Concept Document](https://github.com/taurheim/Fungi/wiki/High-Concept-Document)
  * [Requirements Document](https://github.com/taurheim/Fungi/wiki/Requirements-Document)
+ * [Testing Guide](https://github.com/taurheim/Fungi/wiki/Testing-Guide)
