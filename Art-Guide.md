@@ -1,4 +1,4 @@
-# Art
+# Art Guide
 
 Prepared by: Team Fungi
 
@@ -18,9 +18,15 @@ Cole Huot - 001313111
 
 **Date**: 16-11-2017
 
-## Art
+## Art Guide
 
 ### Sources
 
 #### Skyboxes
 Stellar Sky - by Wolfniey (Unity Asset Store)
+
+#### 3D Models
+
+#### Music
+
+#### Sound
