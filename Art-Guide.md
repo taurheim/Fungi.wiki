@@ -31,6 +31,10 @@ Stellar Sky - by Wolfniey (Unity Asset Store)
 
 #### 3D Models
 
+#### 2D Assets
+
+blueprint-grid by Pixelmator Ninja - pixelmatortemplates.com
+
 #### Music
 audionautix.com
 
