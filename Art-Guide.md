@@ -33,12 +33,12 @@ Stellar Sky - by Wolfniey (Unity Asset Store)
 
 #### 2D Assets
 
-blueprint-grid by Pixelmator Ninja - pixelmatortemplates.com
+blueprint-grid by Pixelmator Ninja - [pixelmatortemplates.com](pixelmatortemplates.com)
 
 #### Music
-audionautix.com
+[audionautix.com](http://audionautix.com/)
 
 #### Sound
 Electric Sound Effects Library - Little Robot Sound Factory (Unity Asset Store)
 
-Free Sound Effects Download Pack #1 - blastwavefx.com
+Free Sound Effects Download Pack #1 - [blastwavefx.com](www.blastwavefx.com)
