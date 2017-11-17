@@ -30,6 +30,7 @@ A scene containing art to be used in Follicle Abduction can be found at: Fungi/F
 Stellar Sky - by Wolfniey [(Unity Asset Store)](https://www.assetstore.unity3d.com/en/#!/content/99558)
 
 #### 3D Models
+All created by Cole and Vicky.
 
 #### 2D Assets
 
