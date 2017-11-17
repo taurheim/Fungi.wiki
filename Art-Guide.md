@@ -22,7 +22,7 @@ Cole Huot - 001313111
 
 ### Art Scene
 
-A scene containing art to be used in Follicle Abduction can be found at: Fungi/Follicle Abduction/Assets/Scenes/Art.unity
+A scene containing art to be used in Follicle Abduction can be found at: Fungi/Follicle Abduction/Assets/Scenes/Art.unity. Music and sound effects: Fungi/Follicle Abduction/Assets/Audio.
 
 ### Sources
 
