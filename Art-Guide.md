@@ -45,6 +45,6 @@ lock icon by Those Icons - [flaticon.com](https://www.flaticon.com/free-icon/loc
 [audionautix.com](http://audionautix.com/)
 
 #### Sound
-Electric Sound Effects Library - Little Robot Sound Factory (Unity Asset Store)
+Electric Sound Effects Library - Little Robot Sound Factory [(Unity Asset Store)](https://www.assetstore.unity3d.com/en/#!/content/32830)
 
 Free Sound Effects Download Pack #1 - [blastwavefx.com](www.blastwavefx.com)
