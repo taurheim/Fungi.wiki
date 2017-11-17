@@ -34,8 +34,11 @@ Stellar Sky - by Wolfniey (Unity Asset Store)
 #### 2D Assets
 
 blueprint-grid by Pixelmator Ninja - [pixelmatortemplates.com](http://www.pixelmatortemplates.com/template/freebie-pattern-blueprint-0/)
+
 checkmark icon by Dave Gandy - [flaticon.com](https://www.flaticon.com/free-icon/correct-symbol_25404)
+
 camera icon by Freepik - [flaticon.com](https://www.flaticon.com/free-icon/video-camera_92354)
+
 lock icon by Those Icons - [flaticon.com](https://www.flaticon.com/free-icon/lock_483408)
 
 #### Music
