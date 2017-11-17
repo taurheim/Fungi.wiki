@@ -28,13 +28,13 @@ Music and sound effects: Fungi/Follicle Abduction/Assets/Audio
 
 ### Sources
 
-#### Skyboxes
+#### Skybox
 Stellar Sky - by Wolfniey [(Unity Asset Store)](https://www.assetstore.unity3d.com/en/#!/content/99558)
 
 #### 3D Models
 All created by Cole and Vicky.
 
-#### 2D Assets
+#### Textures
 
 blueprint-grid by Pixelmator Ninja - [pixelmatortemplates.com](http://www.pixelmatortemplates.com/template/freebie-pattern-blueprint-0/)
 
