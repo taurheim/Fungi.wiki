@@ -44,6 +44,14 @@ camera icon by Freepik - [flaticon.com](https://www.flaticon.com/free-icon/video
 
 lock icon by Those Icons - [flaticon.com](https://www.flaticon.com/free-icon/lock_483408)
 
+alien icon by Edgor Rumyantsev - [flaticon.com](https://www.flaticon.com/free-icon/alien-head_70355)
+
+star icon by Smashicons - [flaticon.com](https://www.flaticon.com/free-icon/star_149763)
+
+radio icon by Vectors Market - [flaticon.com](https://www.flaticon.com/free-icon/radio_170155)
+
+phone icon by Gregor Cresnar - [flaticon.com](https://www.flaticon.com/free-icon/telephone_126341)
+
 #### Music
 [audionautix.com](http://audionautix.com/)
 
