@@ -18,16 +18,16 @@ Cole Huot - 001313111
 
 **Date**: 17-10-2017
 
-### Co-op Aspects
-####  1.1 How do your players play a co-op game?
+## Co-op Aspects
+###  1.1 How do your players play a co-op game?
 Players must each play on their own computer. One player chooses to host a game first and another player may then join their game.
-#### 1.2 Is it couch co-op, LAN, or online?
+### 1.2 Is it couch co-op, LAN, or online?
 LAN. Playing online is also possible, but requires more advanced setup by the host as they must setup port forwarding on their router.
-#### 1.3 How will communication be handled?
+### 1.3 How will communication be handled?
 Players must use an external service for voice communication. Voice chat may be a feature added in the future, but is not planned at this time.
-#### 1.4 How do the players choose which role to take on?
+### 1.4 How do the players choose which role to take on?
 The player who hosts the game chooses their role when setting up the game. The player who joins is assigned the other role.
-#### 1.5 How will view synchronization be handled?
+### 1.5 How will view synchronization be handled?
 Unity Networking (UNET) provides support for client/server state synchronization, and is used for this game.
 
 ### Networking
