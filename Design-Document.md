@@ -163,11 +163,11 @@ The human player will not have a map. All further commenting will refer to the a
 
 ###6.2 How does it work? What is shown on the map?
 
-TODO: image
+[[https://github.com/taurheim/Fungi/blob/master/Other/map.png]]
 
 The aliens map, or GUI, exists as a real-time isometric top-down cross section of the world (level) the human player currently exists. The  icon represent the human player, the  icons represent guards, the blue icons represent possible distractions, and the pink icons represent elements which require special action.
 
-TODO: image
+[[https://github.com/taurheim/Fungi/blob/master/Other/node-data.png]]
 
 All visible icons are selectable by the alien with a single mouse click and activated using a double mouse click. Selecting an icon (Node) will supply the alien player with information about the node, as in the image to the left.
 
@@ -195,19 +195,19 @@ There are three menus, the main menu, the level select menu, and the in game men
 
 **Main Menu**
 
-TODO: image
+[[https://github.com/taurheim/Fungi/blob/master/Other/main-menu.png]]
 
 The look and feel of the main menu will be consistent with all other menus. The main menu contains a list of basic options for starting a game, adjusting settings, and quitting.
 
 **Level Selector**
 
-TODO: image
+[[https://github.com/taurheim/Fungi/blob/master/Other/level-sketch.png]]
 
 The level selector displays all playable levels in the game. Levels which are not yet unlocked(by completing previous levels) are greyed out. A level name and image are displayed for each level.
 
 **In Game Menu**
 
-TODO: image
+[[https://github.com/taurheim/Fungi/blob/master/Other/pause-sketch.png]]
 
 The in game menu does not take up the whole screen space, so the player can still see what is going on in the game. They are provided with a list of buttons, with options to resume game, return to level select, return to main menu, or quit game.
  
