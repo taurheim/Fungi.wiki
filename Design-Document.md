@@ -321,3 +321,15 @@ The game should not have any situations that force the player to be soft-locked.
 
 ### 18.2 Can you guarantee this won’t happen? How?
 The game’s challenges will all be designed with preventing soft-locking in mind, although it is impossible to completely prevent. Situations such as wall glitches or mixing many states can often result in the player being in a state where they are unable to progress. Should this happen, the only recourse would be to restart the game using the pause menu. The design of all of the levels will attempt to reduce the chance that the player will end up in a non-progressable state.
+
+## Settings
+
+### 19.1 When changing game settings, will the changes apply immediately or will they require the game to be restarted?
+Game settings will be applied immediately. However, as seen in the sketch of the in-game menu in the Menus section, settings are not available to the players while they are in the level, but only from the main menu.
+
+### 19.2 Are the changes persistent? How?
+Yes, settings will be persistent. This will be implemented using Unity's PlayerPrefs class.
+
+### 19.3 What settings can be changed?
+
+Players will have the option to change the volume or toggle on/off both the background music and the sound effects, separately. They will also be given the option to re-map keys for playing in first-person mode as the human player. Specifically, default movement controls, WASD, and E for interaction, will be available for re-mapping. This may be desirable to left-handed players, for example.
