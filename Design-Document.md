@@ -1,0 +1,19 @@
+# Design Document (Rev 0)
+
+Prepared by: Team Fungi
+
+Vicky Bilbily - 001317465
+
+Niko Savas - 001300247
+
+Christopher Cagna - 001161005
+
+Joseph Manalo - 001304227
+
+Cole Huot - 001313111
+
+**Instructor**: Dr. Jacques Carette
+
+**Course**: Software Engineering 4GP6
+
+**Date**: 17-10-2017
