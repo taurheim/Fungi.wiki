@@ -165,7 +165,8 @@ The human player will not have a map. All further commenting will refer to the a
 
 [[https://github.com/taurheim/Fungi/blob/master/Other/map.png]]
 
-The aliens map, or GUI, exists as a real-time isometric top-down cross section of the world (level) the human player currently exists. The  icon represent the human player, the  icons represent guards, the blue icons represent possible distractions, and the pink icons represent elements which require special action.
+The aliens map, or GUI, exists as a real-time isometric top-down cross section of the world (level) the human player currently exists. The <img src="https://github.com/taurheim/Fungi/blob/master/Other/star-icon.png" width="48">
+ icon represent the human player, the  icons represent guards, the blue icons represent possible distractions, and the pink icons represent elements which require special action.
 
 [[https://github.com/taurheim/Fungi/blob/master/Other/node-data.png]]
 
