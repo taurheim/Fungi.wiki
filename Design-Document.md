@@ -234,10 +234,10 @@ The in game “esc” menu will provide the players with the options to “Retur
  
 ## Lose Conditions
 
-###9.1 How does each player fail a level?
+### 9.1 How does each player fail a level?
 The players fail the level if and when a guard collides (catches) the human player. They also fail if the alien player reaches max suspiciousness.
 
-###9.2 What happens when they do?
+### 9.2 What happens when they do?
 Upon failing the level, the players will be shown a short “being taken” sequence where the player follows the guard as the screen fades out. A black screen explaining what happened is then displayed, as well as a possible useful tip if the player has failed several times. This screen provides the players with the “Retry”, “Level Selection” options. We do not believe individual levels to ever be long enough to require checkpoints from which the players may load mid level. 
 
 ### 9.3 How do they continue?
@@ -265,17 +265,17 @@ Because there is no way to save state during a level, autosave only exists upon 
 ## Movement
 ### 12.1 When dealing with player movement state which keys will be mapped to which movement direction?
 By default, human player movement will be mapped to the WASD keys. Holding shift while moving will allow the player to sprint indefinitely. Pressing space will also allow the player to jump. 
-###12.2 Are you using Unity’s standard assets for movement controls?
+### 12.2 Are you using Unity’s standard assets for movement controls?
 Yes. Default values are adjusted, however.
-###12.3 Are the controls configurable?
+### 12.3 Are the controls configurable?
 Yes. In the main menu there is a settings button which will allow the player to customize the control mappings.
-###12.4 How fast will the player move?
+### 12.4 How fast will the player move?
 The human player will have two different movement speeds for regular movement and sprinting. Regular movement will be slow enough to make fine adjustments in player position (for peeking around corners or making sure the player is not visible to guards). The sprinting speed will equal the alien guard chasing speed. This will give players a chance to break line of sight and lose the guard, however making the wrong turn will quickly cause the player to be cornered or run into another guard.
-###12.5 Is there a lead time before movement begins?
+### 12.5 Is there a lead time before movement begins?
 No. Since the focus of the player should be more on strategy and puzzle solving, the movement should not hinder the player and cause frustration. Therefore the player will instantly begin moving on input.
-###12.6 Does the movement ramp up or does the player begin at max speed?
+### 12.6 Does the movement ramp up or does the player begin at max speed?
 There will be a very short acceleration period (less than a second) between input and the player reaching max speed. This will allow the player to make small adjustments to positioning. This acceleration period will be even less when the player sprints from the start.
-###12.7 Can the player move in the air?
+### 12.7 Can the player move in the air?
 The player cannot change direction or strafe while mid-air.
  
 ## Guards
@@ -292,10 +292,10 @@ The terminology we use for nodes is that a node can be in three states: “Locke
 ### 14.1 What do the different map grid nodes allow the alien player to do?
 The functionality of the node depends entirely on the situation it is used in. Generally the event triggered by the completion of a node falls into one of two categories: modifying the game world and providing information. The events in the first category can include events such as opening a door, triggering a distraction, or otherwise modifying the human player’s game. The events in the second category would be information that could be used to aid in the completion of the level, for example turning on a camera to give the alien a view of a room, or showing a combination for a lock. By completing nodes at the right times, the alien player can enhance their ability to aid the human player.
 
-###14.2 What are all of their possible actions?
+### 14.2 What are all of their possible actions?
 The only interactions that the alien player can have with a node is to unlock it. Some nodes are able to be unlocked multiple times while others can only be unlocked once. Nodes that begin the level as locked can be unlocked by completing their parent nodes, giving the alien player more control over their actions.
 
-###14.3 What happens after a node is unlocked?
+### 14.3 What happens after a node is unlocked?
 As mentioned above, once a node is unlocked it can be completed. Once a node has been completed, all children nodes are marked as unlocked. There is no limit to the number of children nodes that a node can have, but a node can only have one parent node.
 
 ## Alien Suspiciousness
