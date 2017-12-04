@@ -164,7 +164,7 @@ Multiple solutions and opportunities for creative play exist within the puzzles 
 ### 6.1 Is there a map?
 The human player will not have a map. All further commenting will refer to the alien. The alien player does have a map, as the aliens gameplay experience exists within the map.
 
-###6.2 How does it work? What is shown on the map?
+### 6.2 How does it work? What is shown on the map?
 
 [[https://github.com/taurheim/Fungi/blob/master/Other/map.png]]
 
@@ -178,7 +178,7 @@ All visible icons are selectable by the alien with a single mouse click and acti
 ### 6.3 Can the player see the whole thing from the beginning or is it obscured? How do they reveal more of it?
 Under normal circumstances the alien player will have access to the entire map and all information within it. However, some levels may have “dark spots” which will obscure parts of the map, and must first be cleared by the human player if visibility of these areas is desired. Information on clearing  “dark spots” can be found within the “4.2 Puzzles Section” under  “Dark Spots”.
 
-###6.4 How do they look at it?
+### 6.4 How do they look at it?
 The alien player is always looking at the map. The human player does not have access to a map.
 
 ### 6.5 Does the game pause while they look at it?
