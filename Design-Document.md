@@ -30,8 +30,8 @@ The player who hosts the game chooses their role when setting up the game. The p
 ### 1.5 How will view synchronization be handled?
 Unity Networking (UNET) provides support for client/server state synchronization, and is used for this game.
 
-### Networking
-#### 2. How do players join/host a game?
+## Networking
+### 2. How do players join/host a game?
 
 **LAN** 
 
@@ -41,11 +41,11 @@ Host player starts a game and is greeted with the Network Manager HUD. They sele
 
 Before being able to host, a player must set up their router for port forwarding on port 7777. Host player starts a game and is greeted with the Network Manager HUD. They select LAN Host(H). The other player starts a game and is also greeted with the Network Manager HUD. In the address box they enter the server address, which will be the external ip address of the host.
  
-### Cameras
+## Cameras
 
-#### 3.1 How does the camera system work? Are there multiple cameras?
+### 3.1 How does the camera system work? Are there multiple cameras?
 There are two cameras. Each player has a single camera, and only sees from their camera. This is a key part of the game because players must communicate due to their inability to see what the other player is seeing. 
-#### 3.2 Is it perspective or orthogonal?
+### 3.2 Is it perspective or orthogonal?
 
 **Human Player:**
 
@@ -55,7 +55,7 @@ The human player camera is a perspective view.
 
 The alien player camera is technically a combination of cameras. Mainly they see the game world with an orthogonal view. This is because they have a top-down, map like view of the world allowing them to direct the human player around the world. For decorative purposes, this is combined with a perspective view of a 3D-modelled alien-console frame. This combination of views is achieved by using assigning a fixed perspective camera to the alien-player that looks at a render texture, the target camera of which is an orthogonal view.
 
-#### 3.3  First-person or third?
+### 3.3  First-person or third?
 
 **Human Player:**
 
@@ -65,7 +65,7 @@ The human player camera is first person. This puts them directly in the world an
 
 The alien player camera is first person. It is designed to feel as if they are sitting at a desk looking at some kind of monitor.
 
-#### 3.4 Does the camera follow the player? Can the player control the camera? If so, how?
+### 3.4 Does the camera follow the player? Can the player control the camera? If so, how?
 
 **Human Player:**
 
@@ -75,20 +75,20 @@ The camera is attached to the player. The player can move forward, backward, lef
 
 The cameras are stationary.
 
-#### 3.5 How does it do that (algorithm)?
+### 3.5 How does it do that (algorithm)?
 
 **Human Player:**
 
 The First Person Character Controller from Unity Standard Assets is used. A “Walk Speed” and “Run Speed” are set, which control how fast the player camera moves when the player is walking or running. “Jump Speed” controls how far the player can jump. Mouse x and y sensitivity can also be set to control how fast the player can look around. “Minimum X” and “Maximum X” control how far up or down the player can look, and will likely always be set as -90 and 90. There are no limits on looking around in the y axis.
  
-### Level Design
+## Level Design
 
-#### 4.1 What do your levels look like?
+### 4.1 What do your levels look like?
 Levels are designed to look like the interior of an alien spaceship. Different levels have different themes depending on which part of the ship they are in. For example, the first level begins at the location where humans are being harvested for their hair, and so we see humans in lines waiting to be harvested in an industrial setting. Level two leads the player to a hidden escape pod in a relatively less travelled area of the ship, and so the lights are dimmer and there are less guards. In level three the player must pass through an area heavily trafficked by aliens, and so it is much brighter with more going on in the level. 
 
-#### 4.2 What are the puzzles/obstacles/enemies in each? For each puzzle, how is a player expected to solve it?
+### 4.2 What are the puzzles/obstacles/enemies in each? For each puzzle, how is a player expected to solve it?
 
-##### Enemies:
+#### Enemies:
 
 **Guard:** All enemy units are within the class of alien guard. These enemies share basic humanoid traits aside from their alien variations (eye size, head shape, etc.) Guards have basic conal sight with a set range in the direction the the guard is facing. Upon sight of the human player, the guard will be alerted and begin pursuit, traversing towards the human player. If the human player collides with the alien, the human player will enter the “caught state”, and the alien will return to its last location before the pursuit was initiated (player will follow, details in section 9: failure). If the player manages to evade the guard, the guard will return to its last location before the pursuit was initiated. Guards may be alerted (distracted) by other occurrences such as sound, lighting, curiosity and interests. Each guard has personalised traits which may be useful to the players.
 
@@ -97,7 +97,7 @@ Levels are designed to look like the interior of an alien spaceship. Different l
 **Guard(Patrol):** This enemy will path to predetermined location nodes indefinitely, unless altered.
 **Guard(exploitable):** This enemy is not affected by basic distractions, but hold unique traits which may be exploited by the players.
  
-##### Obstacles:
+#### Obstacles:
 Here obstacles will refer to challenges which involve physical coordination (speed, accuracy, timing), time (beat the clock), Conflict (stealth) and exploration. 
 
 **Human Player Navigation:** This is a class of obstacles involving successful human player navigation through the world.  This is commonly used in conjunction with other challenges.
@@ -107,7 +107,7 @@ Here obstacles will refer to challenges which involve physical coordination (spe
 **Timed Challenges:** These challenges force the players to complete physical coordination tasks within the allotted time in order to proceed. 
 Exploration: These challenges encourage the players to venture to dangerous locations, otherwise unnecessary to the basic completion of the level to acquire special items. This items may sometimes provide functional attributes as well as non-functional attributes. 
 
-##### Puzzles:
+#### Puzzles:
 Here puzzles will refer to the challenges which involve logic (deduction and decoding), pattern recognition (static and dynamic), conflict(strategy/tactics) memory, knowledge, and conceptual reasoning.
 
 **Cooperative Guard Avoidance (CGA):** This is a class of puzzles often used in conjunction with other puzzles. As a cooperative experience, guard avoidance becomes a puzzle as players must now rely on strategy and tactics as a team to overcome. These involve the transfer of information from one player to another. 
@@ -131,15 +131,15 @@ Here puzzles will refer to the challenges which involve logic (deduction and dec
 **Exploitable Guard Distraction:** These are specific challenges related to a particular guard(exploitable). The alien player must first select the guard, and read about the guards personal information in the “Notes” screen. The alien player must convey this information to the human player. Together the players must discover a way to exploit the guards personal information to distract him.
 Example: Radio: The human player encounters a guard which is not easily distracted and is blocking the path. The alien player must select the guard and discover his/her favorite music artist. The human player may then discover a nearby radio, which must be connected to a power source. Once done so, the alien player may hack the radio and select the artist the guard likes to draw his attention, distraction him, and allowing the human player to proceed.
 
-#### 4.3 Are there multiple solutions (puzzles)?
+### 4.3 Are there multiple solutions (puzzles)?
 While some puzzles provide some direct options as to how they may be accomplished, other methods may be discovered by the users of the game themselves. These alternate unintended solutions are not considered to be dishonorable exploits, and are instead encouraged.
 
-#### 4.4 How does the story progress between levels? What is the goal of each level? Are they all the same or different?
+### 4.4 How does the story progress between levels? What is the goal of each level? Are they all the same or different?
 The levels ultimately lead to the player collecting enough fuel cells for their escape pod to work. In level one the goal is to escape being harvested. In level two the goal is to find the location of the escape pod. Each level afterwards has the goal of finding a fuel cell to power the escape pod. 
  
-### Win Conditions
+## Win Conditions
 
-#### 5.1 How does a player beat a level? Be specific for each type of level.
+### 5.1 How does a player beat a level? Be specific for each type of level.
  
 **Level 1: Reach the teleporter:**
 
@@ -152,16 +152,16 @@ The human and alien work together to reach the escape pod room. however upon ent
 **Upper Levels: Acquire fuel cells:**
 All further levels will share the same goal of obtaining a fuel cell. The fuel cell will always be located at the end of the level, near the exit (level complete) teleporter. We are taking inspiration from Portal here, implementing isolated levels, where the main objective is to reach the exit door. Upon successful acquisition of the fuel cell and collision with the teleporter, the level is completed, and the alien may now select the next sequential level for the users to attempt. 
 
-#### 5.2 Are there multiple solutions (levels)?
+### 5.2 Are there multiple solutions (levels)?
 
 Multiple solutions and opportunities for creative play exist within the puzzles and challenges the players will encounter on their way to the fuel cell. Some levels will also allow the players to select one of several routes to reach the fuel cell. However, all levels are officially completed by achieving the task of collecting the fuel cell and entering the teleporter.
  
-### Map
+## Map
 
-#### 6.1 Is there a map?
+### 6.1 Is there a map?
 The human player will not have a map. All further commenting will refer to the alien. The alien player does have a map, as the aliens gameplay experience exists within the map.
 
-####6.2 How does it work? What is shown on the map?
+###6.2 How does it work? What is shown on the map?
 
 TODO: image
 
@@ -171,27 +171,27 @@ TODO: image
 
 All visible icons are selectable by the alien with a single mouse click and activated using a double mouse click. Selecting an icon (Node) will supply the alien player with information about the node, as in the image to the left.
 
-#### 6.3 Can the player see the whole thing from the beginning or is it obscured? How do they reveal more of it?
+### 6.3 Can the player see the whole thing from the beginning or is it obscured? How do they reveal more of it?
 Under normal circumstances the alien player will have access to the entire map and all information within it. However, some levels may have “dark spots” which will obscure parts of the map, and must first be cleared by the human player if visibility of these areas is desired. Information on clearing  “dark spots” can be found within the “4.2 Puzzles Section” under  “Dark Spots”.
 
-####6.4 How do they look at it?
+###6.4 How do they look at it?
 The alien player is always looking at the map. The human player does not have access to a map.
 
-#### 6.5 Does the game pause while they look at it?
+### 6.5 Does the game pause while they look at it?
 No.
  
-### Pausing
+## Pausing
 
-#### 7.1 What does "pausing" the game do? What will the player see when it's paused?
+### 7.1 What does "pausing" the game do? What will the player see when it's paused?
 
 Follicle Abduction tests the players ability to solve puzzles as a team under the pressure of time and threat of detection. We feel the suspense and intensity of these moments could be avoided and greatly diminished if the players were given the ability solve these puzzles while the game was in a paused state. Therefore, we have decided not to implement a pause feature. The “esc” key will bring up a menu from which players can select various options, however this will not pause the games state. (discussed below)
  
-### Menus
+## Menus
 
-#### 8.1 How many menus are there?
+### 8.1 How many menus are there?
 There are three menus, the main menu, the level select menu, and the in game menu.
 
-#### 8.2 What do your menus look like? 
+### 8.2 What do your menus look like? 
 
 **Main Menu**
 
@@ -211,11 +211,11 @@ TODO: image
 
 The in game menu does not take up the whole screen space, so the player can still see what is going on in the game. They are provided with a list of buttons, with options to resume game, return to level select, return to main menu, or quit game.
  
-#### 8.3 Will the game continue playing in the background (ex. GoldenEye 64 watch system), or will it freeze?
+### 8.3 Will the game continue playing in the background (ex. GoldenEye 64 watch system), or will it freeze?
 
 The game will continue to run in the background while the “esc” menu is enabled.
 
-#### 8.4 What options are available to the player?
+### 8.4 What options are available to the player?
 
 **Main Menu:**
 
@@ -229,94 +229,94 @@ The level select menu, also known as the teleporter menu, will grant players the
 
 The in game “esc” menu will provide the players with the options to “Return to level select”, “Resume Game”, “Return to Main Menu”, or “Quit Game”.
  
-### Lose Conditions
+## Lose Conditions
 
-####9.1 How does each player fail a level?
+###9.1 How does each player fail a level?
 The players fail the level if and when a guard collides (catches) the human player. They also fail if the alien player reaches max suspiciousness.
 
-####9.2 What happens when they do?
+###9.2 What happens when they do?
 Upon failing the level, the players will be shown a short “being taken” sequence where the player follows the guard as the screen fades out. A black screen explaining what happened is then displayed, as well as a possible useful tip if the player has failed several times. This screen provides the players with the “Retry”, “Level Selection” options. We do not believe individual levels to ever be long enough to require checkpoints from which the players may load mid level. 
 
-#### 9.3 How do they continue?
+### 9.3 How do they continue?
 Players may restart the level with all initial states by selecting “Retry” or return to level select menu by selecting “Level Selection”. Options require both players to select in order to execute. We are again taking inspiration from portal, where failing the level simply results in the player being reset and returned to the start of the level.
  
-### Interaction
+## Interaction
 
-#### 10. How do players interact with other players/NPCs/objects/enemies? How far away should they be? Do they need to press a specific button or is it automatic once within a given range? What are the specific types of interactions possible and how do they work?
+### 10. How do players interact with other players/NPCs/objects/enemies? How far away should they be? Do they need to press a specific button or is it automatic once within a given range? What are the specific types of interactions possible and how do they work?
 
 The two players can interact with other NPCs/objects/enemies depending on their role. For the human player, objects can be interacted with by moving close to the object, pointing their reticle on it, and then pressing ‘E’. The interaction effect also varies with object type. For example, radios will be toggled on/off, and doors will be opened/closed. Interaction with other NPCs (guards) will occur through line of sight detection. More details on guard interaction is covered in question 13. For some levels there will be a fuel cell that will need to be collected in order to complete the level. These can be picked up by the human by simply walking over it. Lastly, at the end of each level is a teleporter. This will mark the end of each level and will take the players to the level select screen when the human presses ‘E’ while looking at it and within close proximity. 
 
 Interaction with in game objects for the alien player will be through the UI panels. Interactable objects will have distinct icons on the map which the alien player can simply click on to interact with. As with human interaction, the effects of interacting with objects also depends on its type. For the radio, the alien player will be required to type in a song/artist name (and press ‘Enter’) into the text field that appears upon clicking the radio icon. When guards are clicked, various pieces information will be displayed in the information (bottom right) panel. There are also camera icons that must be clicked on in order to reveal parts of the map.
  
-### Level Tracking
+## Level Tracking
 
-#### 11.1 How does your level tracking system work?
+### 11.1 How does your level tracking system work?
 The game begins with only level 1 being unlocked. As the player progresses through the game, subsequent levels unlock that can be played at any time. Once unlocked, a level stays unlocked unless the entire game save state is reset (can be done through settings). The goal is for each level to present a self-encapsulated challenge that provides replayability. This replayability could be because problems can be solved in different ways, or by the players switching roles. This is similar to how Overcooked deals with levels. While story is told between levels, the story is not integral to the challenges themselves, allowing for players to pick up at any level.
 
-#### 11.2 Does it save/load the game state?
+### 11.2 Does it save/load the game state?
 The game state cannot be saved - a level is always started from the same initial state. Because each level presents a discrete challenge it is not necessary to be able to save progress mid-level.
 
-#### 11.3 Does the game autosave?
+### 11.3 Does the game autosave?
 Because there is no way to save state during a level, autosave only exists upon completion of a level. When a level is completed, this information is stored in the save state of the user to mark that level as completed so that it can be replayed.
  
-### Movement
-#### 12.1 When dealing with player movement state which keys will be mapped to which movement direction?
+## Movement
+### 12.1 When dealing with player movement state which keys will be mapped to which movement direction?
 By default, human player movement will be mapped to the WASD keys. Holding shift while moving will allow the player to sprint indefinitely. Pressing space will also allow the player to jump. 
-####12.2 Are you using Unity’s standard assets for movement controls?
+###12.2 Are you using Unity’s standard assets for movement controls?
 Yes. Default values are adjusted, however.
-####12.3 Are the controls configurable?
+###12.3 Are the controls configurable?
 Yes. In the main menu there is a settings button which will allow the player to customize the control mappings.
-####12.4 How fast will the player move?
+###12.4 How fast will the player move?
 The human player will have two different movement speeds for regular movement and sprinting. Regular movement will be slow enough to make fine adjustments in player position (for peeking around corners or making sure the player is not visible to guards). The sprinting speed will equal the alien guard chasing speed. This will give players a chance to break line of sight and lose the guard, however making the wrong turn will quickly cause the player to be cornered or run into another guard.
-####12.5 Is there a lead time before movement begins?
+###12.5 Is there a lead time before movement begins?
 No. Since the focus of the player should be more on strategy and puzzle solving, the movement should not hinder the player and cause frustration. Therefore the player will instantly begin moving on input.
-####12.6 Does the movement ramp up or does the player begin at max speed?
+###12.6 Does the movement ramp up or does the player begin at max speed?
 There will be a very short acceleration period (less than a second) between input and the player reaching max speed. This will allow the player to make small adjustments to positioning. This acceleration period will be even less when the player sprints from the start.
-####12.7 Can the player move in the air?
+###12.7 Can the player move in the air?
 The player cannot change direction or strafe while mid-air.
  
-### Guards
+## Guards
 
-#### 13. What kind of events can catch the guards' attention? What happens when they do?
+### 13. What kind of events can catch the guards' attention? What happens when they do?
 
 The human player can catch the attention of the guards by moving within their line of sight. While the exact angle and detection range still needs fine tuning, the detection area will be a cone in front of the guards. The guards will also require a clear line of sight, so small gaps of visibility in the environment can be used by the player to see guard positions. When the player has been seen by the guard, the guard will begin to chase the player at an increased movement speed while the player is still within sight. If sight of the player has been lost, the guard will continue to move to the player’s last known position. If the player is still not found, then the guard will resume moving along its patrol route.
 The alien player can catch the guards’ attention in a variety of ways. Certain objects can be utilized to catch the attention of nearby guards if they are used correctly. For example, using the radio to play a guard’s favourite song will cause the guard to break their patrol route and move towards radio until the song is turned off. While distracted, the guard will still detect and chase the human player if they move within sight.
  
-### Nodes
+## Nodes
 
 The terminology we use for nodes is that a node can be in three states: “Locked”, “Unlocked”, and “Completed”. Nodes that the player cannot yet start to complete are marked as “Locked”, while nodes that are available are marked as “Unlocked”. Once “Unlocked”, the player can click on the node to begin completing it, setting it to the “Completed” state and triggering any functionality that it offers.
 
-#### 14.1 What do the different map grid nodes allow the alien player to do?
+### 14.1 What do the different map grid nodes allow the alien player to do?
 The functionality of the node depends entirely on the situation it is used in. Generally the event triggered by the completion of a node falls into one of two categories: modifying the game world and providing information. The events in the first category can include events such as opening a door, triggering a distraction, or otherwise modifying the human player’s game. The events in the second category would be information that could be used to aid in the completion of the level, for example turning on a camera to give the alien a view of a room, or showing a combination for a lock. By completing nodes at the right times, the alien player can enhance their ability to aid the human player.
 
-####14.2 What are all of their possible actions?
+###14.2 What are all of their possible actions?
 The only interactions that the alien player can have with a node is to unlock it. Some nodes are able to be unlocked multiple times while others can only be unlocked once. Nodes that begin the level as locked can be unlocked by completing their parent nodes, giving the alien player more control over their actions.
 
-####14.3 What happens after a node is unlocked?
+###14.3 What happens after a node is unlocked?
 As mentioned above, once a node is unlocked it can be completed. Once a node has been completed, all children nodes are marked as unlocked. There is no limit to the number of children nodes that a node can have, but a node can only have one parent node.
 
-### Alien Suspiciousness
+## Alien Suspiciousness
 
-### Guard Types
+## Guard Types
 
-#### 16.1 What are your different guard types (including sprites/models)? How do they work?
+### 16.1 What are your different guard types (including sprites/models)? How do they work?
 
 All guards will have basic line of sight detection, however only some guards will be vulnerable to being distracted. The alien player can select a guard to see if they have any vulnerabilities. While vulnerabilities will not be too obviously stated, information such as the guard’s favourite song is an indicator of a vulnerability. All guards will have the same base model, but may have different hairstyles. These hairstyles have no relation to guard behaviour and is simply for the human to differentiate between guards. 
 
-#### 16.2 Do they follow predictable patterns? AI? Some combination?
+### 16.2 Do they follow predictable patterns? AI? Some combination?
 While some guards may simply be stationary, most guards will follow a unique patrol route. These routes can be observed by the players to determine their patterns. These patrol routes can only be temporarily disturbed through player detection or alien distractions (such as phone or radio). The guards will always resume patrolling when the distractions end. Guard behaviour has no random element and is therefore completely predictable once their patterns are learned through observation.
 
-#### 16.3 How do they react to players?
+### 16.3 How do they react to players?
 Upon detection, the guards will begin to chase the human player until sight of the player is lost. This is covered in more detail in the answer to Q13. The alien player cannot be detected by the guards. 
  
-### Pathfinding and AI
-#### 17. What algorithms are you using for pathfinding? AI? etc. If you're using your own algorithms, explain them. If you're using existing algorithms, name them and provide a source.
+## Pathfinding and AI
+### 17. What algorithms are you using for pathfinding? AI? etc. If you're using your own algorithms, explain them. If you're using existing algorithms, name them and provide a source.
 The game uses the navigation and pathfinding provided by the Unity engine. This involves having the engine automatically creating a NavMesh of the maps. This is the area that the guards can navigate through. Each guard is then assigned a NavMesh agent object which is responsible for navigating to a set destination in the NavMesh. Guard patrolling is then achieved by simply cycling through pre-set destination points. When chasing the player, the destination points are set to the player position while they are in sight. Again, this is all done through built in navigation system in Unity. 
  
-### Soft-Locking
+## Soft-Locking
 
-#### 18.1 Can the player soft-lock the game and be forced to restart? How?
+### 18.1 Can the player soft-lock the game and be forced to restart? How?
 The game should not have any situations that force the player to be soft-locked. Failure to perform an action that is time sensitive will always either result in the player being caught or allow for the action to be performed again at some point.
 
-#### 18.2 Can you guarantee this won’t happen? How?
+### 18.2 Can you guarantee this won’t happen? How?
 The game’s challenges will all be designed with preventing soft-locking in mind, although it is impossible to completely prevent. Situations such as wall glitches or mixing many states can often result in the player being in a state where they are unable to progress. Should this happen, the only recourse would be to restart the game using the pause menu. The design of all of the levels will attempt to reduce the chance that the player will end up in a non-progressable state.
