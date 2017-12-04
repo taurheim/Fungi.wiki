@@ -107,6 +107,8 @@ Here obstacles will refer to challenges which involve physical coordination (spe
 **Timed Challenges:** These challenges force the players to complete physical coordination tasks within the allotted time in order to proceed. 
 Exploration: These challenges encourage the players to venture to dangerous locations, otherwise unnecessary to the basic completion of the level to acquire special items. This items may sometimes provide functional attributes as well as non-functional attributes. 
 
+**Alien Conversation:** These challenges are for the alien-player only! Pop-ups will appear on the alien’s screen prompting them that a particular event is happening which they must respond to, providing conversational challenges. For example, “Bob the Alien: 'Hey, whatchya working on over there? Didn’t know you were transferred to the tech department'" or “Leila the Alien: 'I’m about to go grab a coffee, do you want anything?'". Between two and four options will be available as responses for the player—some will cause the other aliens to become suspicious of the player, increasing the suspiciousness-level of the alien-player, and others will not. Sometimes intel from clicking on guard nodes and other nodes may help the player respond to these events. These popups will be placed randomly on the map screen, often obstructing important elements, but can be dragged out of the way. They also have timers attached to them. The longer the player takes to respond to the event, the more suspiciousness is added.
+
 #### Puzzles:
 Here puzzles will refer to the challenges which involve logic (deduction and decoding), pattern recognition (static and dynamic), conflict(strategy/tactics) memory, knowledge, and conceptual reasoning.
 
@@ -297,6 +299,13 @@ The only interactions that the alien player can have with a node is to unlock it
 As mentioned above, once a node is unlocked it can be completed. Once a node has been completed, all children nodes are marked as unlocked. There is no limit to the number of children nodes that a node can have, but a node can only have one parent node.
 
 ## Alien Suspiciousness
+### 15.1 How does the suspicion system work for the alien player?
+Each level has some number of pre-programmed event pop-ups, which appear on the alien’s screen prompting them that a particular event is happening that must be responded to, as described in section 4.2 under Obstacles: Alien Conversation. These pop-ups are displayed at random times and in random locations, although the total number of pop-ups can be adjusted per level.
+
+Both failing to select a correct response and taking too long to respond add to the alien-player's suspiciousness level. Picking the wrong response adds 10 suspiciousness points, and every 5 seconds of time passed without responding to an event adds another 5 suspiciousness points. After 20 seconds the pop-up times out and disappears, also adding 10 suspiciousness points. These are the only events that add to the alien-player's suspiciousness.
+
+### 15.2 What levels of suspicion trigger what results?
+The only result triggered by a suspicion-level is a loss of the game, when it reaches the defined maximum value. Currently it will be set to 100, although this may change after play-testing. Similar to Octodad, the player gets caught when they have performed too many suspicious actions, and both players must restart the level.
 
 ## Guard Types
 
