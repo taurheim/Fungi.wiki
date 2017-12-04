@@ -88,7 +88,7 @@ Levels are designed to look like the interior of an alien spaceship. Different l
 
 ### 4.2 What are the puzzles/obstacles/enemies in each? For each puzzle, how is a player expected to solve it?
 
-#### Enemies:
+### Enemies:
 
 **Guard:** All enemy units are within the class of alien guard. These enemies share basic humanoid traits aside from their alien variations (eye size, head shape, etc.) Guards have basic conal sight with a set range in the direction the the guard is facing. Upon sight of the human player, the guard will be alerted and begin pursuit, traversing towards the human player. If the human player collides with the alien, the human player will enter the “caught state”, and the alien will return to its last location before the pursuit was initiated (player will follow, details in section 9: failure). If the player manages to evade the guard, the guard will return to its last location before the pursuit was initiated. Guards may be alerted (distracted) by other occurrences such as sound, lighting, curiosity and interests. Each guard has personalised traits which may be useful to the players.
 
@@ -97,19 +97,20 @@ Levels are designed to look like the interior of an alien spaceship. Different l
 **Guard(Patrol):** This enemy will path to predetermined location nodes indefinitely, unless altered.
 **Guard(exploitable):** This enemy is not affected by basic distractions, but hold unique traits which may be exploited by the players.
  
-#### Obstacles:
+### Obstacles:
 Here obstacles will refer to challenges which involve physical coordination (speed, accuracy, timing), time (beat the clock), Conflict (stealth) and exploration. 
 
 **Human Player Navigation:** This is a class of obstacles involving successful human player navigation through the world.  This is commonly used in conjunction with other challenges.
 
 **Physical Coordination Guard Avoidance:** Obstacles of this class require the human player to avoid being detected by guards via basic movement, hiding (stealth), and timing. If detected, the player must attempt to evade the pursuing guard.
 
-**Timed Challenges:** These challenges force the players to complete physical coordination tasks within the allotted time in order to proceed. 
-Exploration: These challenges encourage the players to venture to dangerous locations, otherwise unnecessary to the basic completion of the level to acquire special items. This items may sometimes provide functional attributes as well as non-functional attributes. 
+**Timed Challenges:** These challenges force the players to complete physical coordination tasks within the allotted time in order to proceed.
+ 
+**Exploration:** These challenges encourage the players to venture to dangerous locations, otherwise unnecessary to the basic completion of the level to acquire special items. This items may sometimes provide functional attributes as well as non-functional attributes. 
 
 **Alien Conversation:** These challenges are for the alien-player only! Pop-ups will appear on the alien’s screen prompting them that a particular event is happening which they must respond to, providing conversational challenges. For example, “Bob the Alien: 'Hey, whatchya working on over there? Didn’t know you were transferred to the tech department'" or “Leila the Alien: 'I’m about to go grab a coffee, do you want anything?'". Between two and four options will be available as responses for the player—some will cause the other aliens to become suspicious of the player, increasing the suspiciousness-level of the alien-player, and others will not. Sometimes intel from clicking on guard nodes and other nodes may help the player respond to these events. These popups will be placed randomly on the map screen, often obstructing important elements, but can be dragged out of the way. They also have timers attached to them. The longer the player takes to respond to the event, the more suspiciousness is added.
 
-#### Puzzles:
+### Puzzles:
 Here puzzles will refer to the challenges which involve logic (deduction and decoding), pattern recognition (static and dynamic), conflict(strategy/tactics) memory, knowledge, and conceptual reasoning.
 
 **Cooperative Guard Avoidance (CGA):** This is a class of puzzles often used in conjunction with other puzzles. As a cooperative experience, guard avoidance becomes a puzzle as players must now rely on strategy and tactics as a team to overcome. These involve the transfer of information from one player to another. 
