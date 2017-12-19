@@ -14,6 +14,6 @@ TESTS can be found at "Fungi/Follicle Abduction/Assets/Tests" [Repository Link](
 
 The SKYBOX can be found at "Fungi/Follicle Abduction/Assets/Stellar Sky/" [Repository Link](https://github.com/taurheim/Fungi/tree/master/Follicle%20Abduction/Assets/Stellar%20Sky)
 
-STANDARD ASSETS, which are used for the first person controller, can be found at "Fungi/Follicle Abduction/Assets/Standard Assets/"[Repository Link](https://github.com/taurheim/Fungi/tree/master/Follicle%20Abduction/Assets/Standard%20Assets)
+STANDARD ASSETS, which are used for the first person controller, can be found at "Fungi/Follicle Abduction/Assets/Standard Assets/" [Repository Link](https://github.com/taurheim/Fungi/tree/master/Follicle%20Abduction/Assets/Standard%20Assets)
 
 
