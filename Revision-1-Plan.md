@@ -52,4 +52,4 @@ Taking into consideration the issues and suggestions we have received, we have c
 | Aesthetic Suggestions | #66, #115 |
 | Performance | #20, #91, #110 |
 
-Further tagging can be seen in the Github issues themselves.
+More detailed tagging can be seen in the Github issues themselves.
