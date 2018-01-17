@@ -16,7 +16,9 @@ As a team, we will refresh all our documents over the course of the semester. De
 
 # Implementation Revision Plan
 
-Taking into consideration the issues and suggestions we have received, we have created a high-level plan for all the tasks we would like to complete before the final demo, in order of priority. The most essential tasks are those prioritized 1 through 8, as they address all the highlighted fixes/issues for the game in its current state. Tasks prioritized 9 onwards are further improvements on the game itself, which we hope to get to. We will certainly work on these tasks concurrently, as they have been assigned to different members of the team.
+Taking into consideration the issues and suggestions we have received, we have created a high-level plan for all the tasks we would like to complete before the final demo, in order of priority. The most essential tasks are those prioritized 1 through 8, as they address all the highlighted fixes/issues for the game in its current state. Tasks prioritized 9 onwards are further improvements and polish, such as aesthetic and level-design improvements. We will work on these tasks concurrently, as they have been assigned to different members of the team.
+
+The task descriptions often refer to issue categories. We grouped the tester-created issues into categories in order to make them easier to approach. The issues are categorized in the final section of this document, and are also viewable as tags through the repository issues page.
 
 | Priority | Tasks | Description | Assigned To |
 | ------- | ------- | ------- | ------- | 
