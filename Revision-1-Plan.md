@@ -40,18 +40,18 @@ The task descriptions often refer to issue categories. We grouped the tester-cre
 
 | Category | Issues |
 | -------- | -------- |
-| Sound     | #5, #71, #112 |
-| Menu | #4, #6, #39, #41, #43, #68, #80, #81, #95, #96, #113 |
-| Camera/Movement | #8, #14, #25, #45, #83, #90, #100, #105, #106 #107, #111 |
-| Networking | #9, #44, #50, #51, #52, #53, #55, #61, #67, #77, #78, #88, #99, #101, #102, #103 #104,  |
-| Level 1 | #11, #15, #16, #22, #35, #36, #46, #57, #59, #65, #82, #84, #93, #94, #97, #98, #108 |
-| Level 2 | #26, #27, #28, #42, #64, #73, #106, #117, #118, |
-| Level 3 | #29, #30, #31, #32, #37, #47, #69, #70, #78, #79, #86 |
-| AI | #10, #49, #75|
-| Game Design | #7, #60, #62, #63, #74, #76, |
-| In-Game Interface | #12, #17,, #18, #19, #72, #85, #87, #89, #92, #116 |
-| Miscellaneous Bugs | #3, #13, #24, #34, #48, #56, #58 |
-| Aesthetic Suggestions | #66, #115 |
-| Performance | #20, #91, #110 |
+| Sound     | [#5](../issues/5), [#71](../issues/71), [#112](../issues/112) |
+| Menu | [#4](../issues/4), [#6](../issues/6), [#39](../issues/39), [#41](../issues/41), [#43](../issues/43), [#68](../issues/68), [#80](../issues/80), [#81](../issues/81), [#95](../issues/95), [#96](../issues/96), [#113](../issues/113) |
+| Camera/Movement | [#8](../issues/8), [#14](../issues/14), [#25](../issues/25), [#45](../issues/45), [#83](../issues/83), [#90](../issues/90), [#100](../issues/100), [#105](../issues/105), [#106](../issues/106) [#107](../issues/107), [#111](../issues/111) |
+| Networking | [#9](../issues/9), [#44](../issues/44), [#50](../issues/50), [#51](../issues/51), [#52](../issues/52), [#53](../issues/53), [#55](../issues/55), [#61](../issues/61), [#67](../issues/67), [#77](../issues/77), [#78](../issues/78), [#88](../issues/88), [#99](../issues/99), [#101](../issues/101), [#102](../issues/102), [#103](../issues/103) [#104](../issues/104),  |
+| Level 1 | [#11](../issues/11), [#15](../issues/15), [#16](../issues/16), [#22](../issues/22), [#35](../issues/35), [#36](../issues/36), [#46](../issues/46), [#57](../issues/57), [#59](../issues/59), [#65](../issues/65), [#82](../issues/82), [#84](../issues/84), [#93](../issues/93), [#94](../issues/94), [#97](../issues/97), [#98](../issues/98), [#108](../issues/108) |
+| Level 2 | [#26](../issues/26), [#27](../issues/27), [#28](../issues/28), [#42](../issues/42), [#64](../issues/64), [#73](../issues/73), [#106](../issues/106), [#117](../issues/117), [#118](../issues/118), |
+| Level 3 | [#29](../issues/29), [#30](../issues/30), [#31](../issues/31), [#32](../issues/32), [#37](../issues/37), [#47](../issues/47), [#69](../issues/69), [#70](../issues/70), [#78](../issues/78), [#79](../issues/79), [#86](../issues/86) |
+| AI | [#10](../issues/10), [#49](../issues/49), [#75](../issues/75) |
+| Game Design | [#7](../issues/7), [#60](../issues/60), [#62](../issues/62), [#63](../issues/63), [#74](../issues/74), [#76](../issues/76), |
+| In-Game Interface | [#12](../issues/12), [#17](../issues/17),, [#18](../issues/18), [#19](../issues/19), [#72](../issues/72), [#85](../issues/85), [#87](../issues/87), [#89](../issues/89), [#92](../issues/92), [#116](../issues/116) |
+| Miscellaneous Bugs | [#3](../issues/3), [#13](../issues/13), [#24](../issues/24), [#34](../issues/34), [#48](../issues/48), [#56](../issues/56), [#58](../issues/58) |
+| Aesthetic Suggestions | [#66](../issues/66), [#115](../issues/115) |
+| Performance | [#20](../issues/20), [#91](../issues/91), [#110](../issues/110) |
 
 More detailed tagging can be seen in the Github issues themselves.
