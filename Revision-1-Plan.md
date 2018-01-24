@@ -16,26 +16,28 @@ As a team, we will refresh all our documents over the course of the semester. De
 
 # Implementation Revision Plan
 
-Taking into consideration the issues and suggestions we have received, we have created a high-level plan for all the tasks we would like to complete before the final demo, in order of priority. The most essential tasks are those prioritized 1 through 8, as they address all the highlighted fixes/issues for the game in its current state. We prioritized them based on how important they are to the perceived functionality and enjoyment of the game. Tasks prioritized 9 onwards are further improvements and polish, such as aesthetic and level-design improvements. We will work on these tasks concurrently, as they have been assigned to different members of the team.
+Taking into consideration the issues and suggestions we have received, we have created a high-level plan for all the tasks we would like to complete before the final demo. We will work on these tasks concurrently, as they have been assigned to different members of the team.
 
 The task descriptions often refer to issue categories. We grouped the tester-created issues into categories in order to make them easier to approach. The issues are categorized in the final section of this document, and are also viewable as tags through the repository issues page.
 
+Tasks are prioritized by their importance to the functionality and enjoyment of the game, as well as their feasibility in terms of time and difficulty to complete. The high priority tasks are fixes for the most glaring issues in our game as it currently exists. The medium priority tasks are fixes and improvements that were noted by many testers, however are less essential, but still relatively easy to implement. The low priority tasks include some nice-to-haves, such as aesthetic improvements, as well as some larger tasks that will be more time-consuming and also dependant on the prior completion of the higher-priority tasks, such as creating new levels.
+
 | Priority | Tasks | Description | Assigned To |
 | ------- | ------- | ------- | ------- | 
-| 1 | Basic Asset Fixes | Many small bugs with assets, especially physical interactions/collisions between them. | All |
-| 2 | Alien AI | Many issues regarding alien pathfinding and human player capture | Joseph | 
-| 3 | Pickups / Level Goals | Ensure fuel cells can be picked up by player and have level objectives trigger the loading of a new level | Chris | 
-| 4 | Networking | Game state consistency between players needs improvement. See Networking issues category. | Niko | 
-| 5 | Menus | Address Menu issues category, primarily creating a pause screen and allowing in-game access to the main-menu. | Cole |
-| 6 | In-Game Interfaces | Address issues in the In-Game Interface issue category, especially creating a more informative HUD and improving the usability of the Alien View. | Vicky |
-| 7 | Individual Level Issues | Add missing colliders for walls and fix misplaced objects. Check all level-specific issues, determine if they have been fixed by the above fixes, and if not address them now. | Joseph |
-| 8 | Remaining Issues | Address technical issues in remaining relevant categories (Miscellaneous, Performance, Camera/Movement) | All |
-| 9 | Instructional Intro / Story / Tutorial | Create dialog or instructions to inform the players of the level objectives. | Joseph | 
-| 10 | End of Game | Create an ending sequence or level for the game where the player escapes. | Joseph | 
-| 11 | Level Design | Improve and expand significantly on current design, creating more interesting gameplay. Design an additional 2 levels as well. Refer to some of the suggestions in the Game Design issues category. | Chris | 
-| 12 | Sound | Address issues in Sound category, especially adding sound-effects for different actions and objects in the game.  | Vicky and Cole | 
-| 13 | Polish Art | Add more textures and animations. Explore atmospheric/environmental graphics effects and shaders. Consider suggestions from the Aesthetic Suggestions issue category. | Vicky and Cole | 
-| 14 | Create New Levels | Implement new levels based on the new designs. Should be simpler to do once we fix many of the existing bugs | All |
+| High | Basic Asset Fixes | Many small bugs with assets, especially physical interactions/collisions between them. | All |
+| High | Alien AI | Many issues regarding alien pathfinding and human player capture | Joseph | 
+| High | Pickups / Level Goals | Ensure fuel cells can be picked up by player and have level objectives trigger the loading of a new level | Chris | 
+| High | Networking | Game state consistency between players needs improvement. See Networking issues category. | Niko | 
+| High | Menus | Address Menu issues category, ensuring that menus work as expected and only appear when appropriate. Also create a pause screen and allowing in-game access to the main-menu. | Cole |
+| High | Individual Level Issues | Add missing colliders for walls and fix misplaced objects. Check all level-specific issues, determine if they have been fixed by the above fixes, and if not address them now. | Joseph |
+| Medium | In-Game Interfaces | Address issues in the In-Game Interface issue category, especially creating a more informative HUD and improving the usability of the Alien View. | Vicky |
+| Medium | Remaining Technical Issues | Address technical issues in remaining relevant categories (Miscellaneous, Performance, Camera/Movement) | All |
+| Medium | Instructional Intro / Story / Tutorial | Create dialog or instructions to inform the players of the level objectives. | Joseph | 
+| Low | Level Design | Improve and expand significantly on current design, creating more interesting gameplay. Design an additional 2 levels as well. Refer to some of the suggestions in the Game Design issues category. | Chris | 
+| Low | Create New Levels | Implement new levels based on the new designs. Should be simpler to do once we fix many of the existing bugs | All |
+| Low | End of Game | Create an ending sequence or level for the game where the player escapes. | Joseph | 
+| Low | Sound | Address issues in Sound category, especially adding sound-effects for different actions and objects in the game.  | Vicky and Cole | 
+| Low | Polish Art | Add more textures and animations. Explore atmospheric/environmental graphics effects and shaders. Consider suggestions from the Aesthetic Suggestions issue category. | Vicky and Cole | 
 
 # Categorization of GitHub Issues
 
