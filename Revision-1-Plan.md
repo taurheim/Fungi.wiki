@@ -53,6 +53,7 @@ The task descriptions often refer to issue categories. We grouped the tester-cre
 | Miscellaneous Bugs | [#3](../issues/3), [#13](../issues/13), [#24](../issues/24), [#34](../issues/34), [#48](../issues/48), [#56](../issues/56), [#58](../issues/58) |
 | Aesthetic Suggestions | [#66](../issues/66), [#115](../issues/115) |
 | Performance | [#20](../issues/20), [#91](../issues/91), [#110](../issues/110) |
+
 In addition to categorizing the issues above, we have gone through the issues and added tags to issues that further help to categorize them. During this process, issues were tagged as [duplicate](../labels/duplicate) and [wontfix](../labels/duplicate), which reduced the number of open issues from 118 to 75. The remainder of the issues can be found under the following tags:
 
 * [bug](../labels/bug) (59 open)
