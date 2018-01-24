@@ -55,3 +55,14 @@ The task descriptions often refer to issue categories. We grouped the tester-cre
 | Performance | [#20](../issues/20), [#91](../issues/91), [#110](../issues/110) |
 
 More detailed tagging can be seen in the Github issues themselves.
+
+# Features to be Added
+
+We have received a lot of feedback and suggestions that can be addressed by implementing additional features. The following chart outlines what features will be added, why they will be added, and what issues they address.
+
+| Feature | Rationale | Related Issue(s) |
+| ------- | --------- | -------- |
+| Introduction Dialog/Cutscene | Provides the players with backstory and context to the game  | #7 |
+| Puzzle Tutorials/Dialog | Minimizes confusion regarding the in-game puzzles and challenges | #12, #60, #62, #63 |
+| Additional levels | Extend the length of gameplay and allows for more complex combination of challenges to be added. | #76 |
+| Menu that can be accessed during gameplay | Allows the players to switch between levels without restarting the game | #18, #89 |
