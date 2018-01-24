@@ -55,19 +55,19 @@ The task descriptions often refer to issue categories. We grouped the tester-cre
 | Performance | [#20](../issues/20), [#91](../issues/91), [#110](../issues/110) |
 In addition to categorizing the issues above, we have gone through the issues and added tags to issues that further help to categorize them. During this process, issues were tagged as [duplicate](../labels/duplicate) and [wontfix](../labels/duplicate), which reduced the number of open issues from 118 to 75. The remainder of the issues can be found under the following tags:
 
-[bug](../labels/bug) (59 open)
-[enhancement](../labels/enhancement) (16 open)
-[AI](../labels/ai) (5 open)
-[camera/movement](../labels/camera%2Fmovement) (7 open)
-[game design](../labels/game design) (3 open)
-[in-game interface](../labels/in-game interface) (17 open)
-[level1](../labels/level1) (8 open)
-[level2](../labels/level2) (7 open)
-[level3](../labels/level3) (11 open)
-[menu](../labels/menu) (8 open)
-[networking](../labels/networking) (11 open)
-[performance](../labels/performance) (3 open)
-[sound](../labels/sound) (2 open)
+* [bug](../labels/bug) (59 open)
+* [enhancement](../labels/enhancement) (16 open)
+* [AI](../labels/ai) (5 open)
+* [camera/movement](../labels/camera%2Fmovement) (7 open)
+* [game design](../labels/game design) (3 open)
+* [in-game interface](../labels/in-game interface) (17 open)
+* [level1](../labels/level1) (8 open)
+* [level2](../labels/level2) (7 open)
+* [level3](../labels/level3) (11 open)
+* [menu](../labels/menu) (8 open)
+* [networking](../labels/networking) (11 open)
+* [performance](../labels/performance) (3 open)
+* [sound](../labels/sound) (2 open)
 
 While adding these tags, we observed some common threads in the bugs:
 
