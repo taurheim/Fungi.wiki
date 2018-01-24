@@ -62,7 +62,7 @@ We have received a lot of feedback and suggestions that can be addressed by impl
 
 | Feature | Rationale | Related Issue(s) |
 | ------- | --------- | -------- |
-| Introduction Dialog/Cutscene | Provides the players with backstory and context to the game  | #7 |
-| Puzzle Tutorials/Dialog | Minimizes confusion regarding the in-game puzzles and challenges | #12, #60, #62, #63 |
-| Additional levels | Extend the length of gameplay and allows for more complex combination of challenges to be added. | #76 |
-| Menu that can be accessed during gameplay | Allows the players to switch between levels without restarting the game | #18, #89 |
+| Introduction Dialog/Cutscene | Provides the players with backstory and context to the game  | [#7](../issues/7) |
+| Puzzle Tutorials/Dialog | Minimizes confusion regarding the in-game puzzles and challenges | [#12](../issues/12), [#60](../issues/60), [#62](../issues/62), [#63](../issues/63) |
+| Additional levels | Extend the length of gameplay and allows for more complex combination of challenges to be added | [#76](../issues/76) |
+| Menu that can be accessed during gameplay | Allows the players to switch between levels without restarting the game | [#18](../issues/18), [#89](../issues/89) |
