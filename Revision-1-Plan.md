@@ -16,7 +16,7 @@ As a team, we will refresh all our documents over the course of the semester. De
 
 # Implementation Revision Plan
 
-Taking into consideration the issues and suggestions we have received, we have created a high-level plan for all the tasks we would like to complete before the final demo, in order of priority. The most essential tasks are those prioritized 1 through 8, as they address all the highlighted fixes/issues for the game in its current state. Tasks prioritized 9 onwards are further improvements and polish, such as aesthetic and level-design improvements. We will work on these tasks concurrently, as they have been assigned to different members of the team.
+Taking into consideration the issues and suggestions we have received, we have created a high-level plan for all the tasks we would like to complete before the final demo, in order of priority. The most essential tasks are those prioritized 1 through 8, as they address all the highlighted fixes/issues for the game in its current state. We prioritized them based on how important they are to the perceived functionality and enjoyment of the game. Tasks prioritized 9 onwards are further improvements and polish, such as aesthetic and level-design improvements. We will work on these tasks concurrently, as they have been assigned to different members of the team.
 
 The task descriptions often refer to issue categories. We grouped the tester-created issues into categories in order to make them easier to approach. The issues are categorized in the final section of this document, and are also viewable as tags through the repository issues page.
 
@@ -32,9 +32,10 @@ The task descriptions often refer to issue categories. We grouped the tester-cre
 | 8 | Remaining Issues | Address technical issues in remaining relevant categories (Miscellaneous, Performance, Camera/Movement) | All |
 | 9 | Instructional Intro / Story / Tutorial | Create dialog or instructions to inform the players of the level objectives. | Joseph | 
 | 10 | End of Game | Create an ending sequence or level for the game where the player escapes. | Joseph | 
-| 11 | Level Design | Improve and expand on current design, creating more interesting gameplay. Refer to some of the suggestions in the Game Design issues category.| Chris | 
+| 11 | Level Design | Improve and expand significantly on current design, creating more interesting gameplay. Design an additional 2 levels as well. Refer to some of the suggestions in the Game Design issues category. | Chris | 
 | 12 | Sound | Address issues in Sound category, especially adding sound-effects for different actions and objects in the game.  | Vicky and Cole | 
 | 13 | Polish Art | Add more textures and animations. Explore atmospheric/environmental graphics effects and shaders. Consider suggestions from the Aesthetic Suggestions issue category. | Vicky and Cole | 
+| 14 | Create New Levels | Implement new levels based on the new designs. Should be simpler to do once we fix many of the existing bugs | All |
 
 # Categorization of GitHub Issues
 
@@ -93,5 +94,5 @@ We have received a lot of feedback and suggestions that can be addressed by impl
 | ------- | --------- | -------- |
 | Introduction Dialog/Cutscene | Provides the players with backstory and context to the game  | [#7](../issues/7) |
 | Puzzle Tutorials/Dialog | Minimizes confusion regarding the in-game puzzles and challenges | [#12](../issues/12), [#60](../issues/60), [#62](../issues/62), [#63](../issues/63) |
-| Additional levels | Extend the length of gameplay and allows for more complex combination of challenges to be added | [#76](../issues/76) |
+| Additional levels | Extend the length of gameplay and allows for more complex combination of challenges to be added. Aiming for 2 new levels. | [#76](../issues/76) |
 | Menu that can be accessed during gameplay | Allows the players to switch between levels without restarting the game | [#18](../issues/18), [#89](../issues/89) |
