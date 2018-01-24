@@ -53,8 +53,36 @@ The task descriptions often refer to issue categories. We grouped the tester-cre
 | Miscellaneous Bugs | [#3](../issues/3), [#13](../issues/13), [#24](../issues/24), [#34](../issues/34), [#48](../issues/48), [#56](../issues/56), [#58](../issues/58) |
 | Aesthetic Suggestions | [#66](../issues/66), [#115](../issues/115) |
 | Performance | [#20](../issues/20), [#91](../issues/91), [#110](../issues/110) |
+In addition to categorizing the issues above, we have gone through the issues and added tags to issues that further help to categorize them. During this process, issues were tagged as [duplicate](../labels/duplicate) and [wontfix](../labels/duplicate), which reduced the number of open issues from 118 to 75. The remainder of the issues can be found under the following tags:
 
-More detailed tagging can be seen in the Github issues themselves.
+[bug](../labels/bug) (59 open)
+[enhancement](../labels/enhancement) (16 open)
+[AI](../labels/ai) (5 open)
+[camera/movement](../labels/camera%2Fmovement) (7 open)
+[game design](../labels/game design) (3 open)
+[in-game interface](../labels/in-game interface) (17 open)
+[level1](../labels/level1) (8 open)
+[level2](../labels/level2) (7 open)
+[level3](../labels/level3) (11 open)
+[menu](../labels/menu) (8 open)
+[networking](../labels/networking) (11 open)
+[performance](../labels/performance) (3 open)
+[sound](../labels/sound) (2 open)
+
+While adding these tags, we observed some common threads in the bugs:
+
+1. The interface provided to the player both lacks functionality and causes confusion about the goals of the game
+2. We are missing a tutorial section in which the player is able to learn how to play the game. This is mentioned in [#7](../issues/7), as well as being implicit in issues such as [#63](../issues/63).
+3. The networking of the game needs to be streamlined to reduce confusion - both the UI and the functionality need to be tweaked.
+4. The majority of the rest of the issues are bugs to do with small issues with collision, AI, and sound. 
+
+There was a small list of bugs that recieved the most duplicates, indicating that they were easy to find or caused significant issues to the user. 
+
+1. [#11](../issues/11) - likely due to the fact that these types of issues are the most commonly thought of "game bugs" - clipping outside the map, finding hidden areas, etc.
+2. [#28](../issues/28) - the version of the game that was released did not have full continuity between menus and levels. A number of issues were addressing this so we combined them all into #28.
+3. [#7](../issues/7) - this issue provides strong direction moving forward to enhance the tutorial/instructional aspects of the game to make the objectives and pathways more clear throughout the game.
+
+Broad ownership of issues has been assigned above, and the git assignees system will be used as team members pull issues down to fix them.
 
 # Features to be Added
 
