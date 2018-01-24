@@ -7,7 +7,7 @@ As a team, we will refresh all our documents over the course of the semester. De
 | Document | Plan | 
 | -------- | -------- |
 | High Concept Document | Add any changes to the game. Explain the games multiplayer aspects and player communication. Expand on how the puzzles will work and whether or not they will remain the same each play through. | 
-| Requirements Document | Address feedback (significant) and update requirements. Explain in broad terms the genre and theme of the game. Update the stakeholders. Add missing use cases. Add missing requirements(Which options can be changed from the menu? What can players do in a lobby? Is there a requirement that each level contains puzzles? How many levels will there be? What kinds of levels?). Address feedback to specific requirements(11-1, 11-6, 12-1, 12-2, 12-3, 12-7)|
+| Requirements Document | Address feedback and update requirements. Explain in broad terms the genre and theme of the game. Update the stakeholders. Add missing use cases. Add missing requirements(Which options can be changed from the menu? What can players do in a lobby? Is there a requirement that each level contains puzzles? How many levels will there be? What kinds of levels?). Address feedback to specific requirements(11-1, 11-6, 12-1, 12-2, 12-3, 12-7)|
 | Testing Guide | Address feedback, test requirements that were previously missed(9-3, 9-9, 9-18, 9-23, 9-29, 9-34), and add new tests for new features. Add hyperlinking between requirements and V&V.| 
 | Art Guide |  Update to reflect any changes or additions.  |
 | Design Document | Address feedback, add level-design mock-ups, puzzle breakdowns, and update to reflect changes in the game.
