@@ -84,16 +84,9 @@ Any constraints specified by the Unity team, as well as the Unity engine.
 * **Online Database**
 Any constraints specified by the currently undetermined online database service. This may include storage, transfer, and access restrictions.
 
-
 ### Off-the-Shelf Software
 * **Unity Personal:**
 Usable for free given annual gross revenue does not exceed $100k. Given the scope and goals of this project, this constraint should not be an issue.
-
-* **Blender:**
-Free model making software. This may be used to create our 3D models.
-
-* **Autodesk Maya:**
-Educational Version is free to use with limited features. Any products created using Maya are not eligible for sales.
 
 ### Anticipated Workplace Environment
 The game is expected to be played on laptop or desktop computers with medium hardware specifications. All such devices are expected to be equipped with mouse/keyboard or other game input devices.
