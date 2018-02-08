@@ -27,7 +27,7 @@ Follicle Abduction is a video game we are creating for the Software Engineering 
 
 ### Goals
 
-Our primary goal for this project is to gain valuable knowledge and experience in game design and development. We hope to demonstrate our increasing skill set, and use it to produce a unique enjoyable experience for our target audience.
+Our primary goal for this project is to create a unique asymmetric sci-fi co-op game packed with puzzle and stealth challenges. In the process of creating the game, we hope to demonstrate our increasing skill set, and use it to produce a unique enjoyable experience for our target audience.
 
 
 ## Stakeholders
