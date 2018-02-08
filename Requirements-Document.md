@@ -1702,8 +1702,10 @@ Requirements in this section are specific to when the player is playing the role
 
 | Asset Type | Number Required | Rationale |
 |:----------:|:---------------:|-----------|
-| Model | 17+| One model is required for the main human character, at least one for the guards, at least ten for level decoration, and at least five for puzzle objects.
-| Texture | 19+ | One texture is required for the main human character, at least one for the guards, at least 10 for level decoration, at least five for puzzle objects, one for level walls, and one for level floors. |
+| Character Models | 2+ | A human model for cut-scenes, at least one alien guard model. |
+| Object Models | 11+ | Fuel cell pick-up, telephone, radio, button, chair, other miscellaneous props for setting the scenes, 5+ hair models for the alien guards.
+| Scenery Models | 10+ | Doors, bookshelves, escape pod, the alien console, 4+ variations of walls, floors, 
+| General Textures | 23+ | One texture is required for each listed model. |
 | Map Icons | 9+ | One icon is required for the main human character, one for the guards, at least five for puzzles, one for doors and one for nodes.|
 
 
