@@ -46,6 +46,9 @@ Dan is an assistant to Dr. Carette, providing more regular and direct guidance t
 * Academic Integrity Officer, McMaster University. 
 Will ensure all course work is original and devoid of any violations within Academic Integrity. 
 
+* Judges
+Will judge our final demo and presentation.
+
 **Users:**
 * **Players**
  Include the stakeholders listed above, as well as ourselves, our friends, families, and potential employers. The players want the game to be fun and impressive.
