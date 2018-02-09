@@ -2196,13 +2196,13 @@ There are no longetivity requirements.
   </tr>
   <tr>
     <td><b>Rationale</b></td>
-    <td colspan="2">The game is created for the purpose of demonstrating the developers' skill sets with a ten minute presentation.</td>
+    <td colspan="2">The game is created for the purpose of demonstrating the developers' skill sets with a fifteen minute presentation.</td>
   </tr>
   <tr>
     <td><b>Fit Criterion</b></td>
     <td colspan="2"> 
       <ul>
-        <li>The game can be played for a minimum of 10 minutes </li>
+        <li>The game can be played for a minimum of 15 minutes </li>
       </ul> 
     </td>
   </tr>
