@@ -2401,3 +2401,15 @@ Users with some experience playing video games should need little training. The 
 
 ## Ideas for Solutions
 - Use free low poly models from the unity asset store to save development time
+
+## Appendix
+### User Survey
+A number of users shall play the game to completion and be asked the following questions:
+
+| Question No. | Question | Options | 
+|:---:|----------|----------|
+|1|Were the controls easy to learn?|Yes / No|
+|2|How difficult was it to learn the game objectives?|Too Difficult / Acceptable / Too Easy|
+|3|Did you notice any lag between the controls you pressed and what was displayed?|Yes / No|
+|4|Did you notice any network lag or lack of synchronization between you and your partner?|Yes / No|
+|5|How did you find the level loading times?|Too long / Acceptable|
