@@ -1541,7 +1541,7 @@ Requirements in this section are specific to when the player is playing the role
 <td colspan=2><b>Type:</b> Functional</td>
 </tr>
 <tr>
-<td><b>PUC: </b>9</td>
+<td><b>PUC: </b>9, 10, 11</td>
 <td colspan=2><b>Originator:</b> Cole Huot</td>
 </tr>
 <tr>
@@ -1573,7 +1573,7 @@ Requirements in this section are specific to when the player is playing the role
 <td colspan=2><b>Type:</b> Functional</td>
 </tr>
 <tr>
-<td><b>PUC: </b>9</td>
+<td><b>PUC: </b>8, 11</td>
 <td colspan=2><b>Originator:</b> Cole Huot</td>
 </tr>
 <tr>
@@ -1605,7 +1605,7 @@ Requirements in this section are specific to when the player is playing the role
 <td colspan=2><b>Type:</b> Functional</td>
 </tr>
 <tr>
-<td><b>PUC: </b>9</td>
+<td><b>PUC: </b>3,5,8</td>
 <td colspan=2><b>Originator:</b> Cole Huot</td>
 </tr>
 <tr>
