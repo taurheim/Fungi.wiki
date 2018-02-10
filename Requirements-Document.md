@@ -1734,7 +1734,7 @@ Requirements in this section are specific to when the player is playing the role
     <td><b>Fit Criterion</b></td>
     <td colspan="2"> 
       <ul>
-        <li>The user should be able to learn the controls within 30 seconds of gameplay.</li>
+        <li>The average user should find the controls easy to learn, as measured in the user survey.</li>
       </ul> 
     </td>
   </tr>
@@ -1873,7 +1873,7 @@ Requirements in this section are specific to when the player is playing the role
   </tr>
   <tr>
     <td><b>Description</b> </td>
-    <td colspan="2"></td>
+    <td colspan="2">Players of all skill levels should be able to learn how to play the game.</td>
   </tr>
   <tr>
     <td><b>Rationale</b></td>
@@ -1883,7 +1883,7 @@ Requirements in this section are specific to when the player is playing the role
     <td><b>Fit Criterion</b></td>
     <td colspan="2"> 
       <ul>
-        <li>Players should be able to learn the game objectives and controls within a minute of gameplay.</li>
+        <li>The average user should find that the time it took them to learn the game objectives and controls was acceptable, as measured in the user survey.</li>
       </ul> 
     </td>
   </tr>
@@ -1911,7 +1911,7 @@ Requirements in this section are specific to when the player is playing the role
   </tr>
   <tr>
     <td><b>Description</b></td>
-    <td colspan="2">Players of all skill levels should be able to learn how to play the game.</td>
+    <td colspan="2">Players of all skill levels should be understand the objectives and complete the game.</td>
   </tr>
   <tr>
     <td><b>Rationale</b></td>
@@ -1921,7 +1921,7 @@ Requirements in this section are specific to when the player is playing the role
     <td><b>Fit Criterion</b></td>
     <td colspan="2"> 
       <ul>
-        <li>Players should be able to learn the game objectives and controls within a minute of gameplay.</li>
+        <li>The average user should be able to complete the game.</li>
       </ul> 
     </td>
   </tr>
@@ -1965,7 +1965,7 @@ There are no accessibility requirements.
     <td><b>Fit Criterion</b></td>
     <td colspan="2"> 
       <ul>
-        <li>The game should react to all valid input within 200ms.</li>
+        <li>The average user should not experience any noticeable input lag, as measured in the user survey.</li>
       </ul> 
     </td>
   </tr>
@@ -2001,7 +2001,7 @@ There are no accessibility requirements.
     <td><b>Fit Criterion</b></td>
     <td colspan="2"> 
       <ul>
-        <li>Changes to the game state should be done for both players within one second of each other, there is a assuming stable connection.</li>
+        <li>Assuming there is a stable connection the average user should not experience any noticeable network lag or lack of synchronization, as measured in the user survey.</li>
       </ul> 
     </td>
   </tr>
@@ -2037,7 +2037,7 @@ There are no accessibility requirements.
     <td><b>Fit Criterion</b></td>
     <td colspan="2"> 
       <ul>
-        <li>The time between starting to load a map and being able to control the character should be no longer than 30 seconds.</li>
+        <li>The average user should find level loading times to be acceptable, as measured in the user survey.</li>
       </ul> 
     </td>
   </tr>
@@ -2052,41 +2052,6 @@ There are no accessibility requirements.
   </tr>
 </table>
 
-<table>
-  <tr>
-    <td><b>ID</b>: 12-4</td>
-    <td colspan="2"><b>Type</b>: Non-functional (Performance - Speed and Latency)</td>
-  </tr>
-  <tr>
-    <td><b>PUC</b>: N/A </td>
-    <td colspan="2"><b>Originator</b>: Joseph Manalo (October 17, 2017)</td>
-  </tr>
-  <tr>
-    <td><b>Description</b></td>
-    <td colspan="2">Objective timers should be consistent between players.</td>
-  </tr>
-  <tr>
-    <td><b>Rationale</b></td>
-    <td colspan="2">Discrepancies in objective timers between players can cause frustration and miscommunication</td>
-  </tr>
-  <tr>
-    <td><b>Fit Criterion</b></td>
-    <td colspan="2"> 
-      <ul>
-        <li>Objective timers differ than no more than one second between players, assuming there is a stable connection</li>
-      </ul> 
-    </td>
-  </tr>
-  <tr>
-    <td><b>Priority:</b> High</td>
-    <td><b>Satisfaction:</b> 3</td>
-    <td><b>Dissatisfaction:</b> 4</td>
-  </tr>
-  <tr>
-    <td><b>Conflicts:</b> N/A</td>
-    <td colspan="2"><b>Supporting Material:</b> N/A</td>
-  </tr>
-</table>
 
 ### Precision or Accuracy Requirements
 There are no precision or accuracy requirements.
