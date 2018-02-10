@@ -1535,6 +1535,38 @@ Requirements in this section are specific to when the player is playing the role
 </tr>
 </table>
 
+<table>
+<tr>
+<td><b>ID: </b>9-36</td>
+<td colspan=2><b>Type:</b> Functional</td>
+</tr>
+<tr>
+<td><b>PUC: </b>9</td>
+<td colspan=2><b>Originator:</b> Cole Huot</td>
+</tr>
+<tr>
+<td><b>Description</b></td>
+<td colspan=2>Players must select a level and choose their roles in the lobby screen, after both players have connected.</td>
+</tr>
+<tr>
+<td><b>Rationale</b></td>
+<td colspan=2>The available levels depend on how many levels the players have unlocked. Players can agree upon a role and level before starting the game.</td>
+</tr>
+<tr>
+<td><b>Fit Criterion</b></td>
+<td colspan=2>Players are presented with a level and role select screen after joining the same lobby.</td>
+</tr>
+<tr>
+<td><b>Satisfaction: </b>4</td>
+<td><b>Dissatisfaction: </b>4</td>
+<td><b>Priority: </b>High</td>
+</tr>
+<tr>
+<td><b>Conflicts:</b> N/A</td>
+<td colspan=2><b>Supporting Material:</b> N/A</td>
+</tr>
+</table>
+
 
 ## Look and Feel Requirements
 
