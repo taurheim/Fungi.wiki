@@ -1567,6 +1567,70 @@ Requirements in this section are specific to when the player is playing the role
 </tr>
 </table>
 
+<table>
+<tr>
+<td><b>ID: </b>9-37</td>
+<td colspan=2><b>Type:</b> Functional</td>
+</tr>
+<tr>
+<td><b>PUC: </b>9</td>
+<td colspan=2><b>Originator:</b> Cole Huot</td>
+</tr>
+<tr>
+<td><b>Description</b></td>
+<td colspan=2>The game shall contain at least 3 levels, the last one being an ending level.</td>
+</tr>
+<tr>
+<td><b>Rationale</b></td>
+<td colspan=2>Each level taking 5 minutes to complete would give the game its required play time. A final level is necessary for the game to be won.</td>
+</tr>
+<tr>
+<td><b>Fit Criterion</b></td>
+<td colspan=2>Three levels can be played, and finishing the last level completes the game.</td>
+</tr>
+<tr>
+<td><b>Satisfaction: </b>4</td>
+<td><b>Dissatisfaction: </b>4</td>
+<td><b>Priority: </b>High</td>
+</tr>
+<tr>
+<td><b>Conflicts:</b> N/A</td>
+<td colspan=2><b>Supporting Material:</b> N/A</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td><b>ID: </b>9-38</td>
+<td colspan=2><b>Type:</b> Functional</td>
+</tr>
+<tr>
+<td><b>PUC: </b>9</td>
+<td colspan=2><b>Originator:</b> Cole Huot</td>
+</tr>
+<tr>
+<td><b>Description</b></td>
+<td colspan=2>Each level must contain one or more puzzles which require action from both players.</td>
+</tr>
+<tr>
+<td><b>Rationale</b></td>
+<td colspan=2>For the game play to be interesting, both players must be challenged.</td>
+</tr>
+<tr>
+<td><b>Fit Criterion</b></td>
+<td colspan=2>At least one puzzle on each level exists which challenges both players.</td>
+</tr>
+<tr>
+<td><b>Satisfaction: </b>4</td>
+<td><b>Dissatisfaction: </b>4</td>
+<td><b>Priority: </b>High</td>
+</tr>
+<tr>
+<td><b>Conflicts:</b> N/A</td>
+<td colspan=2><b>Supporting Material:</b> N/A</td>
+</tr>
+</table>
+
 
 ## Look and Feel Requirements
 
