@@ -2503,8 +2503,11 @@ See the [Revision 1 Plan](https://github.com/taurheim/Fungi/wiki/Revision-1-Plan
 
 ## Risks
 - Project cannot be completed on schedule
+- Networking challenges make it difficult to keep a consistent state for both players
 - More assets are required than can be created or found
 - Users do not find the gameplay to be fun
+- Challenging to design enough game-play and puzzles for both players to enjoy simultaneously
+- Run out of time to learn how to created polished visuals in Unity
 - The game has many bugs and is difficult to play
 
 
