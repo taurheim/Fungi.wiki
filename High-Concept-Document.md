@@ -73,7 +73,7 @@ Exploration and Creative play within the game should be made possible through th
 ### Harmonious Design Goals
 
 5. **Seamless Integration of Information Between Players:**  
-Gameplay and execution will consist of both players technically existing in the same game world, but each player's view of that world will differ greatly. It must be insured there are as few inconsistencies between the player worlds as possible to avoid catastrophic errors as well as minor immersion and harmony breaking moments. Players are encouraged to use 3rd party software such as Discord or Skype to maintain constant voice communication with one another.
+Gameplay and execution will consist of both players technically existing in the same game world, but each player's view of that world will differ greatly. It must be insured there are as few inconsistencies between the player worlds as possible to avoid catastrophic errors as well as minor immersion and harmony breaking moments. Players are encouraged to play the game within physical vicinity of each other to enhance the co-operative experience, otherwise, they should use 3rd party software such as Discord or Skype to maintain constant voice communication with one another.
 
 6. **Seamless Connection Between Players:**  
 As a cooperative game, proper information linking and data transfer is essential to the flow of the game. Whereas “Integration of information” focused on successful physical consistencies within the game world, connection between players refers to the time factor synchronization of the two worlds, namely lag. Although internet speeds and geographical location may always produce a certain level of latency, the game state will appear to be synchronized at all times to the two players.
