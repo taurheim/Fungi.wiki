@@ -135,7 +135,7 @@ Here obstacles will refer to challenges which involve physical coordination (spe
  
 **Exploration:** These challenges encourage the players to venture to dangerous locations, otherwise unnecessary to the basic completion of the level to acquire special items. This items may sometimes provide functional attributes as well as non-functional attributes. 
 
-**Alien Conversation:** These challenges are for the alien-player only! Pop-ups will appear on the alien’s screen prompting them that a particular event is happening which they must respond to, providing conversational challenges. For example, “Bob the Alien: 'Hey, whatchya working on over there? Didn’t know you were transferred to the tech department'" or “Leila the Alien: 'I’m about to go grab a coffee, do you want anything?'". Between two and four options will be available as responses for the player—some will cause the other aliens to become suspicious of the player, increasing the suspiciousness-level of the alien-player, and others will not. Sometimes intel from clicking on guard nodes and other nodes may help the player respond to these events. These popups will be placed randomly on the map screen, often obstructing important elements, but can be dragged out of the way. They also have timers attached to them. The longer the player takes to respond to the event, the more suspiciousness is added.
+**Alien Conversation:** These challenges are for the alien-player only! Pop-ups will appear on the alien’s screen blocking them from performing any other actions and prompting them that a particular event is happening which they must respond to, providing conversational challenges. For example, “Bob the Alien: 'Hey, whatchya working on over there? Didn’t know you were transferred to the tech department'" or “Leila the Alien: 'I’m about to go grab a coffee, do you want anything?'". These challenges are simple but may be used to add more stress to the current situation, as they get in the way of completing other challenges.
 
 ### Puzzles:
 Here puzzles will refer to the challenges which involve logic (deduction and decoding), pattern recognition (static and dynamic), conflict(strategy/tactics) memory, knowledge, and conceptual reasoning.
@@ -331,47 +331,38 @@ The only interactions that the alien player can have with a node is to unlock it
 ### 14.3 What happens after a node is unlocked?
 As mentioned above, once a node is unlocked it can be completed. Once a node has been completed, all children nodes are marked as unlocked. There is no limit to the number of children nodes that a node can have, but a node can only have one parent node.
 
-## Alien Suspiciousness
-### 15.1 How does the suspicion system work for the alien player?
-Each level has some number of pre-programmed event pop-ups, which appear on the alien’s screen prompting them that a particular event is happening that must be responded to, as described in section 4.2 under Obstacles: Alien Conversation. These pop-ups are displayed at random times and in random locations, although the total number of pop-ups can be adjusted per level.
-
-Both failing to select a correct response and taking too long to respond add to the alien-player's suspiciousness level. Picking the wrong response adds 10 suspiciousness points, and every 5 seconds of time passed without responding to an event adds another 5 suspiciousness points. After 20 seconds the pop-up times out and disappears, also adding 10 suspiciousness points. These are the only events that add to the alien-player's suspiciousness.
-
-### 15.2 What levels of suspicion trigger what results?
-The only result triggered by a suspicion-level is a loss of the game, when it reaches the defined maximum value. Currently it will be set to 100, although this may change after play-testing. Similar to Octodad, the player gets caught when they have performed too many suspicious actions, and both players must restart the level.
-
 ## Guard Types
 
-### 16.1 What are your different guard types (including sprites/models)? How do they work?
+### 15.1 What are your different guard types (including sprites/models)? How do they work?
 
 All guards will have basic line of sight detection, however only some guards will be vulnerable to being distracted. The alien player can select a guard to see if they have any vulnerabilities. While vulnerabilities will not be too obviously stated, information such as the guard’s favourite song is an indicator of a vulnerability. All guards will have the same base model, but may have different hairstyles. These hairstyles have no relation to guard behaviour and is simply for the human to differentiate between guards. 
 
-### 16.2 Do they follow predictable patterns? AI? Some combination?
+### 15.2 Do they follow predictable patterns? AI? Some combination?
 While some guards may simply be stationary, most guards will follow a unique patrol route. These routes can be observed by the players to determine their patterns. These patrol routes can only be temporarily disturbed through player detection or alien distractions (such as phone or radio). The guards will always resume patrolling when the distractions end. Guard behaviour has no random element and is therefore completely predictable once their patterns are learned through observation.
 
-### 16.3 How do they react to players?
+### 15.3 How do they react to players?
 Upon detection, the guards will begin to chase the human player until sight of the player is lost. This is covered in more detail in the answer to Q13. The alien player cannot be detected by the guards. 
  
 ## Pathfinding and AI
-### 17. What algorithms are you using for pathfinding? AI? etc. If you're using your own algorithms, explain them. If you're using existing algorithms, name them and provide a source.
+### 16. What algorithms are you using for pathfinding? AI? etc. If you're using your own algorithms, explain them. If you're using existing algorithms, name them and provide a source.
 The game uses the navigation and pathfinding provided by the Unity engine. This involves having the engine automatically creating a NavMesh of the maps. This is the area that the guards can navigate through. Each guard is then assigned a NavMesh agent object which is responsible for navigating to a set destination in the NavMesh. Guard patrolling is then achieved by simply cycling through pre-set destination points. When chasing the player, the destination points are set to the player position while they are in sight. Again, this is all done through built in navigation system in Unity. 
  
 ## Soft-Locking
 
-### 18.1 Can the player soft-lock the game and be forced to restart? How?
+### 17.1 Can the player soft-lock the game and be forced to restart? How?
 The game should not have any situations that force the player to be soft-locked. Failure to perform an action that is time sensitive will always either result in the player being caught or allow for the action to be performed again at some point.
 
-### 18.2 Can you guarantee this won’t happen? How?
+### 17.2 Can you guarantee this won’t happen? How?
 The game’s challenges will all be designed with preventing soft-locking in mind, although it is impossible to completely prevent. Situations such as wall glitches or mixing many states can often result in the player being in a state where they are unable to progress. Should this happen, the only recourse would be to restart the game using the pause menu. The design of all of the levels will attempt to reduce the chance that the player will end up in a non-progressable state.
 
 ## Settings
 
-### 19.1 When changing game settings, will the changes apply immediately or will they require the game to be restarted?
+### 18.1 When changing game settings, will the changes apply immediately or will they require the game to be restarted?
 Game settings will be applied immediately. However, as seen in the sketch of the in-game menu in the Menus section, settings are not available to the players while they are in the level, but only from the main menu.
 
-### 19.2 Are the changes persistent? How?
+### 18.2 Are the changes persistent? How?
 Yes, settings will be persistent. This will be implemented using Unity's PlayerPrefs class.
 
-### 19.3 What settings can be changed?
+### 18.3 What settings can be changed?
 
 Players will have the option to change the volume or toggle on/off both the background music and the sound effects, separately. They will also be given the option to re-map keys for playing in first-person mode as the human player. Specifically, default movement controls, WASD, and E for interaction, will be available for re-mapping. This may be desirable to left-handed players, for example.
