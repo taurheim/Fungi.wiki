@@ -150,6 +150,9 @@ The player who, as the alien activist in the game story, uses the so-called term
 * A Final demo of our game must be given in April 2018.
 
 **Assumptions**
+* The game will provide challenge players with a variety of puzzles to be solved.
+* The gameplay will involve stealth components which may cause players stress.
+* The game will require teamwork between players in order to be completed.
 * The demo environment will match that of a suitable gameplay environment with functioning visual and audio outputs.
 * Only 15 minutes of gameplay is required.
 * Assets may be borrowed given we disclose our sources.
