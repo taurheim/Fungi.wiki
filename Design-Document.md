@@ -1,4 +1,4 @@
-# Design Document (Rev 0)
+# Design Document
 
 Prepared by: Team Fungi
 
