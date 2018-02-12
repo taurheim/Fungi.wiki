@@ -4,7 +4,7 @@ Imprisoned and awaiting harvestation, one human will flee for their hair. Morall
 
 # Defining Features
 
-- Two-player, highly asymmetric co-op gameplay
+- Two-player, highly asymmetric online co-op gameplay
 - One player navigates through a 3D level with a first-person view, while the other player directs them from a 2D view which includes a map
 - A continuous story which unfolds throughout the game
 - High pressure, challenging gameplay which tests the player’s attention to detail and short term memory
@@ -61,7 +61,8 @@ Given the nature of cooperative play between two players, there exists a concern
 
 2. **Multiple Challenge Types**  
 Include as many challenge types as possible.
-The cooperative style should allow us to incorporate many types of challenges. While the human in the ship may be more concerned with challenges such as physical coordination, conflict, and creation, the alien may be more concerned with time pressure, memory, conceptual reasoning and pattern recognition. This should allow for more dynamic motivating gameplay experiences as the two players progress, as well as providing replayability by switching roles for a future play through.
+The cooperative style should allow us to incorporate many types of challenges. While the human in the ship may be more concerned with challenges such as physical coordination, conflict, and creation, the alien may be more concerned with time pressure, memory, conceptual reasoning and pattern recognition. This should allow for more dynamic motivating gameplay experiences as the two players progress, as well as providing replay-ability by switching roles for a future play through.
+Replay-ability is also aided by randomizing puzzles within their class such as randomizing door entry codes and symbols.
 
 3. **Difficulty Progression**  
 As the players progress through the level and story, the difficulty of individual challenges should increase as a slow rate. Instead, difficulty of subsequent levels should be achieved by incorporating many challenges simultaneously, with an emphasis on correct synergy between the two players. The inclusion of multiple challenge types and a slow rate of difficulty increase should motivate the players to continue as they tackle the changing goals ahead of them. 
@@ -72,7 +73,7 @@ Exploration and Creative play within the game should be made possible through th
 ### Harmonious Design Goals
 
 5. **Seamless Integration of Information Between Players:**  
-Gameplay and execution will consist of both players technically existing in the same game world, but each player's view of that world will differ greatly. It must be insured there are as few inconsistencies between the player worlds as possible to avoid catastrophic errors as well as minor immersion and harmony breaking moments.
+Gameplay and execution will consist of both players technically existing in the same game world, but each player's view of that world will differ greatly. It must be insured there are as few inconsistencies between the player worlds as possible to avoid catastrophic errors as well as minor immersion and harmony breaking moments. Players are encouraged to use 3rd party software such as Discord or Skype to maintain constant voice communication with one another.
 
 6. **Seamless Connection Between Players:**  
 As a cooperative game, proper information linking and data transfer is essential to the flow of the game. Whereas “Integration of information” focused on successful physical consistencies within the game world, connection between players refers to the time factor synchronization of the two worlds, namely lag. Although internet speeds and geographical location may always produce a certain level of latency, the game state will appear to be synchronized at all times to the two players.
