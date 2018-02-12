@@ -205,20 +205,21 @@ N/A
 |3 |Interaction with World Objects |Player(Human) |Key Input (IN) |
 |4 |Selecting a Node |Player(Alien) | Mouse (IN), boolean(OUT)|
 |5 |Completing a Node |Player(Alien) | Mouse and key(IN), boolean(OUT)|
-|6 |Getting Caught (Human) | Player(Human) | Failure message (OUT) |
-|7 |Getting Caught (Alien) | Player(Alien) | Failure message (OUT) |
-|8 |Completing Level (Human) | Player(Human) | Successs message (OUT) |
-|9 |Host Game | Player(Any)| String (IN), boolean (OUT)|
-|10 |Join Game | Player(Any)| String (IN), boolean (OUT)|
-|11 | Start Level | Player(Any)| Key Input(IN)|
-|12 | Restart Level | Player(Any)| Key Input(IN)|
-|13 |Pause| Player(Any)|Key Input(IN)| 
-|14 |Unpause|Player(Any)|Key Input(IN)  |
-|15 | Display Settings | Player(Any)| Key Input(IN), Settings (OUT)|
-|16 | Change Settings|Player(Any) |Key Input(IN), Settings (OUT) |
-|17 | Exiting World|Player(Any) |Key Input(IN) |
-|18 | Close Application| Player(Any)|Key Input(IN) |
-|19 | Traverse Console Display |Player (Alien) | Mouse (IN), bounds and location (OUT)|
+|6 |Use a completed node. | Player(Alien) | Mouse and key(IN), boolean(OUT) |
+|7 |Getting Caught (Human) | Player(Human) | Failure message (OUT) |
+|8 |Completing Level (Human) | Player(Human) | Success message (OUT) |
+|9 |Completing Game | Player(Any)| Success message (OUT)|
+|10 |Host Game | Player(Any)| String (IN), boolean (OUT)|
+|11 |Join Game | Player(Any)| String (IN), boolean (OUT)|
+|12 | Start Level | Player(Any)| Key Input(IN)|
+|13 | Restart Level | Player(Any)| Key Input(IN)|
+|14 |Pause| Player(Any)|Key Input(IN)| 
+|15 |Unpause|Player(Any)|Key Input(IN)  |
+|16 | Display Settings | Player(Any)| Key Input(IN), Settings (OUT)|
+|17 | Change Settings|Player(Any) |Key Input(IN), Settings (OUT) |
+|18 | Exiting World|Player(Any) |Key Input(IN) |
+|19 | Close Application| Player(Any)|Key Input(IN) |
+|20 | Traverse Console Display |Player (Alien) | Mouse (IN), bounds and location (OUT)|
 
 ### Individual Product Use Cases
 
@@ -243,32 +244,33 @@ N/A
 | Procedure | Read input; determine ; rotate the camera accordingly. |
 | Outcome | The player has rotated their view of the game world. |
 
-| PUC No. 4 | Selecting a Node  |
+| PUC No. 4 | Moving between nodes  |
 |---|---|
-| Trigger | The player clicks on a node. |
-| Preconditions | The game is currently in progress; the player is spawned; the node is currently visible on the screen; node is not already selected; the node is unlocked. |
-| Procedure | Check mouse-node collision; select node. |
+| Trigger | The player inputs a key (W, A, S, D) |
+| Preconditions | The game is currently in progress; the alien player is spawned; the node in the direction of movement is unlocked. |
+| Procedure | Move alien player along node connection to select node in the direction of movement.  |
 | Outcome | The node's selected flag is set to TRUE, there is a visual indicator apparent to the player. |
+
 
 | PUC No. 5 | Completing a Node  |
 |---|---|
 | Trigger | The player performs a variety of mouse and keyboard actions. |
 | Preconditions | The game is currently in progress; the player is spawned; the node is currently visible and selected; the node is not yet completed; the node is unlocked. |
 | Procedure | Check actions against required completing actions for that node; if correct, complete the node; unlock the child nodes. |
-| Outcome | The node's completed flag is set to TRUE, there is a visual indicator apparent to the player. All the child nodes of the completed node become unlocked i.e. ready to be compelted too. |
+| Outcome | The node's completed flag is set to TRUE, there is a visual indicator apparent to the player. All the child nodes of the completed node become unlocked i.e. ready to be completed too. |
 
-| PUC No. 6 | Getting Caught (Human) |
+| PUC No. 6 | Use a completed node.  |
+|---|---|
+| Trigger | The player presses a key |
+| Preconditions | The game is currently in progress; the player is spawned; the node is currently visible and selected; the node is completed; the node has a "use" action |
+| Procedure | Check that the node has a use option; if so run the "use" action |
+| Outcome | The node's "use" action gets run. |
+
+| PUC No. 7 | Getting Caught (Human) |
 |---|---|
 | Trigger | The player is located within the line-of-sight of a guard. |
 | Preconditions | The game is currently in progress; the player is spawned; there is at least one guard in the level. |
 | Procedure | Check if location of player falls within the line of sight of each guard in the level.  |
-| Outcome | Both players are presented with a failure message, the level is restarted automatically. |
-
-| PUC No. 7 | Getting Caught (Alien) |
-|---|---|
-| Trigger | The player's suspicion level exceeds the maximum allowed level. |
-| Preconditions | The game is currently in progress; the player is spawned; there have been enough possible events in order to amass the maximum level of suspicion. |
-| Procedure | Check level of suspicion; compare with maximum level of allowed suspicion. |
 | Outcome | Both players are presented with a failure message, the level is restarted automatically. |
 
 | PUC No. 8 | Completing Level (Human) |
@@ -278,28 +280,35 @@ N/A
 | Procedure | Check location of player; compare location of player to location of end-point.  |
 | Outcome | Players complete the level! Level is marked as complete, new level is unlocked, new level is begun. |
 
-| PUC No. 9 | Host Game |
+| PUC No. 9 | Completing Game |
+|---|---|
+| Trigger | The players complete the final level of the game. |
+| Preconditions | the player is on the last level; the player completes the last level.  |
+| Procedure | Check if there is no subsequent level.  |
+| Outcome | Players win the game! A win screen is shown for a few seconds then the players are taken back to the main menu. |
+
+| PUC No. 10 | Host Game |
 |---|---|
 | Trigger | The player selects the menu button to host a game after entering a desired port. |
 | Preconditions | The desired port is not already in use.  |
 | Procedure | Verify that the port is not already in use, then wait for a second player to connect.  |
 | Outcome | The hosting player is placed in temporary lobby menu while awaiting another player. |
 
-| PUC No. 10 | Join Game |
+| PUC No. 11 | Join Game |
 |---|---|
 | Trigger | The player selects the menu button to join a game. |
 | Preconditions | Another player has already hosting a game and is looking for another player. The entered IP and port information matches a host game.  |
 | Procedure | Check if there is an available slot in the host game, upon confirmation from other player, join the host game.  |
 | Outcome | The joining player is placed in the same lobby instance as the host player. |
 
-  | PUC No. 11 | Start Game  |
+| PUC No. 12 | Start Game  |
 |---|---|
 | Trigger | Players select a level to play OR players just completed a level and automatically advance to the next one. |
 | Preconditions | The game world is not currently running |
 | Procedure | Ensure the game is not currently running; ensure both players are both connected; start level.|
 | Outcome | Players are spawned in the initial state of a level. |
 
-  | PUC No. 12 | Restart Game  |
+| PUC No. 13 | Restart Game  |
 |---|---|
 | Trigger | Player presses restart in pause menu OR either player gets caught (loses) |
 | Preconditions | The game world is currently running. |
@@ -307,55 +316,54 @@ N/A
 | Outcome | Players are spaned in the initial state of the level. |
 
 
-  | PUC No. 13 | Pause  |
+| PUC No. 14 | Pause  |
 |---|---|
 | Trigger | The player presses the pause key |
 | Preconditions | The game world is currently running and not in pause mode |
 | Procedure | 1. Halt play 2. Enable the unpause button
 | Outcome | Play Resumes |
 
- | PUC No. 14 | Unpause  |
+| PUC No. 15 | Unpause  |
 |---|---|
 | Trigger | The player presses the pause key |
 | Preconditions | The player is in pause mode |
 | Procedure | Resume play; disable unpause option|
 | Outcome | Play Resumes |
  
- | PUC No. 15 | Display Settings  |
+| PUC No. 16 | Display Settings  |
 |---|---|
 | Trigger | The player selected the settings button from the pause menu |
 | Preconditions | The player is viewing the title screen or pause menu |
 | Procedure | Display the settings |
 | Outcome | The current game settings are displayed to the player |
  
- | PUC No. 16 | Change Settings  |
+| PUC No. 17 | Change Settings  |
 |---|---|
 | Trigger | The player changes the value of a game setting |
 | Preconditions | The player is viewing the Game Settings Menu |
 | Procedure | Change the settings to the updated values; display the updated values |
 | Outcome | The values are updated |
 
- | PUC No. 17 | Exit World  |
+| PUC No. 18 | Exit World  |
 |---|---|
 | Trigger | The player selects "Give Up" from the menu screen |
 | Preconditions | The game is currently inside the game world |
 | Procedure | Inform the player of possible lost progress; await confirmation; return player to title screen|
 | Outcome | The application closes |
- 
-| PUC No. 18 | Close Application  |
+
+| PUC No. 19 | Close Application  |
 |---|---|
 | Trigger | The player selects "Quit" from the menu screen |
 | Preconditions | The game is currently idling outside game world |
 | Procedure | Terminate the application |
 | Outcome | The application closes |
 
-| PUC No. 19 | Traverse Console Display  |
+| PUC No. 20 | Traverse Console Display  |
 |---|---|
 | Trigger | Moving or scrolling mouse while hovering over console/2D symbolic map view of level. |
 | Preconditions | A level is being played; the players are spawned in the level; the current map view is big enough to move around in. |
 | Procedure | Check mouse location; check mouse scroll data; modify map view accordingly. |
 | Outcome | The player moves the current viewport of the map or zooms in/out. |
-
 
 
 ## Functional Requirements
