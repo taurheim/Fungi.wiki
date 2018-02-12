@@ -397,7 +397,7 @@ The requirements in this section apply both for the whole game, including the hu
     <td colspan="2"><b>Type: Functional</b> </td>
   </tr>
   <tr>
-    <td><b>PUC:</b> 12</td>
+    <td><b>PUC:</b> 12, 13</td>
     <td colspan="2"><b>Originator:</b> Vicky Bilbily (October 16, 2017)</td>
   </tr>
   <tr>
@@ -432,7 +432,7 @@ The requirements in this section apply both for the whole game, including the hu
     <td colspan="2"><b>Type:</b> Functional (Primary Gameplay Mode)</td>
   </tr>
   <tr>
-    <td><b>PUC:</b> 7, 8</td>
+    <td><b>PUC:</b> 7, 12</td>
     <td colspan="2"><b>Originator:</b> Vicky Bilbily (October 16, 2017)</td>
   </tr>
   <tr>
@@ -469,7 +469,7 @@ The requirements in this section apply both for the whole game, including the hu
     <td colspan="2"><b>Type:</b> Functional</td>
   </tr>
   <tr>
-    <td><b>PUC:</b> 6, 7, 12</td>
+    <td><b>PUC:</b> 7, 13</td>
     <td colspan="2">Originator: Vicky Bilbily (October 16, 2017)</td>
   </tr>
   <tr>
@@ -503,7 +503,7 @@ Players are returned to the starting conditions of the level when either is caug
     <td colspan="2"><b>Type:</b> Functional</td>
   </tr>
   <tr>
-    <td><b>PUC:</b> 1, 5 </td>
+    <td><b>PUC:</b> 1, 3, 7, 8 </td>
     <td colspan="2"><b>Originator:</b> Vicky Bilbily (October 16, 2017)</td>
   </tr>
   <tr>
@@ -538,7 +538,7 @@ Players are returned to the starting conditions of the level when either is caug
 <td colspan=2><b>Type:</b> Functional</td>
 </tr>
 <tr>
-<td><b>PUC: 8, 11 </b></td>
+<td><b>PUC: 8, 13 </b></td>
 <td colspan=2><b>Originator:</b> Vicky Bilbily</td>
 </tr>
 <tr>
@@ -570,7 +570,7 @@ Players are returned to the starting conditions of the level when either is caug
 <td colspan=2><b>Type:</b> Functional</td>
 </tr>
 <tr>
-<td><b>PUC: 11 </b></td>
+<td><b>PUC: 13 </b></td>
 <td colspan=2><b>Originator:</b> Vicky Bilbily</td>
 </tr>
 <tr>
@@ -602,7 +602,7 @@ Players are returned to the starting conditions of the level when either is caug
 <td colspan=2><b>Type:</b> Functional</td>
 </tr>
 <tr>
-<td><b>PUC: 8, 11 </b></td>
+<td><b>PUC: 8, 13 </b></td>
 <td colspan=2><b>Originator:</b> Vicky Bilbily</td>
 </tr>
 <tr>
@@ -765,7 +765,7 @@ Requirements in this section are specific to when the player is playing the role
 <td colspan=2><b>Type:</b> Functional</td>
 </tr>
 <tr>
-<td><b>PUC: </b>6</td>
+<td><b>PUC: </b>7</td>
 <td colspan=2><b>Originator:</b> Vicky Bilbily</td>
 </tr>
 <tr>
@@ -797,7 +797,7 @@ Requirements in this section are specific to when the player is playing the role
 <td colspan=2><b>Type:</b> Functional</td>
 </tr>
 <tr>
-<td><b>PUC: </b>6</td>
+<td><b>PUC: </b>7</td>
 <td colspan=2><b>Originator:</b> Vicky Bilbily</td>
 </tr>
 <tr>
@@ -829,7 +829,7 @@ Requirements in this section are specific to when the player is playing the role
 <td colspan=2><b>Type:</b> Functional</td>
 </tr>
 <tr>
-<td><b>PUC: </b>3,6</td>
+<td><b>PUC: </b>3,7</td>
 <td colspan=2><b>Originator:</b> Vicky Bilbily</td>
 </tr>
 <tr>
@@ -895,7 +895,7 @@ Requirements in this section are specific to when the player is playing the role
 <td colspan=2><b>Type:</b> Functional</td>
 </tr>
 <tr>
-<td><b>PUC: </b>13</td>
+<td><b>PUC: </b>1, 13</td>
 <td colspan=2><b>Originator:</b> Nikolai Savas</td>
 </tr>
 <tr>
@@ -927,7 +927,7 @@ Requirements in this section are specific to when the player is playing the role
 <td colspan=2><b>Type:</b> Functional</td>
 </tr>
 <tr>
-<td><b>PUC: </b>4,5</td>
+<td><b>PUC: </b>4, 5, 6</td>
 <td colspan=2><b>Originator:</b> Nikolai Savas</td>
 </tr>
 <tr>
@@ -1017,103 +1017,6 @@ Requirements in this section are specific to when the player is playing the role
 </tr>
 </table>
 
-<table>
-<tr>
-<td><b>ID: </b>9-20</td>
-<td colspan=2><b>Type:</b> Functional</td>
-</tr>
-<tr>
-<td><b>PUC: </b>3,6</td>
-<td colspan=2><b>Originator:</b> Nikolai Savas</td>
-</tr>
-<tr>
-<td><b>Description</b></td>
-<td colspan=2>The system must keep track of the suspicion level of the alien.</td>
-</tr>
-<tr>
-<td><b>Rationale</b></td>
-<td colspan=2>Some actions performed by the alien raise suspicion, which can effect gameplay at different levels.</td>
-</tr>
-<tr>
-<td><b>Fit Criterion</b></td>
-<td colspan=2>The system stores the amount of suspicion of the alien player.</td>
-</tr>
-<tr>
-<td><b>Satisfaction: </b>4</td>
-<td><b>Dissatisfaction: </b>4</td>
-<td><b>Priority: </b>High</td>
-</tr>
-<tr>
-<td><b>Conflicts:</b> N/A</td>
-<td colspan=2><b>Supporting Material:</b> N/A</td>
-</tr>
-</table>
-
-<table>
-<tr>
-<td><b>ID: </b>9-21</td>
-<td colspan=2><b>Type:</b> Functional</td>
-</tr>
-<tr>
-<td><b>PUC: </b>3,6</td>
-<td colspan=2><b>Originator:</b> Nikolai Savas</td>
-</tr>
-<tr>
-<td><b>Description</b></td>
-<td colspan=2>Relevant actions increase the suspicion level of the alien.</td>
-</tr>
-<tr>
-<td><b>Rationale</b></td>
-<td colspan=2>Some actions such as failure to complete puzzles in time increase the suspicion of the alien.</td>
-</tr>
-<tr>
-<td><b>Fit Criterion</b></td>
-<td colspan=2>Cases determined to be suspicious should increases the suspicion level.</td>
-</tr>
-<tr>
-<td><b>Satisfaction: </b>5</td>
-<td><b>Dissatisfaction: </b>5</td>
-<td><b>Priority: </b>High</td>
-</tr>
-<tr>
-<td><b>Conflicts:</b> N/A</td>
-<td colspan=2><b>Supporting Material:</b> N/A</td>
-</tr>
-</table>
-
-<table>
-<tr>
-<td><b>ID: </b>9-22</td>
-<td colspan=2><b>Type:</b> Functional</td>
-</tr>
-<tr>
-<td><b>PUC: </b>6,10</td>
-<td colspan=2><b>Originator:</b> Nikolai Savas</td>
-</tr>
-<tr>
-<td><b>Description</b></td>
-<td colspan=2>When the alien raises too much suspicion, the players lose and the game is restarted.</td>
-</tr>
-<tr>
-<td><b>Rationale</b></td>
-<td colspan=2>If too many failures occur, the game will be restarted.</td>
-</tr>
-<tr>
-<td><b>Fit Criterion</b></td>
-<td colspan=2>After a threshold of suspicion level, the game is restarted.</td>
-</tr>
-<tr>
-<td><b>Satisfaction: </b>5</td>
-<td><b>Dissatisfaction: </b>5</td>
-<td><b>Priority: </b>High</td>
-</tr>
-<tr>
-<td><b>Conflicts:</b> N/A</td>
-<td colspan=2><b>Supporting Material:</b> N/A</td>
-</tr>
-</table>
-
-
 ### Menus and other Systems
 
 <table>
@@ -1122,7 +1025,7 @@ Requirements in this section are specific to when the player is playing the role
 <td colspan=2><b>Type:</b> Functional</td>
 </tr>
 <tr>
-<td><b>PUC: </b>7,8,9</td>
+<td><b>PUC: </b>10, 11, 12</td>
 <td colspan=2><b>Originator:</b> Nikolai Savas</td>
 </tr>
 <tr>
@@ -1154,7 +1057,7 @@ Requirements in this section are specific to when the player is playing the role
 <td colspan=2><b>Type:</b> Functional</td>
 </tr>
 <tr>
-<td><b>PUC: </b>8</td>
+<td><b>PUC: </b>11</td>
 <td colspan=2><b>Originator:</b> Nikolai Savas</td>
 </tr>
 <tr>
@@ -1186,7 +1089,7 @@ Requirements in this section are specific to when the player is playing the role
 <td colspan=2><b>Type:</b> Functional</td>
 </tr>
 <tr>
-<td><b>PUC: </b>8</td>
+<td><b>PUC: </b>11</td>
 <td colspan=2><b>Originator:</b> Nikolai Savas</td>
 </tr>
 <tr>
@@ -1218,7 +1121,7 @@ Requirements in this section are specific to when the player is playing the role
 <td colspan=2><b>Type:</b> Functional</td>
 </tr>
 <tr>
-<td><b>PUC: </b>7</td>
+<td><b>PUC: </b>10</td>
 <td colspan=2><b>Originator:</b> Nikolai Savas</td>
 </tr>
 <tr>
@@ -1250,7 +1153,7 @@ Requirements in this section are specific to when the player is playing the role
 <td colspan=2><b>Type:</b> Functional</td>
 </tr>
 <tr>
-<td><b>PUC: </b>7</td>
+<td><b>PUC: </b>10</td>
 <td colspan=2><b>Originator:</b> Nikolai Savas</td>
 </tr>
 <tr>
@@ -1282,7 +1185,7 @@ Requirements in this section are specific to when the player is playing the role
 <td colspan=2><b>Type:</b> Functional</td>
 </tr>
 <tr>
-<td><b>PUC: </b>7,8</td>
+<td><b>PUC: </b>10, 11, 12</td>
 <td colspan=2><b>Originator:</b> Nikolai Savas</td>
 </tr>
 <tr>
@@ -1314,7 +1217,7 @@ Requirements in this section are specific to when the player is playing the role
 <td colspan=2><b>Type:</b> Functional</td>
 </tr>
 <tr>
-<td><b>PUC: </b>7,8</td>
+<td><b>PUC: </b>10, 11, 12</td>
 <td colspan=2><b>Originator:</b> Nikolai Savas</td>
 </tr>
 <tr>
@@ -1474,7 +1377,7 @@ Requirements in this section are specific to when the player is playing the role
 <td colspan=2><b>Type:</b> Functional</td>
 </tr>
 <tr>
-<td><b>PUC: </b>9</td>
+<td><b>PUC: </b>12</td>
 <td colspan=2><b>Originator:</b> Nikolai Savas</td>
 </tr>
 <tr>
@@ -1506,7 +1409,7 @@ Requirements in this section are specific to when the player is playing the role
 <td colspan=2><b>Type:</b> Functional</td>
 </tr>
 <tr>
-<td><b>PUC: </b>9</td>
+<td><b>PUC: </b>12</td>
 <td colspan=2><b>Originator:</b> Nikolai Savas</td>
 </tr>
 <tr>
@@ -1538,7 +1441,7 @@ Requirements in this section are specific to when the player is playing the role
 <td colspan=2><b>Type:</b> Functional</td>
 </tr>
 <tr>
-<td><b>PUC: </b>9, 10, 11</td>
+<td><b>PUC: </b>10, 11, 12, 13</td>
 <td colspan=2><b>Originator:</b> Cole Huot</td>
 </tr>
 <tr>
@@ -1570,7 +1473,7 @@ Requirements in this section are specific to when the player is playing the role
 <td colspan=2><b>Type:</b> Functional</td>
 </tr>
 <tr>
-<td><b>PUC: </b>8, 11</td>
+<td><b>PUC: </b>8, 13</td>
 <td colspan=2><b>Originator:</b> Cole Huot</td>
 </tr>
 <tr>
@@ -1602,7 +1505,7 @@ Requirements in this section are specific to when the player is playing the role
 <td colspan=2><b>Type:</b> Functional</td>
 </tr>
 <tr>
-<td><b>PUC: </b>3,5,8</td>
+<td><b>PUC: </b>3,5,9</td>
 <td colspan=2><b>Originator:</b> Cole Huot</td>
 </tr>
 <tr>
@@ -1634,7 +1537,7 @@ Requirements in this section are specific to when the player is playing the role
 <td colspan=2><b>Type:</b> Functional</td>
 </tr>
 <tr>
-<td><b>PUC: </b>6,10</td>
+<td><b>PUC: </b>7</td>
 <td colspan=2><b>Originator:</b> Joseph Manalo</td>
 </tr>
 <tr>
