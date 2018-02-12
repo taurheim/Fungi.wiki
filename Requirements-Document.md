@@ -212,15 +212,15 @@ N/A
 |10 |Host Game | Player(Any)| String (IN), boolean (OUT)|
 |11 |Join Game | Player(Any)| String (IN), boolean (OUT)|
 |12 | Select Role | Player(Any)| Key Input(IN)|
-|12 | Start Level | Player(Any)| Key Input(IN)|
-|13 | Restart Level | Player(Any)| Key Input(IN)|
-|14 |Pause| Player(Any)|Key Input(IN)| 
-|15 |Unpause|Player(Any)|Key Input(IN)  |
-|16 | Display Settings | Player(Any)| Key Input(IN), Settings (OUT)|
-|17 | Change Settings|Player(Any) |Key Input(IN), Settings (OUT) |
-|18 | Exiting World|Player(Any) |Key Input(IN) |
-|19 | Close Application| Player(Any)|Key Input(IN) |
-|20 | Traverse Console Display |Player (Alien) | Mouse (IN), bounds and location (OUT)|
+|13 | Start Level | Player(Any)| Key Input(IN)|
+|14 | Restart Level | Player(Any)| Key Input(IN)|
+|15 |Pause| Player(Any)|Key Input(IN)| 
+|16 |Unpause|Player(Any)|Key Input(IN)  |
+|17 | Display Settings | Player(Any)| Key Input(IN), Settings (OUT)|
+|18 | Change Settings|Player(Any) |Key Input(IN), Settings (OUT) |
+|19 | Exiting World|Player(Any) |Key Input(IN) |
+|20 | Close Application| Player(Any)|Key Input(IN) |
+|21 | Traverse Console Display |Player (Alien) | Mouse (IN), bounds and location (OUT)|
 
 ### Individual Product Use Cases
 
