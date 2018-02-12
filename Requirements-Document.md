@@ -211,6 +211,7 @@ N/A
 |9 |Completing Game | Player(Any)| Success message (OUT)|
 |10 |Host Game | Player(Any)| String (IN), boolean (OUT)|
 |11 |Join Game | Player(Any)| String (IN), boolean (OUT)|
+|12 | Select Role | Player(Any)| Key Input(IN)|
 |12 | Start Level | Player(Any)| Key Input(IN)|
 |13 | Restart Level | Player(Any)| Key Input(IN)|
 |14 |Pause| Player(Any)|Key Input(IN)| 
@@ -297,18 +298,25 @@ N/A
 | PUC No. 11 | Join Game |
 |---|---|
 | Trigger | The player selects the menu button to join a game. |
-| Preconditions | Another player has already hosting a game and is looking for another player. The entered IP and port information matches a host game.  |
+| Preconditions | Another player has already hosting a game and is looking for another player. The entered IP and port information matches a hosted game.  |
 | Procedure | Check if there is an available slot in the host game, upon confirmation from other player, join the host game.  |
 | Outcome | The joining player is placed in the same lobby instance as the host player. |
 
-| PUC No. 12 | Start Game  |
+| PUC No. 12 | Select Role |
+|---|---|
+| Trigger | The player selects either "Human" or "Alien" from the menu. |
+| Preconditions | Both players are connected; The other player has either not selected a role or has selected the other role.  |
+| Procedure | Check to make sure that the both players are not choosing the same role, then set the players role.  |
+| Outcome | The player's role is set to the selected role. |
+
+| PUC No. 13 | Start Game  |
 |---|---|
 | Trigger | Players select a level to play OR players just completed a level and automatically advance to the next one. |
 | Preconditions | The game world is not currently running |
 | Procedure | Ensure the game is not currently running; ensure both players are both connected; start level.|
 | Outcome | Players are spawned in the initial state of a level. |
 
-| PUC No. 13 | Restart Game  |
+| PUC No. 14 | Restart Game  |
 |---|---|
 | Trigger | Player presses restart in pause menu OR either player gets caught (loses) |
 | Preconditions | The game world is currently running. |
@@ -316,49 +324,56 @@ N/A
 | Outcome | Players are spaned in the initial state of the level. |
 
 
-| PUC No. 14 | Pause  |
+| PUC No. 15 | Pause  |
 |---|---|
 | Trigger | The player presses the pause key |
 | Preconditions | The game world is currently running and not in pause mode |
 | Procedure | 1. Halt play 2. Enable the unpause button
 | Outcome | Play Resumes |
 
-| PUC No. 15 | Unpause  |
+| PUC No. 16 | Unpause  |
 |---|---|
 | Trigger | The player presses the pause key |
 | Preconditions | The player is in pause mode |
 | Procedure | Resume play; disable unpause option|
 | Outcome | Play Resumes |
  
-| PUC No. 16 | Display Settings  |
+| PUC No. 17 | Display Settings  |
 |---|---|
 | Trigger | The player selected the settings button from the pause menu |
 | Preconditions | The player is viewing the title screen or pause menu |
 | Procedure | Display the settings |
 | Outcome | The current game settings are displayed to the player |
  
-| PUC No. 17 | Change Settings  |
+| PUC No. 18 | Change Settings  |
 |---|---|
 | Trigger | The player changes the value of a game setting |
 | Preconditions | The player is viewing the Game Settings Menu |
 | Procedure | Change the settings to the updated values; display the updated values |
 | Outcome | The values are updated |
 
-| PUC No. 18 | Exit World  |
+| PUC No. 19 | Exit World  |
 |---|---|
 | Trigger | The player selects "Give Up" from the menu screen |
 | Preconditions | The game is currently inside the game world |
 | Procedure | Inform the player of possible lost progress; await confirmation; return player to title screen|
 | Outcome | The application closes |
 
-| PUC No. 19 | Close Application  |
+| PUC No. 20 | Launch Application  |
+|---|---|
+| Trigger | The player opens the executable for the game. |
+| Preconditions | The player is using a machine running Mac OS or Windows 10. |
+| Procedure | Launch the application |
+| Outcome | The application displays the main menu. |
+
+| PUC No. 21 | Close Application  |
 |---|---|
 | Trigger | The player selects "Quit" from the menu screen |
 | Preconditions | The game is currently idling outside game world |
 | Procedure | Terminate the application |
 | Outcome | The application closes |
 
-| PUC No. 20 | Traverse Console Display  |
+| PUC No. 22 | Traverse Console Display  |
 |---|---|
 | Trigger | Moving or scrolling mouse while hovering over console/2D symbolic map view of level. |
 | Preconditions | A level is being played; the players are spawned in the level; the current map view is big enough to move around in. |
@@ -381,7 +396,7 @@ The requirements in this section apply both for the whole game, including the hu
     <td colspan="2"><b>Type: Functional</b> </td>
   </tr>
   <tr>
-    <td><b>PUC:</b> 9</td>
+    <td><b>PUC:</b> 12</td>
     <td colspan="2"><b>Originator:</b> Vicky Bilbily (October 16, 2017)</td>
   </tr>
   <tr>
