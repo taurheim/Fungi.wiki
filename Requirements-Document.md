@@ -43,11 +43,11 @@ Dan is an assistant to Dr. Carette, providing more regular and direct guidance t
 * Follicle Abduction is currently being created for only the clients. Therefore, the clients will serve as the customers
 
 **Other Stakeholders:**
-* Academic Integrity Officer, McMaster University. 
+* **Academic Integrity Officer, McMaster University:**
 Will ensure all course work is original and devoid of any violations within Academic Integrity. 
 
-* Judges
-Will judge our final demo and presentation.
+* **Judges:**
+Will judge, score, and provide feedback on our final demo and presentation.
 
 **Users:**
 * **Players**
