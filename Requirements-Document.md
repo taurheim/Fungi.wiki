@@ -27,7 +27,7 @@ Follicle Abduction is a video game we are creating for the Software Engineering 
 
 ### Goals
 
-Our primary goal for this project is to create a unique asymmetric sci-fi co-op game packed with puzzle and stealth challenges. In the process of creating the game, we hope to demonstrate our increasing skill set, and use it to produce a unique enjoyable experience for our target audience.
+Our primary goal for this project is to create a unique asymmetric sci-fi co-op game packed with adventure, puzzle, and stealth challenges. In the process of creating the game, we hope to demonstrate our increasing skill set, and use it to produce a unique enjoyable experience for our target audience.
 
 
 ## Stakeholders
@@ -150,6 +150,7 @@ The player who, as the alien activist in the game story, uses the so-called term
 * A Final demo of our game must be given in April 2018.
 
 **Assumptions**
+* The game will include adventure elements such as exploration and collecting items.
 * The game will provide challenge players with a variety of puzzles to be solved.
 * The gameplay will involve stealth components which may cause players stress.
 * The game will require teamwork between players in order to be completed.
@@ -172,6 +173,7 @@ Follicle Abduction was originally inspired by action films where the characters 
 
 
 ### Context of the Work
+* The game will be designed as an adventure/puzzle game with high-pressure and stealth elements.
 * A demo consisting of 15 minutes of gameplay will be shown and evaluated.
 * Development of the game is primarily being created as a capstone project to be evaluated by the professor and TA.
 * Outside of the stakeholders directly related with the creation of the game, the target consumers are gamers of all skill levels with an increased accessibility to those without prior gaming experience.
