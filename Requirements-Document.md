@@ -89,7 +89,7 @@ Any constraints specified by the currently undetermined online database service.
 Usable for free given annual gross revenue does not exceed $100k. Given the scope and goals of this project, this constraint should not be an issue.
 
 ### Anticipated Workplace Environment
-The game is expected to be played on laptop or desktop computers with medium hardware specifications. All such devices are expected to be equipped with mouse/keyboard or other game input devices.
+The game is expected to be played on laptop or desktop computers with medium hardware specifications. All such devices are expected to be equipped with mouse/keyboard or other game input devices. It is also expected that the two players must be in a setting where they are able to communicate with each other. Either they should be within physical vicinity of each other, or have access to a video- or voice-calling service through which they can communicate.
 
 ### Schedule Constraints
 The completed project is expected by April 2018. This mandatory deadline has been set by Dr. Carette and must be achieved
