@@ -2488,16 +2488,18 @@ There are no adaptability requirements.
 | High Concept Document Rev 0| September 26/17 |
 | Sales Pitch Demo | October 17/17 |
 | Game Requirements Rev 0| October 17/17 |
-| Implementation Rev 0 | December 7/17 |
+| Verification and Validation Rev 0 | November 6/17 |
+| Art Assets | November 16/17 |
+| Design Doc Rev 0 | December 4/17 |
+| Implementation Rev 0 | December 19/17 |
 |  |  |
-| Verification and Validation on Rev 0 | January 4/18 |
-| High Concept Document Rev 1 | February 27/18 |
-| Game Requirements Rev 1 | February 27/18 |
-| Implemention Rev 1| March 29/18 |
-| Verification and Validation on Rev 1 | April 6/18 |
+| Revision 1 Plan | January 26/18 |
+| Documents (High Concept, Requirements, Design) Revision 1 | February 11/18 |
+| Verification and Validation Rev 1| March 4/18 |
+| Implementation Rev 1 | March 25/18 |
 | Final Demo | TBD |
 
-
+See the [Revision 1 Plan](https://github.com/taurheim/Fungi/wiki/Revision-1-Plan) for a more detailed schedule for the remaining (2018) portion of the project.
 
 ## Risks
 - Project cannot be completed on schedule
