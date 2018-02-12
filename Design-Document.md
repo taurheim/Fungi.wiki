@@ -84,13 +84,40 @@ The First Person Character Controller from Unity Standard Assets is used. A “W
 ## Level Design
 
 ### 4.1 What do your levels look like?
-Levels are designed to look like the interior of an alien spaceship. Different levels have different themes depending on which part of the ship they are in. For example, the first level begins at the location where humans are being harvested for their hair, and so we see humans in lines waiting to be harvested in an industrial setting. Level two leads the player to a hidden escape pod in a relatively less travelled area of the ship, and so the lights are dimmer and there are less guards. In level three the player must pass through an area heavily trafficked by aliens, and so it is much brighter with more going on in the level. 
+<img src="https://github.com/taurheim/Fungi/blob/master/Other/Basic.PNG" width="300">
+
+Levels are designed to look like the interior of an alien spaceship. Different levels have different themes depending on which part of the ship they are in. For example, the first level begins at the location where humans are being harvested for their hair, and so we see humans in lines waiting to be harvested in an industrial setting. Level two leads the player to a hidden escape pod in a relatively less traveled area of the ship, and so the lights are dimmer and there are less guards. In level three the player must pass through an area heavily trafficked by aliens, and so it is much brighter with more going on in the level. 
+
+
+Level 1:
+
+<img src="https://github.com/taurheim/Fungi/blob/master/Other/level%201.PNG" width="300">
+
+
+This level works as a tutorial for basic movement and usable doors. The red circle is a Button-Door, and the green circle is a Hackable door. Players must pass through both doors and and reach the room to the far left. Descriptions of these challenges are in 4.2.
+
+Level 2:
+
+<img src="https://github.com/taurheim/Fungi/blob/master/Other/level2.PNG" width="300">
+
+This level starts with a simple button door, Guard(Patrol), and a Puzzle door. Players must communicate to avoid the patroling guard, and pass through the puzzle door.
+Descriptions of these challenges are in 4.2.
+
+Level 3:
+
+<img src="https://github.com/taurheim/Fungi/blob/master/Other/level3.PNG" width="300">
+
+This level includes Guard(Exploitable), Guard(patrol), a phone and a radio. The player must avoid contact with guards while attempting to reach the circular room. Descriptions of these challenges are in 4.2.
+
+[Map Images](https://github.com/taurheim/Fungi/blob/master/Other)
+
 
 ### 4.2 What are the puzzles/obstacles/enemies in each? For each puzzle, how is a player expected to solve it?
 
 ### Enemies:
 
 **Guard:** All enemy units are within the class of alien guard. These enemies share basic humanoid traits aside from their alien variations (eye size, head shape, etc.) Guards have basic conal sight with a set range in the direction the the guard is facing. Upon sight of the human player, the guard will be alerted and begin pursuit, traversing towards the human player. If the human player collides with the alien, the human player will enter the “caught state”, and the alien will return to its last location before the pursuit was initiated (player will follow, details in section 9: failure). If the player manages to evade the guard, the guard will return to its last location before the pursuit was initiated. Guards may be alerted (distracted) by other occurrences such as sound, lighting, curiosity and interests. Each guard has personalised traits which may be useful to the players.
+[Link to Guard](https://github.com/taurheim/Fungi/blob/master/Follicle%20Abduction/Assets/Resources/Guard.prefab)
 
 **Guard(stationary):** This enemy will remain stationary unless alerted.
 
@@ -119,20 +146,25 @@ Here puzzles will refer to the challenges which involve logic (deduction and dec
 
 **Human Directed CGA:** This involves situations where the human player may have access to more pertinent information than the alien player. This involves 3D elements only seen within the humans view such as physical topography, items within the space, and visible cues. These challenges generally involve the human player instructing the alien player what to hack, and what not to hack, in order to proceed.
 
-**Button-Door:** The human player must discover and interact with the button which opens and closes the door in order to proceed through the level. This must be done by the human player
+**Button-Door:** The human player must discover and interact with the button which opens and closes the door in order to proceed through the level. This must be done by the human player 
+[Link to Button-Door](https://github.com/taurheim/Fungi/tree/master/Follicle%20Abduction/Assets/Materials)
 
 **Hackable-door:** The Alien player must discover the ability to interact and “Hack” the hackable-door nodes which appear on the aliens GUI. Hacking a door will invert its opened or closed state. Hacking can only be done by the alien player
+[Link to Hackable Door](https://github.com/taurheim/Fungi/tree/master/Follicle%20Abduction/Assets/Materials)
 
 **Puzzle-door:** A door which can not be opened by the human or the alien individually. Players must work together in order to open this door. The door presents the human player with 4 buttons attached to four odd symbols. The alien is also supplied with 4 symbols. Players must verbally communicate a description of their symbols and select the correct button by determining which button one of the four they have in common. If the button correlated to the correct symbol is interacted with, the door will open. Otherwise, an alarm will sound alerting the guards in the level. 
+[Link to Puzzle Door](https://github.com/taurheim/Fungi/tree/master/Follicle%20Abduction/Assets/Materials)
 
 **Dark Spots:** These challenges involve the human player exploring, discovering and enabling a camera to remove a “dark spot” from the alien players map (further information about dark spots located in “6.3 can the player see the map the entire time?”). Cameras are enabled by the human player by interacting with the discovered camera buttons.
 
 **Audible Distraction:** Players must discover the existence and location of an audible distraction (Currently implemented as a telephone). Upon hacking the telephone, the phone will ring, alerting nearby guards and moving them to the location of the phone. The human player must now use this distraction to navigate past the now distracted guards and proceed with the level. 
+[Link to Phone](https://github.com/taurheim/Fungi/tree/master/Follicle%20Abduction/Assets/Materials)
 
 **Guard isolation:** This challenge involves isolating/trapping a guard, and is usually done by locking the guard in a room. This can done by either the alien or human player. Players have the ability to close and lock some doors, therefore isolating the threat and proceeding with the level.
 
 **Exploitable Guard Distraction:** These are specific challenges related to a particular guard(exploitable). The alien player must first select the guard, and read about the guards personal information in the “Notes” screen. The alien player must convey this information to the human player. Together the players must discover a way to exploit the guards personal information to distract him.
-Example: Radio: The human player encounters a guard which is not easily distracted and is blocking the path. The alien player must select the guard and discover his/her favorite music artist. The human player may then discover a nearby radio, which must be connected to a power source. Once done so, the alien player may hack the radio and select the artist the guard likes to draw his attention, distraction him, and allowing the human player to proceed.
+Radio: The human player encounters a guard which is not easily distracted and is blocking the path. The alien player must select the guard and discover his/her favorite music artist. The human player may then discover a nearby radio, which must be connected to a power source. Once done so, the alien player may hack the radio and select the artist the guard likes to draw his attention, distraction him, and allowing the human player to proceed.
+[Link to Radio](https://github.com/taurheim/Fungi/tree/master/Follicle%20Abduction/Assets/Materials)
 
 ### 4.3 Are there multiple solutions (puzzles)?
 While some puzzles provide some direct options as to how they may be accomplished, other methods may be discovered by the users of the game themselves. These alternate unintended solutions are not considered to be dishonorable exploits, and are instead encouraged.
