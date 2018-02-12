@@ -219,8 +219,9 @@ N/A
 |17 | Display Settings | Player(Any)| Key Input(IN), Settings (OUT)|
 |18 | Change Settings|Player(Any) |Key Input(IN), Settings (OUT) |
 |19 | Exiting World|Player(Any) |Key Input(IN) |
-|20 | Close Application| Player(Any)|Key Input(IN) |
-|21 | Traverse Console Display |Player (Alien) | Mouse (IN), bounds and location (OUT)|
+|20 | Launch Application| Player(Any)| Key Input(IN) |
+|21 | Close Application| Player(Any)|Key Input(IN) |
+|22 | Traverse Console Display |Player (Alien) | Mouse (IN), bounds and location (OUT)|
 
 ### Individual Product Use Cases
 
