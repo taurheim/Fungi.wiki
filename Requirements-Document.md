@@ -2279,7 +2279,42 @@ There are no longetivity requirements.
 
 
 ### Expected Physical Environment
-There are no expected physical environment requirements.
+
+<table>
+  <tr>
+    <td><b>ID</b>: 12-7</td>
+    <td colspan="2"><b>Type</b>: Non-functional (Operational and Environmental - Release)</td>
+  </tr>
+  <tr>
+    <td><b>PUC</b>: N/A</td>
+    <td colspan="2"><b>Originator</b>: Vicky Bilbily (February 11, 2018)</td>
+  </tr>
+  <tr>
+    <td><b>Description</b></td>
+    <td colspan="2">The two players must be in a setting where they are able to communicate with each other. Either they should be within physical vicinity of each other, or have access to a video- or voice-calling service through which they can communicate.</td>
+  </tr>
+  <tr>
+    <td><b>Rationale</b></td>
+    <td colspan="2">The challenges in the game are intended to be solved through teamwork, which is enabled by communication.</td>
+  </tr>
+  <tr>
+    <td><b>Fit Criterion</b></td>
+    <td colspan="2"> 
+      <ul>
+        <li>Players are able to exchange information and solve challenges.</li>
+      </ul> 
+    </td>
+  </tr>
+  <tr>
+    <td><b>Priority:</b> High</td>
+    <td><b>Satisfaction:</b> 4</td>
+    <td><b>Dissatisfaction:</b> 4</td>
+  </tr>
+  <tr>
+    <td><b>Conflicts:</b> N/A</td>
+    <td colspan="2"><b>Supporting Material:</b> N/A</td>
+  </tr>
+</table>
 
 ## Maintainability and Support Requirements
 
