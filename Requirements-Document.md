@@ -1,4 +1,4 @@
-# Requirements Document (Rev 0)
+# Requirements Document
 
 Prepared by: Team Fungi
 
