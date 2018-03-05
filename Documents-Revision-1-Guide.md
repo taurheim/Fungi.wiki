@@ -7,7 +7,7 @@ The High Concept document was provided with further explanation of the challenge
 
 
 # Requirements Document
-https://github.com/taurheim/Fungi/wiki/Requirements-Document/_compare/7e1019ed4bf6f65d8f7eecfa96a76bea8a0f3d76...f4d148156e6e35650d2a4285f956ba51d54d629a
+https://github.com/taurheim/Fungi/wiki/Requirements-Document/_compare/7e1019ed4bf6f65d8f7eecfa96a76bea8a0f3d76...6ea578c2af3b30ef4e08766e88c3ccfb4f46f4ef
 
 The Requirements Document was heavily overhauled, mostly to accomplish the following things:
 1. Modified goals to better capture our game vision
