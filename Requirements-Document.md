@@ -2471,7 +2471,7 @@ See the [Revision 1 Plan](https://github.com/taurheim/Fungi/wiki/Revision-1-Plan
 - More assets are required than can be created or found
 - Users do not find the gameplay to be fun
 - Challenging to design enough game-play and puzzles for both players to enjoy simultaneously
-- Run out of time to learn how to created polished visuals in Unity
+- Run out of time to create polished visuals in Unity
 - The game has many bugs and is difficult to play
 
 
