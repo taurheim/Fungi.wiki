@@ -166,7 +166,7 @@ The player who, as the alien activist in the game story, uses the so-called term
 A 2 player co-op stealth game featuring asymmetric gameplay. Our team discovered this title while in the design process of Follicle Abduction.
 
 * **Keep Talking and Nobody Explodes**
-An assymetric couch co-op bomb-defusal game that requires a significant amount of vocal communication between players in order to solve high-pressure puzzles.
+An asymmetric couch co-op bomb-defusal game that requires a significant amount of vocal communication between players in order to solve high-pressure puzzles.
 
 * **Games Based on American Action Cinema:**
 Follicle Abduction was originally inspired by action films where the characters were performing tasks cooperatively and remotely. We acknowledge games based on these films have been created. Some examples are the game series Mission Impossible and James Bond 007.
@@ -188,7 +188,7 @@ N/A
 N/A
 ## Business Data Model and Data Dictionary
 ### Business Data Model:
-* The systems data model is restricted to the use of all data defined by Unity. This includes Objects, Entities, classes, ect.
+* The systems data model is restricted to the use of all data defined by Unity. This includes Objects, Entities, classes, etc.
 ## Data Dictionary
 * The data dictionary is restricted to the use of all data information defined by unity. This includes attributes, objects, classes, and IO steams.
 ## The Scope of the Product
@@ -322,7 +322,7 @@ N/A
 | Trigger | Player presses restart in pause menu OR either player gets caught (loses) |
 | Preconditions | The game world is currently running. |
 | Procedure | Check which level the players are currently in; ensure both players are still connected; terminate level; start level. |
-| Outcome | Players are spaned in the initial state of the level. |
+| Outcome | Players are spawned in the initial state of the level. |
 
 
 | PUC No. 15 | Pause  |
@@ -386,7 +386,7 @@ N/A
 
 ### Core Mechanics
 
-As this is an assymetric co-op game, there are two different primary gameplay modes: one for the alien and one for the human. We have divided the Core Mechanics Functional Requirements into sections accordingly.
+As this is an asymmetric co-op game, there are two different primary gameplay modes: one for the alien and one for the human. We have divided the Core Mechanics Functional Requirements into sections accordingly.
 
 #### Primary Gameplay Mode
 The requirements in this section apply both for the whole game, including the human and the alien.
@@ -838,7 +838,7 @@ Requirements in this section are specific to when the player is playing the role
 </tr>
 <tr>
 <td><b>Rationale</b></td>
-<td colspan=2>Events such as alarms going off should have reprucussions in this stealth-based game, in order to add to the high-pressure gameplay.</td>
+<td colspan=2>Events such as alarms going off should have repercussions in this stealth-based game, in order to add to the high-pressure gameplay.</td>
 </tr>
 <tr>
 <td><b>Fit Criterion</b></td>
@@ -1563,6 +1563,38 @@ Requirements in this section are specific to when the player is playing the role
 </tr>
 </table>
 
+<table>
+<tr>
+<td><b>ID: </b>9-40</td>
+<td colspan=2><b>Type:</b> Functional</td>
+</tr>
+<tr>
+<td><b>PUC: </b>12</td>
+<td colspan=2><b>Originator:</b> Nikolai Savas</td>
+</tr>
+<tr>
+<td><b>Description</b></td>
+<td colspan=2>Each player must have a unique role to begin.</td>
+</tr>
+<tr>
+<td><b>Rationale</b></td>
+<td colspan=2>The co-op game relies on one player being the alien and one being the human.</td>
+</tr>
+<tr>
+<td><b>Fit Criterion</b></td>
+<td colspan=2>Players must have a unique role to begin the game (as mentioned in Functional requirement 9-2).</td>
+</tr>
+<tr>
+<td><b>Satisfaction: </b>5</td>
+<td><b>Dissatisfaction: </b>5</td>
+<td><b>Priority: </b>High</td>
+</tr>
+<tr>
+<td><b>Conflicts:</b> N/A</td>
+<td colspan=2><b>Supporting Material:</b> N/A</td>
+</tr>
+</table>
+
 ## Look and Feel Requirements
 
 ### Appearance Requirements
@@ -2149,7 +2181,7 @@ There are no robustness or fault tolerance requirements.
     <td colspan="2"> 
       <ul>
         <li>The system is open to include bonus levels. </li>
-          <li>The menu system will scale to accomodate the selection of bonus levels.</li>
+          <li>The menu system will scale to accommodate the selection of bonus levels.</li>
       </ul> 
     </td>
   </tr>
@@ -2251,7 +2283,7 @@ There are no longetivity requirements.
 ## Maintainability and Support Requirements
 
 ### Maintenance Requirements
-There are no maintanence requirements.
+There are no maintenance requirements.
 
 ### Supportability Requirements
 There are no supportability requirements.
