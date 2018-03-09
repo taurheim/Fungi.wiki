@@ -1,4 +1,11 @@
 # Manual Network Tests
+For our game, we chose to leverage Unity's built in package "[UNet](https://docs.unity3d.com/Manual/UNetReference.html)". Our custom implementation for networking is all built on top of the protocol that Unity uses by default. The UNet classes and interfaces do not come with mocks or built in ways to unit test. While developing this game, we decided that it would be prohibitively time consuming to implement the functionality necessary to automate networked tests. Possible avenues explored were:
+
+* Automated tests using [Fiddler](https://www.telerik.com/fiddler) to mock UNet calls
+* Mocking UNet components to act as a second client
+* Automated input macros for simulated clients
+
+Given the time constraints of the project, we decided that the best approach to testing networking requirements and issues was to write manual tests and follow them to ensure correctness. Below are the manual tests written. Further information about our requirements, issues, and tests can be found [here](https://github.com/taurheim/Fungi/wiki/Testing-Guide).
 
 ## PUC 10
 ### Manual Test 1.1
