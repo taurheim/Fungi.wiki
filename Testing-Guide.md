@@ -66,7 +66,7 @@ Because the game is fully networked, many of the requirements and issues relate 
 |:---:|------------------|
 |9-1|[Manual Test ](https://github.com/taurheim/Fungi/wiki/Manual-Network-tests) 3.1, 3.2, 3.3|
 |9-2|------------------|
-|9-3|------------------|
+|9-3|[PatrolTest.cs](https://github.com/taurheim/Fungi/blob/master/Follicle%20Abduction/Assets/Tests/PlayMode/PatrolTest.cs): CaptureRestartsLevel()|
 |9-4|------------------|
 |9-5|------------------|
 |9-6|[MenuTests.cs](https://github.com/taurheim/Fungi/blob/master/Follicle%20Abduction/Assets/Tests/Editor/MenuTests.cs): LevelsInOrder()|
@@ -75,8 +75,8 @@ Because the game is fully networked, many of the requirements and issues relate 
 |9-9|[Manual Movement Test 2.1](https://github.com/taurheim/Fungi/wiki/Manual-Movement-Tests), [PlayerControllerTest.cs](https://github.com/taurheim/Fungi/blob/master/Follicle%20Abduction/Assets/Tests/PlayMode/PlayerControllerTest.cs): MouseTest()|
 |9-10|------------------|
 |9-11|------------------|
-|9-12|------------------|
-|9-13|------------------|
+|9-12||[PatrolTest.cs](https://github.com/taurheim/Fungi/blob/master/Follicle%20Abduction/Assets/Tests/PlayMode/PatrolTest.cs): ResumesPatrolling()|
+|9-13|[PatrolTest.cs](https://github.com/taurheim/Fungi/blob/master/Follicle%20Abduction/Assets/Tests/PlayMode/PatrolTest.cs): CapturesTarget()|
 |9-14|------------------|
 |9-15|------------------|
 |9-16|------------------|
@@ -96,13 +96,13 @@ Because the game is fully networked, many of the requirements and issues relate 
 |9-30|------------------|
 |9-31|------------------|
 |9-32|------------------|
-|9-33|------------------|
+|9-33|[InGameMenuTests.cs](https://github.com/taurheim/Fungi/blob/master/Follicle%20Abduction/Assets/Tests/Editor/InGameMenuTests.cs): ViewMenu()|
 |9-34|[MenuTests.cs](https://github.com/taurheim/Fungi/blob/master/Follicle%20Abduction/Assets/Tests/Editor/MenuTests.cs): GameBeginsAfterRolesChosen()|
 |9-35|[MenuTests.cs](https://github.com/taurheim/Fungi/blob/master/Follicle%20Abduction/Assets/Tests/Editor/MenuTests.cs): SelectPlayerRole()|
 |9-36|[MenuTests.cs](https://github.com/taurheim/Fungi/blob/master/Follicle%20Abduction/Assets/Tests/Editor/MenuTests.cs): SelectPlayerRole()|
 |9-37|------------------|
 |9-38|------------------|
-|9-39|------------------|
+|9-39|[PatrolTest.cs](https://github.com/taurheim/Fungi/blob/master/Follicle%20Abduction/Assets/Tests/Editor/PatrolTest.cs): ResumesPatrolling()|
 
 ## Issues
 | Issue # | Tests |
