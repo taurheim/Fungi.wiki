@@ -103,15 +103,21 @@ Because the game is fully networked, many of the requirements and issues relate 
 ## Issues
 | Issue # | Tests |
 |:---:|------------------|
+|[4](https://github.com/taurheim/Fungi/issues/4)|[MenuTests.cs:](https://github.com/taurheim/Fungi/blob/master/Follicle%20Abduction/Assets/Tests/Editor/MenuTests.cs) BackToMainMenu()|
+|[6](https://github.com/taurheim/Fungi/issues/6)|[MenuTests.cs:](https://github.com/taurheim/Fungi/blob/master/Follicle%20Abduction/Assets/Tests/Editor/MenuTests.cs) SelectPlayerRole()|
 |[9](https://github.com/taurheim/Fungi/issues/9)| [Manual Test ](https://github.com/taurheim/Fungi/wiki/Manual-Network-tests) 3.3 |
 |[13](https://github.com/taurheim/Fungi/issues/13)|Suggestion for feature|
+|[14](https://github.com/taurheim/Fungi/issues/14)|[LevelResetTests.cs:](https://github.com/taurheim/Fungi/blob/master/Follicle%20Abduction/Assets/Tests/Editor/LevelResetTests.cs) HumanPositionResetWhenFallsOffStage()|
+|[19](https://github.com/taurheim/Fungi/issues/19)|Suggestion|
 |[20](https://github.com/taurheim/Fungi/issues/20)|Suggestion for feature|
 |[34](https://github.com/taurheim/Fungi/issues/34)|[InGameMenuTest.cs:](https://github.com/taurheim/Fungi/blob/master/Follicle%20Abduction/Assets/Tests/Editor/IngameMenuTest.cs) ShowMenu()|
 |[43](https://github.com/taurheim/Fungi/issues/13)|Deprecated feature|
 |[44](https://github.com/taurheim/Fungi/issues/13)|[Manual Test ](https://github.com/taurheim/Fungi/wiki/Manual-Network-tests) 5.1|
+|[49](https://github.com/taurheim/Fungi/issues/49)|Suggestion|
 |[51](https://github.com/taurheim/Fungi/issues/13)|[Manual Test ](https://github.com/taurheim/Fungi/wiki/Manual-Network-tests) 2.2|
 |[52](https://github.com/taurheim/Fungi/issues/13)|Deprecated feature|
 |[53](https://github.com/taurheim/Fungi/issues/13)|Deprecated feature|
+|[56](https://github.com/taurheim/Fungi/issues/56)|Bug, not testable|
 |[61](https://github.com/taurheim/Fungi/issues/13)|[Manual Test ](https://github.com/taurheim/Fungi/wiki/Manual-Network-tests) 6.1|
 |[66](https://github.com/taurheim/Fungi/issues/66)|Suggestion|
 |[67](https://github.com/taurheim/Fungi/issues/13)|[Manual Test ](https://github.com/taurheim/Fungi/wiki/Manual-Network-tests) 7.1|
