@@ -74,10 +74,10 @@ Because the game is fully networked, many of the requirements and issues relate 
 |9-8|[Manual Movement Tests 9.8.1-9.8.5](https://github.com/taurheim/Fungi/wiki/Manual-Movement-Tests)[PlayerControllerTest.cs](https://github.com/taurheim/Fungi/blob/master/Follicle%20Abduction/Assets/Tests/PlayMode/PlayerControllerTest.cs):PlayerMovesXAxis(), PlayerMovesZAxis(), PlayerMovesXAxisNoInput(), PlayerMovesZAxisNoInput()|
 |9-9|[Manual Movement Test 2.1](https://github.com/taurheim/Fungi/wiki/Manual-Movement-Tests), [PlayerControllerTest.cs](https://github.com/taurheim/Fungi/blob/master/Follicle%20Abduction/Assets/Tests/PlayMode/PlayerControllerTest.cs): MouseTest()|
 |9-10|------------------|
-|9-11|------------------|
+|9-11|[HumanPlayerTests.cs](https://github.com/taurheim/Fungi/blob/master/Follicle%20Abduction/Assets/Tests/Editor/HumanPlayerTests.cs): HumanDoesNotPickUpObject(), HumanPicksUpObject(), HumanPositionReset() , [PhoneNodeTests.cs](https://github.com/taurheim/Fungi/blob/master/Follicle%20Abduction/Assets/Tests/Editor/PhoneNodeTests.cs): PhoneRingAttractsGuard(),  PhoneRingDoesNotAttractGuard(),  PhoneStopsRingingNoLongerAttractsGuard() , [RadioNodeTests.cs](https://github.com/taurheim/Fungi/blob/master/Follicle%20Abduction/Assets/Tests/Editor/RadioNodeTests.cs): MusicAttractsGuard(), MusicDoesNotAttractGuard(), MusicStopsNoLongerAttractsGuard()|
 |9-12||[PatrolTest.cs](https://github.com/taurheim/Fungi/blob/master/Follicle%20Abduction/Assets/Tests/PlayMode/PatrolTest.cs): ResumesPatrolling()|
 |9-13|[PatrolTest.cs](https://github.com/taurheim/Fungi/blob/master/Follicle%20Abduction/Assets/Tests/PlayMode/PatrolTest.cs): CapturesTarget()|
-|9-14|------------------|
+|9-14|[PhoneNodeTests.cs](https://github.com/taurheim/Fungi/blob/master/Follicle%20Abduction/Assets/Tests/Editor/PhoneNodeTests.cs): PhoneRingAttractsGuard(),  PhoneRingDoesNotAttractGuard(),  PhoneStopsRingingNoLongerAttractsGuard() , [RadioNodeTests.cs](https://github.com/taurheim/Fungi/blob/master/Follicle%20Abduction/Assets/Tests/Editor/RadioNodeTests.cs): MusicAttractsGuard(), MusicDoesNotAttractGuard(), MusicStopsNoLongerAttractsGuard()|
 |9-15|------------------|
 |9-16|[Manual Test ](https://github.com/taurheim/Fungi/wiki/Manual-Network-tests) 5.1|
 |9-17|[AlienTests.cs](https://github.com/taurheim/Fungi/blob/master/Follicle%20Abduction/Assets/Tests/Editor/AlienTests.cs): MoveTest()|
