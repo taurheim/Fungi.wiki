@@ -3,6 +3,7 @@
  * [Requirements Document](https://github.com/taurheim/Fungi/wiki/Requirements-Document)
  * [Testing Guide](https://github.com/taurheim/Fungi/wiki/Testing-Guide)
  * [Manual Network Tests](https://github.com/taurheim/Fungi/wiki/Manual-Network-tests)
+ * [Manual Movement Tests](https://github.com/taurheim/Fungi/wiki/Manual-Movement-Tests)
  * [Art Guide](https://github.com/taurheim/Fungi/wiki/Art-Guide)
  * [Design Document](https://github.com/taurheim/Fungi/wiki/Design-Document)
  * [Source Code Guide](https://github.com/taurheim/Fungi/wiki/Source-Code-Guide)
