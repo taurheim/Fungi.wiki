@@ -110,6 +110,7 @@ Because the game is fully networked, many of the requirements and issues relate 
 |[14](https://github.com/taurheim/Fungi/issues/14)|[LevelResetTests.cs:](https://github.com/taurheim/Fungi/blob/master/Follicle%20Abduction/Assets/Tests/Editor/LevelResetTests.cs) HumanPositionResetWhenFallsOffStage()|
 |[19](https://github.com/taurheim/Fungi/issues/19)|Suggestion for feature|
 |[20](https://github.com/taurheim/Fungi/issues/20)|Suggestion for feature|
+|[24](https://github.com/taurheim/Fungi/issues/24) | [InGameMenuTest.cs:](https://github.com/taurheim/Fungi/blob/master/Follicle%20Abduction/Assets/Tests/Editor/IngameMenuTest.cs) Pause()|
 |[34](https://github.com/taurheim/Fungi/issues/34)|[InGameMenuTest.cs:](https://github.com/taurheim/Fungi/blob/master/Follicle%20Abduction/Assets/Tests/Editor/IngameMenuTest.cs) ShowMenu()|
 |[43](https://github.com/taurheim/Fungi/issues/13)|Deprecated feature|
 |[44](https://github.com/taurheim/Fungi/issues/13)|[Manual Test ](https://github.com/taurheim/Fungi/wiki/Manual-Network-tests) 5.1|
@@ -121,11 +122,13 @@ Because the game is fully networked, many of the requirements and issues relate 
 |[61](https://github.com/taurheim/Fungi/issues/13)|[Manual Test ](https://github.com/taurheim/Fungi/wiki/Manual-Network-tests) 6.1|
 |[66](https://github.com/taurheim/Fungi/issues/66)|Suggestion for feature|
 |[67](https://github.com/taurheim/Fungi/issues/13)|[Manual Test ](https://github.com/taurheim/Fungi/wiki/Manual-Network-tests) 7.1|
+|[68](https://github.com/taurheim/Fungi/issues/24) | [InGameMenuTest.cs:](https://github.com/taurheim/Fungi/blob/master/Follicle%20Abduction/Assets/Tests/Editor/IngameMenuTest.cs) ShowMenu()|
 |[71](https://github.com/taurheim/Fungi/issues/13)|[Manual Test ](https://github.com/taurheim/Fungi/wiki/Manual-Network-tests) 8.1|
 |[72](https://github.com/taurheim/Fungi/issues/13)|Deprecated feature|
 |[79](https://github.com/taurheim/Fungi/issues/13)|Suggestion for feature|
 |[80](https://github.com/taurheim/Fungi/issues/80)|Suggestion for feature|
 |[87](https://github.com/taurheim/Fungi/issues/13)|Deprecated feature|
+|[89](https://github.com/taurheim/Fungi/issues/24) | [InGameMenuTest.cs:](https://github.com/taurheim/Fungi/blob/master/Follicle%20Abduction/Assets/Tests/Editor/IngameMenuTest.cs) ReturnToMainMenu()|
 |[92](https://github.com/taurheim/Fungi/issues/92)|Suggestion for feature|
 |[96](https://github.com/taurheim/Fungi/issues/13)|Deprecated feature|
 |[101](https://github.com/taurheim/Fungi/issues/13)|[Manual Test ](https://github.com/taurheim/Fungi/wiki/Manual-Network-tests) 6.2|
