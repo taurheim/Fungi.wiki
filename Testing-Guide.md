@@ -38,9 +38,9 @@ Because the game is fully networked, many of the requirements and issues relate 
 | PUC No. | PUC Name | Tests | Test Result |
 |:---:|------------|------------------|-------------|
 |1|Traversing the World|------------------|
-|2|Directing the Camera|[Manual Movement Test 2.1](https://github.com/taurheim/Fungi/wiki/Manual-Movement-Tests), [PlayerControllerTest.cs](https://github.com/taurheim/Fungi/blob/master/Follicle%20Abduction/Assets/Tests/PlayMode/PlayerControllerTest.cs): MouseTest()|
+|2|Directing the Camera|[Manual Movement Test 2.1](https://github.com/taurheim/Fungi/wiki/Manual-Movement-Tests), [PlayerControllerTest.cs](https://github.com/taurheim/Fungi/blob/master/Follicle%20Abduction/Assets/Tests/PlayMode/PlayerControllerTest.cs): MouseTest()| Fail |
 |3|Interacting with World Objects|------------------|
-|4|Selecting a Node|[NodeTests.cs](https://github.com/taurheim/Fungi/blob/master/Follicle%20Abduction/Assets/Tests/Editor/NodeTests.cs): SelectNode(), [AlienTests.cs](https://github.com/taurheim/Fungi/blob/master/Follicle%20Abduction/Assets/Tests/Editor/AlienTests.cs#L50): MoveTests()|
+|4|Selecting a Node|[NodeTests.cs](https://github.com/taurheim/Fungi/blob/master/Follicle%20Abduction/Assets/Tests/Editor/NodeTests.cs): SelectNode(), [AlienTests.cs](https://github.com/taurheim/Fungi/blob/master | Pass, Fail/Follicle%20Abduction/Assets/Tests/Editor/AlienTests.cs#L50): MoveTests()|
 |5|Completing a Node| [NodeTests.cs](https://github.com/taurheim/Fungi/blob/master/Follicle%20Abduction/Assets/Tests/Editor/NodeTests.cs): CompleteNode(), CantCompleteLockedNode(), UnlockNode(), UnlockChildrenOnCompletion(), UnlockNoChildrenWithoutError()|
 |6|Use a completed node|[NodeTests.cs](https://github.com/taurheim/Fungi/blob/master/Follicle%20Abduction/Assets/Tests/Editor/NodeTests.cs): UseNode(), CantUseIncompleteNode()|
 |7|Getting Caught (Human)|------------------|
