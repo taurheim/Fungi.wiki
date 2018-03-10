@@ -50,7 +50,7 @@ Because the game is fully networked, many of the requirements and issues relate 
 |11|Join Game|[Manual Test 2.1, 2.2](https://github.com/taurheim/Fungi/wiki/Manual-Network-tests)| Pass | - |
 |12|Select Role|[MenuTests.cs](https://github.com/taurheim/Fungi/blob/master/Follicle%20Abduction/Assets/Tests/Editor/MenuTests.cs): SelectPlayerRole()| Pass | - |
 |13|Start Game|[MenuTests.cs](https://github.com/taurheim/Fungi/blob/master/Follicle%20Abduction/Assets/Tests/Editor/MenuTests.cs): LoadLevel1(), LoadLevel2(), LoadLevel3(), LoadFakeLevel()| Fail, Fail, Fail, Pass | - |
-|14|Restart Game|------------------| - |
+|14|Restart Game|[InGameMenuTest.cs:](https://github.com/taurheim/Fungi/blob/master/Follicle%20Abduction/Assets/Tests/Editor/IngameMenuTest.cs) ShowMenu()| Pass | - |
 |15|Pause|[InGameMenuTest.cs:](https://github.com/taurheim/Fungi/blob/master/Follicle%20Abduction/Assets/Tests/Editor/IngameMenuTest.cs) Pause()| Pass | - |
 |16|Unpause|[InGameMenuTest.cs:](https://github.com/taurheim/Fungi/blob/master/Follicle%20Abduction/Assets/Tests/Editor/IngameMenuTest.cs) Unpause()| Pass | - |
 |17|Display Settings|[MenuTests.cs](https://github.com/taurheim/Fungi/blob/master/Follicle%20Abduction/Assets/Tests/Editor/MenuTests.cs):Settings()| Fail | Not implemented yet | - |
