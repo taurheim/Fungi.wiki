@@ -107,6 +107,7 @@ Because the game is fully networked, many of the requirements and issues relate 
 |[9](https://github.com/taurheim/Fungi/issues/9)| [Manual Test ](https://github.com/taurheim/Fungi/wiki/Manual-Network-tests) 3.3 |
 |[13](https://github.com/taurheim/Fungi/issues/13)|Suggestion for feature|
 |[20](https://github.com/taurheim/Fungi/issues/20)|Suggestion for feature|
+|[34](https://github.com/taurheim/Fungi/issues/34)|InGameMenuTest.cs: ViewMenu()|
 |[43](https://github.com/taurheim/Fungi/issues/13)|Deprecated feature|
 |[44](https://github.com/taurheim/Fungi/issues/13)|[Manual Test ](https://github.com/taurheim/Fungi/wiki/Manual-Network-tests) 5.1|
 |[51](https://github.com/taurheim/Fungi/issues/13)|[Manual Test ](https://github.com/taurheim/Fungi/wiki/Manual-Network-tests) 2.2|
