@@ -61,11 +61,11 @@ Because the game is fully networked, many of the requirements and issues relate 
 
 
 ## Functional Requirements
-| Req # | Tests | Test Result |
-|:---:|------------------|-------------|
+| Req # | Tests | Test Result | Reason for Failure |
+|:---:|------------------|-------------|-------------|
 |9-1|[Manual Test ](https://github.com/taurheim/Fungi/wiki/Manual-Network-tests) 3.1, 3.2, 3.3| Pass |
 |9-2|[Manual Test ](https://github.com/taurheim/Fungi/wiki/Manual-Network-tests) 4.1, 4.2, 4.3| Pass |
-|9-3|[PatrolTest.cs](https://github.com/taurheim/Fungi/blob/master/Follicle%20Abduction/Assets/Tests/PlayMode/PatrolTest.cs): CaptureRestartsLevel()| Fail |
+|9-3|[PatrolTest.cs](https://github.com/taurheim/Fungi/blob/master/Follicle%20Abduction/Assets/Tests/PlayMode/PatrolTest.cs): CaptureRestartsLevel()| Pass |
 |9-4|[Manual Test ](https://github.com/taurheim/Fungi/wiki/Manual-Network-tests) 5.1 | Pass |
 |9-5|[LevelManagerTests.cs](https://github.com/taurheim/Fungi/blob/master/Follicle%20Abduction/Assets/Tests/Editor/LevelManagerTests.cs): CompleteLevel()| Pass |
 |9-6|[MenuTests.cs](https://github.com/taurheim/Fungi/blob/master/Follicle%20Abduction/Assets/Tests/Editor/MenuTests.cs): LevelsInOrder()| Fail | Not implemented yet |
