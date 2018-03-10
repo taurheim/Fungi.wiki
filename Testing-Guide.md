@@ -56,7 +56,7 @@ Because the game is fully networked, many of the requirements and issues relate 
 |17|Display Settings|[MenuTests.cs](https://github.com/taurheim/Fungi/blob/master/Follicle%20Abduction/Assets/Tests/Editor/MenuTests.cs):Settings()|
 |18|Change Settings|[MenuTests.cs](https://github.com/taurheim/Fungi/blob/master/Follicle%20Abduction/Assets/Tests/Editor/MenuTests.cs):ChangeSettings()|
 |19|Exit World|------------------|
-|20|Launch Application|------------------|
+|20|Launch Application|The application can be launched, this is not testable|
 |21|Close Application|------------------|
 |22|Traverse Console Display|------------------|
 
@@ -78,7 +78,7 @@ Because the game is fully networked, many of the requirements and issues relate 
 |9-12||[PatrolTest.cs](https://github.com/taurheim/Fungi/blob/master/Follicle%20Abduction/Assets/Tests/PlayMode/PatrolTest.cs): ResumesPatrolling()|
 |9-13|[PatrolTest.cs](https://github.com/taurheim/Fungi/blob/master/Follicle%20Abduction/Assets/Tests/PlayMode/PatrolTest.cs): CapturesTarget()|
 |9-14|[PhoneNodeTests.cs](https://github.com/taurheim/Fungi/blob/master/Follicle%20Abduction/Assets/Tests/Editor/PhoneNodeTests.cs): PhoneRingAttractsGuard(),  PhoneRingDoesNotAttractGuard(),  PhoneStopsRingingNoLongerAttractsGuard() , [RadioNodeTests.cs](https://github.com/taurheim/Fungi/blob/master/Follicle%20Abduction/Assets/Tests/Editor/RadioNodeTests.cs): MusicAttractsGuard(), MusicDoesNotAttractGuard(), MusicStopsNoLongerAttractsGuard()|
-|9-15|------------------|
+|9-15|The alien is presented with a 2D-map of the level, this is not testable|
 |9-16|[Manual Test ](https://github.com/taurheim/Fungi/wiki/Manual-Network-tests) 5.1|
 |9-17|[AlienTests.cs](https://github.com/taurheim/Fungi/blob/master/Follicle%20Abduction/Assets/Tests/Editor/AlienTests.cs): MoveTest()|
 |9-18|[NodeTests.cs](https://github.com/taurheim/Fungi/blob/master/Follicle%20Abduction/Assets/Tests/Editor/NodeTests.cs): UnlockNode(), UnlockNodeWithChildren()|
