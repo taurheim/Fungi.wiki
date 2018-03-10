@@ -69,7 +69,7 @@ Because the game is fully networked, many of the requirements and issues relate 
 |9-3|------------------|
 |9-4|------------------|
 |9-5|------------------|
-|9-6|------------------|
+|9-6|[MenuTests.cs](https://github.com/taurheim/Fungi/blob/master/Follicle%20Abduction/Assets/Tests/Editor/MenuTests.cs): LevelsInOrder()|
 |9-7|------------------|
 |9-8|------------------|
 |9-9|------------------|
@@ -87,19 +87,19 @@ Because the game is fully networked, many of the requirements and issues relate 
 |9-21|------------------|
 |9-22|------------------|
 |9-23|------------------|
-|9-24|------------------|
-|9-25|------------------|
-|9-26|------------------|
-|9-27|------------------|
-|9-28|------------------|
+|9-24|[MenuTests.cs](https://github.com/taurheim/Fungi/blob/master/Follicle%20Abduction/Assets/Tests/Editor/MenuTests.cs): JoinGame()|
+|9-25|[MenuTests.cs](https://github.com/taurheim/Fungi/blob/master/Follicle%20Abduction/Assets/Tests/Editor/MenuTests.cs): EnterPort(), EnterIP()|
+|9-26|[MenuTests.cs](https://github.com/taurheim/Fungi/blob/master/Follicle%20Abduction/Assets/Tests/Editor/MenuTests.cs): HostGame()|
+|9-27|[MenuTests.cs](https://github.com/taurheim/Fungi/blob/master/Follicle%20Abduction/Assets/Tests/Editor/MenuTests.cs): EnterPort()|
+|9-28|[MenuTests.cs](https://github.com/taurheim/Fungi/blob/master/Follicle%20Abduction/Assets/Tests/Editor/MenuTests.cs): JoinGame(), HostGame()|
 |9-29|------------------|
 |9-30|------------------|
 |9-31|------------------|
 |9-32|------------------|
 |9-33|------------------|
-|9-34|------------------|
-|9-35|------------------|
-|9-36|------------------|
+|9-34|[MenuTests.cs](https://github.com/taurheim/Fungi/blob/master/Follicle%20Abduction/Assets/Tests/Editor/MenuTests.cs): GameBeginsAfterRolesChosen()|
+|9-35|[MenuTests.cs](https://github.com/taurheim/Fungi/blob/master/Follicle%20Abduction/Assets/Tests/Editor/MenuTests.cs): SelectPlayerRole()|
+|9-36|[MenuTests.cs](https://github.com/taurheim/Fungi/blob/master/Follicle%20Abduction/Assets/Tests/Editor/MenuTests.cs): SelectPlayerRole()|
 |9-37|------------------|
 |9-38|------------------|
 |9-39|------------------|
