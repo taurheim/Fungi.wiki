@@ -39,7 +39,7 @@ Because the game is fully networked, many of the requirements and issues relate 
 |:---:|------------|------------------|-------------|---------------|
 |1|Traversing the World|------------------|
 |2|Directing the Camera|[Manual Movement Test 2.1](https://github.com/taurheim/Fungi/wiki/Manual-Movement-Tests), [PlayerControllerTest.cs](https://github.com/taurheim/Fungi/blob/master/Follicle%20Abduction/Assets/Tests/PlayMode/PlayerControllerTest.cs): MouseTest()| Fail |
-|3|Interacting with World Objects|------------------|
+|3|Interacting with World Objects|[PlayerControllerTest.cs](https://github.com/taurheim/Fungi/blob/master/Follicle%20Abduction/Assets/Tests/PlayMode/PlayerControllerTest.cs):PlayerInteractWorld()| Pass|
 |4|Selecting a Node|[NodeTests.cs](https://github.com/taurheim/Fungi/blob/master/Follicle%20Abduction/Assets/Tests/Editor/NodeTests.cs): SelectNode(), [AlienTests.cs](https://github.com/taurheim/Fungi/blob/master/Follicle%20Abduction/Assets/Tests/Editor/AlienTests.cs): MoveTests()| Pass, Fail | Not implemented yet |
 |5|Completing a Node| [NodeTests.cs](https://github.com/taurheim/Fungi/blob/master/Follicle%20Abduction/Assets/Tests/Editor/NodeTests.cs): CompleteNode(), CantCompleteLockedNode(), UnlockNode(), UnlockChildrenOnCompletion(), UnlockNoChildrenWithoutError()| Pass, Pass, Pass, Pass, Pass |
 |6|Use a completed node|[NodeTests.cs](https://github.com/taurheim/Fungi/blob/master/Follicle%20Abduction/Assets/Tests/Editor/NodeTests.cs): UseNode(), CantUseIncompleteNode()| Fail, Fail | Not implemented yet |
