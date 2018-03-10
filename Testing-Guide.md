@@ -37,13 +37,28 @@ Because the game is fully networked, many of the requirements and issues relate 
 ## Product Use Case tests
 | PUC No. | PUC Name | Tests |
 |:---:|------------|------------------|
+|1|Traversing the World|------------------|
+|2|Directing the Camera|------------------|
+|3|Interacting with World Objects|------------------|
 |4|Selecting a Node|[NodeTests.cs](https://github.com/taurheim/Fungi/blob/master/Follicle%20Abduction/Assets/Tests/Editor/NodeTests.cs): SelectNode(), AlienTests.cs [MoveTests()](https://github.com/taurheim/Fungi/blob/master/Follicle%20Abduction/Assets/Tests/Editor/AlienTests.cs#L50)|
 |5|Completing a Node| [NodeTests.cs](https://github.com/taurheim/Fungi/blob/master/Follicle%20Abduction/Assets/Tests/Editor/NodeTests.cs): CompleteNode(), CantCompleteLockedNode(), UnlockNode(), UnlockChildrenOnCompletion(), UnlockNoChildrenWithoutError()|
 |6|Use a completed node|[NodeTests.cs](https://github.com/taurheim/Fungi/blob/master/Follicle%20Abduction/Assets/Tests/Editor/NodeTests.cs): UseNode(), CantUseIncompleteNode()|
+|7|Getting Caught (Human)|------------------|
+|8|Completing Level (Human)|------------------|
+|9|Completing Game|------------------|
 |10|Host Game|[Manual Test 1.1](https://github.com/taurheim/Fungi/wiki/Manual-Network-tests)|
 |11|Join Game|[Manual Test 2.1, 2.2](https://github.com/taurheim/Fungi/wiki/Manual-Network-tests)|
 |12|Select Role|[MenuTests.cs](https://github.com/taurheim/Fungi/blob/master/Follicle%20Abduction/Assets/Tests/Editor/MenuTests.cs): SelectPlayerRole()|
 |13|Start Game|[MenuTests.cs](https://github.com/taurheim/Fungi/blob/master/Follicle%20Abduction/Assets/Tests/Editor/MenuTests.cs): LoadLevel1(), LoadLevel2(), LoadLevel3(), LoadFakeLevel()|
+|14|Restart Game|------------------|
+|15|Pause|------------------|
+|16|Unpause|------------------|
+|17|Display Settings|------------------|
+|18|Change Settings|------------------|
+|19|Exit World|------------------|
+|20|Launch Application|------------------|
+|21|Close Application|------------------|
+|22|Traverse Console Display|------------------|
 
 
 ## Functional Requirements
