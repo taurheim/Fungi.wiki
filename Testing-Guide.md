@@ -37,7 +37,7 @@ Because the game is fully networked, many of the requirements and issues relate 
 ## Product Use Case tests
 | PUC No. | PUC Name | Tests | Test Result | Failure Reason |
 |:---:|------------|------------------|-------------|---------------|
-|1|Traversing the World|------------------|
+|1|Traversing the World|Testing not applicable|
 |2|Directing the Camera|[Manual Movement Test 2.1](https://github.com/taurheim/Fungi/wiki/Manual-Movement-Tests), [PlayerControllerTest.cs](https://github.com/taurheim/Fungi/blob/master/Follicle%20Abduction/Assets/Tests/PlayMode/PlayerControllerTest.cs): MouseTest()| Unit Tests: Fail, Manual Tests: Pass, Pass, Pass, Pass, Pass | See [Manual Movement Tests](https://github.com/taurheim/Fungi/wiki/Manual-Movement-Tests)| - |
 |3|Interacting with World Objects|[PlayerControllerTest.cs](https://github.com/taurheim/Fungi/blob/master/Follicle%20Abduction/Assets/Tests/PlayMode/PlayerControllerTest.cs):PlayerInteractWorld()| Pass| - |
 |4|Selecting a Node|[NodeTests.cs](https://github.com/taurheim/Fungi/blob/master/Follicle%20Abduction/Assets/Tests/Editor/NodeTests.cs): SelectNode(), [AlienTests.cs](https://github.com/taurheim/Fungi/blob/master/Follicle%20Abduction/Assets/Tests/Editor/AlienTests.cs): MoveTests()| Pass, Fail | Not implemented yet |
@@ -108,27 +108,27 @@ Because the game is fully networked, many of the requirements and issues relate 
 |[9](https://github.com/taurheim/Fungi/issues/9)| [Manual Test ](https://github.com/taurheim/Fungi/wiki/Manual-Network-tests) 3.3 |
 |[13](https://github.com/taurheim/Fungi/issues/13)|Suggestion for feature|
 |[14](https://github.com/taurheim/Fungi/issues/14)|[LevelResetTests.cs:](https://github.com/taurheim/Fungi/blob/master/Follicle%20Abduction/Assets/Tests/Editor/LevelResetTests.cs) HumanPositionResetWhenFallsOffStage()|
-|[19](https://github.com/taurheim/Fungi/issues/19)|Suggestion|
+|[19](https://github.com/taurheim/Fungi/issues/19)|Suggestion for feature|
 |[20](https://github.com/taurheim/Fungi/issues/20)|Suggestion for feature|
 |[34](https://github.com/taurheim/Fungi/issues/34)|[InGameMenuTest.cs:](https://github.com/taurheim/Fungi/blob/master/Follicle%20Abduction/Assets/Tests/Editor/IngameMenuTest.cs) ShowMenu()|
 |[43](https://github.com/taurheim/Fungi/issues/13)|Deprecated feature|
 |[44](https://github.com/taurheim/Fungi/issues/13)|[Manual Test ](https://github.com/taurheim/Fungi/wiki/Manual-Network-tests) 5.1|
-|[49](https://github.com/taurheim/Fungi/issues/49)|Suggestion|
+|[49](https://github.com/taurheim/Fungi/issues/49)|Suggestion for feature|
 |[51](https://github.com/taurheim/Fungi/issues/13)|[Manual Test ](https://github.com/taurheim/Fungi/wiki/Manual-Network-tests) 2.2|
 |[52](https://github.com/taurheim/Fungi/issues/13)|Deprecated feature|
 |[53](https://github.com/taurheim/Fungi/issues/13)|Deprecated feature|
 |[56](https://github.com/taurheim/Fungi/issues/56)|Bug, not testable|
 |[61](https://github.com/taurheim/Fungi/issues/13)|[Manual Test ](https://github.com/taurheim/Fungi/wiki/Manual-Network-tests) 6.1|
-|[66](https://github.com/taurheim/Fungi/issues/66)|Suggestion|
+|[66](https://github.com/taurheim/Fungi/issues/66)|Suggestion for feature|
 |[67](https://github.com/taurheim/Fungi/issues/13)|[Manual Test ](https://github.com/taurheim/Fungi/wiki/Manual-Network-tests) 7.1|
 |[71](https://github.com/taurheim/Fungi/issues/13)|[Manual Test ](https://github.com/taurheim/Fungi/wiki/Manual-Network-tests) 8.1|
 |[72](https://github.com/taurheim/Fungi/issues/13)|Deprecated feature|
 |[79](https://github.com/taurheim/Fungi/issues/13)|Suggestion for feature|
-|[80](https://github.com/taurheim/Fungi/issues/80)|Suggestion|
+|[80](https://github.com/taurheim/Fungi/issues/80)|Suggestion for feature|
 |[87](https://github.com/taurheim/Fungi/issues/13)|Deprecated feature|
-|[92](https://github.com/taurheim/Fungi/issues/92)|Suggestion|
+|[92](https://github.com/taurheim/Fungi/issues/92)|Suggestion for feature|
 |[96](https://github.com/taurheim/Fungi/issues/13)|Deprecated feature|
 |[101](https://github.com/taurheim/Fungi/issues/13)|[Manual Test ](https://github.com/taurheim/Fungi/wiki/Manual-Network-tests) 6.2|
-|[113](https://github.com/taurheim/Fungi/issues/113)|Suggestion|
+|[113](https://github.com/taurheim/Fungi/issues/113)|Suggestion for feature|
 |[124](https://github.com/taurheim/Fungi/issues/13)|Deprecated feature|
 |[125](https://github.com/taurheim/Fungi/issues/13)|[Manual Test ](https://github.com/taurheim/Fungi/wiki/Manual-Network-tests) 9.1|
