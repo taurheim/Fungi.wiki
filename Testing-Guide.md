@@ -40,9 +40,9 @@ Because the game is fully networked, many of the requirements and issues relate 
 |1|Traversing the World|------------------|
 |2|Directing the Camera|[Manual Movement Test 2.1](https://github.com/taurheim/Fungi/wiki/Manual-Movement-Tests), [PlayerControllerTest.cs](https://github.com/taurheim/Fungi/blob/master/Follicle%20Abduction/Assets/Tests/PlayMode/PlayerControllerTest.cs): MouseTest()| Fail |
 |3|Interacting with World Objects|------------------|
-|4|Selecting a Node|[NodeTests.cs](https://github.com/taurheim/Fungi/blob/master/Follicle%20Abduction/Assets/Tests/Editor/NodeTests.cs): SelectNode(), [AlienTests.cs](https://github.com/taurheim/Fungi/blob/master /Follicle%20Abduction/Assets/Tests/Editor/AlienTests.cs): MoveTests()| Pass, Fail | Not fully implemented yet |
+|4|Selecting a Node|[NodeTests.cs](https://github.com/taurheim/Fungi/blob/master/Follicle%20Abduction/Assets/Tests/Editor/NodeTests.cs): SelectNode(), [AlienTests.cs](https://github.com/taurheim/Fungi/blob/master/Follicle%20Abduction/Assets/Tests/Editor/AlienTests.cs): MoveTests()| Pass, Fail | Not implemented yet |
 |5|Completing a Node| [NodeTests.cs](https://github.com/taurheim/Fungi/blob/master/Follicle%20Abduction/Assets/Tests/Editor/NodeTests.cs): CompleteNode(), CantCompleteLockedNode(), UnlockNode(), UnlockChildrenOnCompletion(), UnlockNoChildrenWithoutError()| Fail, Fail, Fail, Pass, Pass |
-|6|Use a completed node|[NodeTests.cs](https://github.com/taurheim/Fungi/blob/master/Follicle%20Abduction/Assets/Tests/Editor/NodeTests.cs): UseNode(), CantUseIncompleteNode()| Fail, Fail |
+|6|Use a completed node|[NodeTests.cs](https://github.com/taurheim/Fungi/blob/master/Follicle%20Abduction/Assets/Tests/Editor/NodeTests.cs): UseNode(), CantUseIncompleteNode()| Fail, Fail | Not implemented yet |
 |7|Getting Caught (Human)|[PatrolTest.cs](https://github.com/taurheim/Fungi/blob/master/Follicle%20Abduction/Assets/Tests/PlayMode/PatrolTest.cs): Captures()| Pass |
 |8|Completing Level (Human)|[LevelManagerTests.cs](https://github.com/taurheim/Fungi/blob/master/Follicle%20Abduction/Assets/Tests/Editor/LevelManagerTests.cs): CompleteLevel()
 |9|Completing Game|[LevelManagerTests.cs](https://github.com/taurheim/Fungi/blob/master/Follicle%20Abduction/Assets/Tests/Editor/LevelManagerTests.cs): CompleteLevel(), CompleteGame()|
@@ -53,8 +53,8 @@ Because the game is fully networked, many of the requirements and issues relate 
 |14|Restart Game|------------------|
 |15|Pause|------------------|
 |16|Unpause|------------------|
-|17|Display Settings|[MenuTests.cs](https://github.com/taurheim/Fungi/blob/master/Follicle%20Abduction/Assets/Tests/Editor/MenuTests.cs):Settings()| Fail |
-|18|Change Settings|[MenuTests.cs](https://github.com/taurheim/Fungi/blob/master/Follicle%20Abduction/Assets/Tests/Editor/MenuTests.cs):ChangeSettings()| Fail |
+|17|Display Settings|[MenuTests.cs](https://github.com/taurheim/Fungi/blob/master/Follicle%20Abduction/Assets/Tests/Editor/MenuTests.cs):Settings()| Fail | Not implemented yet |
+|18|Change Settings|[MenuTests.cs](https://github.com/taurheim/Fungi/blob/master/Follicle%20Abduction/Assets/Tests/Editor/MenuTests.cs):ChangeSettings()| Fail | Not implemented yet |
 |19|Exit World|------------------|
 |20|Launch Application|The application can be launched, this is not testable| - |
 |21|Close Application|------------------|
@@ -69,7 +69,7 @@ Because the game is fully networked, many of the requirements and issues relate 
 |9-3|[PatrolTest.cs](https://github.com/taurheim/Fungi/blob/master/Follicle%20Abduction/Assets/Tests/PlayMode/PatrolTest.cs): CaptureRestartsLevel()| Fail |
 |9-4|[Manual Test ](https://github.com/taurheim/Fungi/wiki/Manual-Network-tests) 5.1| Pass |
 |9-5|[LevelManagerTests.cs](https://github.com/taurheim/Fungi/blob/master/Follicle%20Abduction/Assets/Tests/Editor/LevelManagerTests.cs): CompleteLevel()|
-|9-6|[MenuTests.cs](https://github.com/taurheim/Fungi/blob/master/Follicle%20Abduction/Assets/Tests/Editor/MenuTests.cs): LevelsInOrder()| Fail |
+|9-6|[MenuTests.cs](https://github.com/taurheim/Fungi/blob/master/Follicle%20Abduction/Assets/Tests/Editor/MenuTests.cs): LevelsInOrder()| Fail | Not implemented yet |
 |9-7|[LevelManagerTests.cs](https://github.com/taurheim/Fungi/blob/master/Follicle%20Abduction/Assets/Tests/Editor/LevelManagerTests.cs): CompleteLevel(), GetFirstLevel()|
 |9-8|[Manual Movement Tests 9.8.1-9.8.5](https://github.com/taurheim/Fungi/wiki/Manual-Movement-Tests)[PlayerControllerTest.cs](https://github.com/taurheim/Fungi/blob/master/Follicle%20Abduction/Assets/Tests/PlayMode/PlayerControllerTest.cs):PlayerMovesXAxis(), PlayerMovesZAxis(), PlayerMovesXAxisNoInput(), PlayerMovesZAxisNoInput()| Pass, Fail, Fail, Fail, Fail |
 |9-9|[Manual Movement Test 2.1](https://github.com/taurheim/Fungi/wiki/Manual-Movement-Tests), [PlayerControllerTest.cs](https://github.com/taurheim/Fungi/blob/master/Follicle%20Abduction/Assets/Tests/PlayMode/PlayerControllerTest.cs): MouseTest()| Pass, Fail |
@@ -80,9 +80,9 @@ Because the game is fully networked, many of the requirements and issues relate 
 |9-14|[PhoneNodeTests.cs](https://github.com/taurheim/Fungi/blob/master/Follicle%20Abduction/Assets/Tests/Editor/PhoneNodeTests.cs): PhoneRingAttractsGuard(),  PhoneRingDoesNotAttractGuard(),  PhoneStopsRingingNoLongerAttractsGuard() , [RadioNodeTests.cs](https://github.com/taurheim/Fungi/blob/master/Follicle%20Abduction/Assets/Tests/Editor/RadioNodeTests.cs): MusicAttractsGuard(), MusicDoesNotAttractGuard(), MusicStopsNoLongerAttractsGuard()| All Pass |
 |9-15|The alien is presented with a 2D-map of the level, this is not testable| - |
 |9-16|[Manual Test ](https://github.com/taurheim/Fungi/wiki/Manual-Network-tests) 5.1| Pass |
-|9-17|[AlienTests.cs](https://github.com/taurheim/Fungi/blob/master/Follicle%20Abduction/Assets/Tests/Editor/AlienTests.cs): MoveTest()| Fail |
-|9-18|[NodeTests.cs](https://github.com/taurheim/Fungi/blob/master/Follicle%20Abduction/Assets/Tests/Editor/NodeTests.cs): UnlockNode(), UnlockNodeWithChildren()| Fail, Pass |
-|9-19|[NodeTests.cs](https://github.com/taurheim/Fungi/blob/master/Follicle%20Abduction/Assets/Tests/Editor/NodeTests.cs): CompleteNode(), CantCompleteLockedNode()| Fail, Fail |
+|9-17|[AlienTests.cs](https://github.com/taurheim/Fungi/blob/master/Follicle%20Abduction/Assets/Tests/Editor/AlienTests.cs): MoveTest()| Fail | Not implemented yet |
+|9-18|[NodeTests.cs](https://github.com/taurheim/Fungi/blob/master/Follicle%20Abduction/Assets/Tests/Editor/NodeTests.cs): UnlockNode(), UnlockNodeWithChildren()| Fail, Pass | Not implemented yet |
+|9-19|[NodeTests.cs](https://github.com/taurheim/Fungi/blob/master/Follicle%20Abduction/Assets/Tests/Editor/NodeTests.cs): CompleteNode(), CantCompleteLockedNode()| Fail, Fail | Not implemented yet |
 |9-23|The main menu exists, this is not testable| - |
 |9-24|[MenuTests.cs](https://github.com/taurheim/Fungi/blob/master/Follicle%20Abduction/Assets/Tests/Editor/MenuTests.cs): JoinGame()| Pass |
 |9-25|[MenuTests.cs](https://github.com/taurheim/Fungi/blob/master/Follicle%20Abduction/Assets/Tests/Editor/MenuTests.cs): EnterPort(), EnterIP()| Pass, Pass |
@@ -91,8 +91,8 @@ Because the game is fully networked, many of the requirements and issues relate 
 |9-28|[MenuTests.cs](https://github.com/taurheim/Fungi/blob/master/Follicle%20Abduction/Assets/Tests/Editor/MenuTests.cs): JoinGame(), HostGame()| Pass, Pass |
 |9-29|The levels can be selected in the menu, this is not testable| - |
 |9-30|[LevelManagerTests.cs](https://github.com/taurheim/Fungi/blob/master/Follicle%20Abduction/Assets/Tests/Editor/LevelManagerTests.cs): UnlockLevel()|
-|9-31|[MenuTests.cs](https://github.com/taurheim/Fungi/blob/master/Follicle%20Abduction/Assets/Tests/Editor/MenuTests.cs): LevelsInOrder()| Fail |
-|9-32|[MenuTests.cs](https://github.com/taurheim/Fungi/blob/master/Follicle%20Abduction/Assets/Tests/Editor/MenuTests.cs): Settings()| Fail |
+|9-31|[MenuTests.cs](https://github.com/taurheim/Fungi/blob/master/Follicle%20Abduction/Assets/Tests/Editor/MenuTests.cs): LevelsInOrder()| Fail | Not implemented yet |
+|9-32|[MenuTests.cs](https://github.com/taurheim/Fungi/blob/master/Follicle%20Abduction/Assets/Tests/Editor/MenuTests.cs): Settings()| Fail | Not implemented yet |
 |9-33|[InGameMenuTests.cs](https://github.com/taurheim/Fungi/blob/master/Follicle%20Abduction/Assets/Tests/Editor/IngameMenuTest.cs): ShowMenu()| Pass |
 |9-34|[MenuTests.cs](https://github.com/taurheim/Fungi/blob/master/Follicle%20Abduction/Assets/Tests/Editor/MenuTests.cs): GameBeginsAfterRolesChosen()| Pass |
 |9-35|[MenuTests.cs](https://github.com/taurheim/Fungi/blob/master/Follicle%20Abduction/Assets/Tests/Editor/MenuTests.cs): SelectPlayerRole()| Pass |
