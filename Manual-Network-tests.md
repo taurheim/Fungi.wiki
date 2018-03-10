@@ -140,13 +140,3 @@ Prerequisite: Have unlocked more than one level
 1. Open application again
 1. Host game
 **Expected Behaviour:** The application is put on the lobby screen waiting for another player to join
-
-## Issue 34
-### Manual Test 10.1
-1. Open application
-1. Select human player
-1. Load level 2
-1. Open door
-1. Wait for alien guard to pass the door
-1. Walk into the alien from behind
-**Expected Behavior:** Human player collides into alien and stops moving
