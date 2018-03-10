@@ -72,7 +72,7 @@ Because the game is fully networked, many of the requirements and issues relate 
 |9-6|[MenuTests.cs](https://github.com/taurheim/Fungi/blob/master/Follicle%20Abduction/Assets/Tests/Editor/MenuTests.cs): LevelsInOrder()|
 |9-7|------------------|
 |9-8|[Manual Movement Tests 9.8.1-9.8.5](https://github.com/taurheim/Fungi/wiki/Manual-Movement-Tests)[PlayerControllerTest.cs](https://github.com/taurheim/Fungi/blob/master/Follicle%20Abduction/Assets/Tests/PlayMode/PlayerControllerTest.cs):PlayerMovesXAxis(), PlayerMovesZAxis(), PlayerMovesXAxisNoInput(), PlayerMovesZAxisNoInput()|
-|9-9|------------------|
+|9-9|[Manual Movement Test 2.1](https://github.com/taurheim/Fungi/wiki/Manual-Movement-Tests), [PlayerControllerTest.cs](https://github.com/taurheim/Fungi/blob/master/Follicle%20Abduction/Assets/Tests/PlayMode/PlayerControllerTest.cs): MouseTest()|
 |9-10|------------------|
 |9-11|------------------|
 |9-12|------------------|
