@@ -113,12 +113,16 @@ Because the game is fully networked, many of the requirements and issues relate 
 |[52](https://github.com/taurheim/Fungi/issues/13)|Deprecated feature|
 |[53](https://github.com/taurheim/Fungi/issues/13)|Deprecated feature|
 |[61](https://github.com/taurheim/Fungi/issues/13)|[Manual Test ](https://github.com/taurheim/Fungi/wiki/Manual-Network-tests) 6.1|
+|[66](https://github.com/taurheim/Fungi/issues/66)|Suggestion|
 |[67](https://github.com/taurheim/Fungi/issues/13)|[Manual Test ](https://github.com/taurheim/Fungi/wiki/Manual-Network-tests) 7.1|
 |[71](https://github.com/taurheim/Fungi/issues/13)|[Manual Test ](https://github.com/taurheim/Fungi/wiki/Manual-Network-tests) 8.1|
 |[72](https://github.com/taurheim/Fungi/issues/13)|Deprecated feature|
 |[79](https://github.com/taurheim/Fungi/issues/13)|Suggestion for feature|
+|[80](https://github.com/taurheim/Fungi/issues/80)|Suggestion|
 |[87](https://github.com/taurheim/Fungi/issues/13)|Deprecated feature|
+|[92](https://github.com/taurheim/Fungi/issues/92)|Suggestion|
 |[96](https://github.com/taurheim/Fungi/issues/13)|Deprecated feature|
 |[101](https://github.com/taurheim/Fungi/issues/13)|[Manual Test ](https://github.com/taurheim/Fungi/wiki/Manual-Network-tests) 6.2|
+|[113](https://github.com/taurheim/Fungi/issues/113)|Suggestion|
 |[124](https://github.com/taurheim/Fungi/issues/13)|Deprecated feature|
 |[125](https://github.com/taurheim/Fungi/issues/13)|[Manual Test ](https://github.com/taurheim/Fungi/wiki/Manual-Network-tests) 9.1|
