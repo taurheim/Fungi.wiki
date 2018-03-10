@@ -35,8 +35,8 @@ Because the game is fully networked, many of the requirements and issues relate 
  * [NetworkedObject.cs](https://github.com/taurheim/Fungi/blob/master/Follicle%20Abduction/Assets/Scripts/NetworkedObject.cs)
 
 ## Product Use Case tests
-| PUC No. | PUC Name | Tests |
-|:---:|------------|------------------|
+| PUC No. | PUC Name | Tests | Test Result |
+|:---:|------------|------------------|-------------|
 |1|Traversing the World|------------------|
 |2|Directing the Camera|[Manual Movement Test 2.1](https://github.com/taurheim/Fungi/wiki/Manual-Movement-Tests), [PlayerControllerTest.cs](https://github.com/taurheim/Fungi/blob/master/Follicle%20Abduction/Assets/Tests/PlayMode/PlayerControllerTest.cs): MouseTest()|
 |3|Interacting with World Objects|------------------|
@@ -62,8 +62,8 @@ Because the game is fully networked, many of the requirements and issues relate 
 
 
 ## Functional Requirements
-| Req # | Tests |
-|:---:|------------------|
+| Req # | Tests | Test Result |
+|:---:|------------------|-------------|
 |9-1|[Manual Test ](https://github.com/taurheim/Fungi/wiki/Manual-Network-tests) 3.1, 3.2, 3.3|
 |9-2|[Manual Test ](https://github.com/taurheim/Fungi/wiki/Manual-Network-tests) 4.1, 4.2, 4.3|
 |9-3|[PatrolTest.cs](https://github.com/taurheim/Fungi/blob/master/Follicle%20Abduction/Assets/Tests/PlayMode/PatrolTest.cs): CaptureRestartsLevel()|
