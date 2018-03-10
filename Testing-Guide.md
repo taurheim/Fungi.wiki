@@ -93,7 +93,7 @@ Because the game is fully networked, many of the requirements and issues relate 
 |9-30|------------------|
 |9-31|------------------|
 |9-32|------------------|
-|9-33|[InGameMenuTests.cs](https://github.com/taurheim/Fungi/blob/master/Follicle%20Abduction/Assets/Tests/Editor/InGameMenuTests.cs): ViewMenu()|
+|9-33|[InGameMenuTests.cs](https://github.com/taurheim/Fungi/blob/master/Follicle%20Abduction/Assets/Tests/Editor/IngameMenuTest.cs): ViewMenu()|
 |9-34|[MenuTests.cs](https://github.com/taurheim/Fungi/blob/master/Follicle%20Abduction/Assets/Tests/Editor/MenuTests.cs): GameBeginsAfterRolesChosen()|
 |9-35|[MenuTests.cs](https://github.com/taurheim/Fungi/blob/master/Follicle%20Abduction/Assets/Tests/Editor/MenuTests.cs): SelectPlayerRole()|
 |9-36|[MenuTests.cs](https://github.com/taurheim/Fungi/blob/master/Follicle%20Abduction/Assets/Tests/Editor/MenuTests.cs): SelectPlayerRole()|
@@ -107,7 +107,7 @@ Because the game is fully networked, many of the requirements and issues relate 
 |[9](https://github.com/taurheim/Fungi/issues/9)| [Manual Test ](https://github.com/taurheim/Fungi/wiki/Manual-Network-tests) 3.3 |
 |[13](https://github.com/taurheim/Fungi/issues/13)|Suggestion for feature|
 |[20](https://github.com/taurheim/Fungi/issues/20)|Suggestion for feature|
-|[34](https://github.com/taurheim/Fungi/issues/34)|InGameMenuTest.cs: ViewMenu()|
+|[34](https://github.com/taurheim/Fungi/issues/34)|[InGameMenuTest.cs:](https://github.com/taurheim/Fungi/blob/master/Follicle%20Abduction/Assets/Tests/Editor/IngameMenuTest.cs) ViewMenu()|
 |[43](https://github.com/taurheim/Fungi/issues/13)|Deprecated feature|
 |[44](https://github.com/taurheim/Fungi/issues/13)|[Manual Test ](https://github.com/taurheim/Fungi/wiki/Manual-Network-tests) 5.1|
 |[51](https://github.com/taurheim/Fungi/issues/13)|[Manual Test ](https://github.com/taurheim/Fungi/wiki/Manual-Network-tests) 2.2|
