@@ -53,8 +53,8 @@ Because the game is fully networked, many of the requirements and issues relate 
 |14|Restart Game|------------------|
 |15|Pause|------------------|
 |16|Unpause|------------------|
-|17|Display Settings|------------------|
-|18|Change Settings|------------------|
+|17|Display Settings|[MenuTests.cs](https://github.com/taurheim/Fungi/blob/master/Follicle%20Abduction/Assets/Tests/Editor/MenuTests.cs):Settings()|
+|18|Change Settings|[MenuTests.cs](https://github.com/taurheim/Fungi/blob/master/Follicle%20Abduction/Assets/Tests/Editor/MenuTests.cs):ChangeSettings()|
 |19|Exit World|------------------|
 |20|Launch Application|------------------|
 |21|Close Application|------------------|
