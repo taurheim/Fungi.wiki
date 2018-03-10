@@ -42,18 +42,18 @@ Because the game is fully networked, many of the requirements and issues relate 
 |3|Interacting with World Objects|------------------|
 |4|Selecting a Node|[NodeTests.cs](https://github.com/taurheim/Fungi/blob/master/Follicle%20Abduction/Assets/Tests/Editor/NodeTests.cs): SelectNode(), [AlienTests.cs](https://github.com/taurheim/Fungi/blob/master /Follicle%20Abduction/Assets/Tests/Editor/AlienTests.cs#L50): MoveTests()| Pass, Fail |
 |5|Completing a Node| [NodeTests.cs](https://github.com/taurheim/Fungi/blob/master/Follicle%20Abduction/Assets/Tests/Editor/NodeTests.cs): CompleteNode(), CantCompleteLockedNode(), UnlockNode(), UnlockChildrenOnCompletion(), UnlockNoChildrenWithoutError()| Fail, Fail, Fail, Pass, Pass |
-|6|Use a completed node|[NodeTests.cs](https://github.com/taurheim/Fungi/blob/master/Follicle%20Abduction/Assets/Tests/Editor/NodeTests.cs): UseNode(), CantUseIncompleteNode()|
-|7|Getting Caught (Human)|------------------|
+|6|Use a completed node|[NodeTests.cs](https://github.com/taurheim/Fungi/blob/master/Follicle%20Abduction/Assets/Tests/Editor/NodeTests.cs): UseNode(), CantUseIncompleteNode()| Fail, Fail |
+|7|Getting Caught (Human)|[PatrolTest.cs](https://github.com/taurheim/Fungi/blob/master/Follicle%20Abduction/Assets/Tests/PlayMode/PatrolTest.cs): Captures()| Pass |
 |8|Completing Level (Human)|------------------|
 |9|Completing Game|------------------|
-|10|Host Game|[Manual Test 1.1](https://github.com/taurheim/Fungi/wiki/Manual-Network-tests)|
-|11|Join Game|[Manual Test 2.1, 2.2](https://github.com/taurheim/Fungi/wiki/Manual-Network-tests)|
-|12|Select Role|[MenuTests.cs](https://github.com/taurheim/Fungi/blob/master/Follicle%20Abduction/Assets/Tests/Editor/MenuTests.cs): SelectPlayerRole()|
-|13|Start Game|[MenuTests.cs](https://github.com/taurheim/Fungi/blob/master/Follicle%20Abduction/Assets/Tests/Editor/MenuTests.cs): LoadLevel1(), LoadLevel2(), LoadLevel3(), LoadFakeLevel()|
+|10|Host Game|[Manual Test 1.1](https://github.com/taurheim/Fungi/wiki/Manual-Network-tests)| Pass |
+|11|Join Game|[Manual Test 2.1, 2.2](https://github.com/taurheim/Fungi/wiki/Manual-Network-tests)| Pass |
+|12|Select Role|[MenuTests.cs](https://github.com/taurheim/Fungi/blob/master/Follicle%20Abduction/Assets/Tests/Editor/MenuTests.cs): SelectPlayerRole()| Pass |
+|13|Start Game|[MenuTests.cs](https://github.com/taurheim/Fungi/blob/master/Follicle%20Abduction/Assets/Tests/Editor/MenuTests.cs): LoadLevel1(), LoadLevel2(), LoadLevel3(), LoadFakeLevel()| Fail, Fail, Fail, Pass |
 |14|Restart Game|------------------|
 |15|Pause|------------------|
 |16|Unpause|------------------|
-|17|Display Settings|[MenuTests.cs](https://github.com/taurheim/Fungi/blob/master/Follicle%20Abduction/Assets/Tests/Editor/MenuTests.cs):Settings()|
+|17|Display Settings|[MenuTests.cs](https://github.com/taurheim/Fungi/blob/master/Follicle%20Abduction/Assets/Tests/Editor/MenuTests.cs):Settings()| Fail |
 |18|Change Settings|[MenuTests.cs](https://github.com/taurheim/Fungi/blob/master/Follicle%20Abduction/Assets/Tests/Editor/MenuTests.cs):ChangeSettings()|
 |19|Exit World|------------------|
 |20|Launch Application|The application can be launched, this is not testable|
