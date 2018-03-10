@@ -96,8 +96,8 @@ Because the game is fully networked, many of the requirements and issues relate 
 |9-34|[MenuTests.cs](https://github.com/taurheim/Fungi/blob/master/Follicle%20Abduction/Assets/Tests/Editor/MenuTests.cs): GameBeginsAfterRolesChosen()| Pass | - |
 |9-35|[MenuTests.cs](https://github.com/taurheim/Fungi/blob/master/Follicle%20Abduction/Assets/Tests/Editor/MenuTests.cs): SelectPlayerRole()| Pass | - |
 |9-36|[MenuTests.cs](https://github.com/taurheim/Fungi/blob/master/Follicle%20Abduction/Assets/Tests/Editor/MenuTests.cs): SelectPlayerRole()| Pass | - |
-|9-37|------------------|
-|9-38|------------------|
+|9-37| Not Testable - At least 3 levels exist | - |
+|9-38| Not Testable - The levels do contain puzzles | - |
 |9-39|[PatrolTest.cs](https://github.com/taurheim/Fungi/blob/master/Follicle%20Abduction/Assets/Tests/Editor/PatrolTest.cs): ResumesPatrolling()| Pass | - |
 
 ## Issues
