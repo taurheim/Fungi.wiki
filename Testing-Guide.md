@@ -74,29 +74,29 @@ Because the game is fully networked, many of the requirements and issues relate 
 |9-8|[Manual Movement Tests 9.8.1-9.8.5](https://github.com/taurheim/Fungi/wiki/Manual-Movement-Tests)[PlayerControllerTest.cs](https://github.com/taurheim/Fungi/blob/master/Follicle%20Abduction/Assets/Tests/PlayMode/PlayerControllerTest.cs):PlayerMovesXAxis(), PlayerMovesZAxis(), PlayerMovesXAxisNoInput(), PlayerMovesZAxisNoInput()| Pass, Fail, Fail, Fail, Fail |
 |9-9|[Manual Movement Test 2.1](https://github.com/taurheim/Fungi/wiki/Manual-Movement-Tests), [PlayerControllerTest.cs](https://github.com/taurheim/Fungi/blob/master/Follicle%20Abduction/Assets/Tests/PlayMode/PlayerControllerTest.cs): MouseTest()| Pass, Fail |
 |9-10|------------------|
-|9-11|[HumanPlayerTests.cs](https://github.com/taurheim/Fungi/blob/master/Follicle%20Abduction/Assets/Tests/Editor/HumanPlayerTests.cs): HumanDoesNotPickUpObject(), HumanPicksUpObject(), HumanPositionReset() , [PhoneNodeTests.cs](https://github.com/taurheim/Fungi/blob/master/Follicle%20Abduction/Assets/Tests/Editor/PhoneNodeTests.cs): PhoneRingAttractsGuard(),  PhoneRingDoesNotAttractGuard(),  PhoneStopsRingingNoLongerAttractsGuard() , [RadioNodeTests.cs](https://github.com/taurheim/Fungi/blob/master/Follicle%20Abduction/Assets/Tests/Editor/RadioNodeTests.cs): MusicAttractsGuard(), MusicDoesNotAttractGuard(), MusicStopsNoLongerAttractsGuard()|
-|9-12|[PatrolTest.cs](https://github.com/taurheim/Fungi/blob/master/Follicle%20Abduction/Assets/Tests/PlayMode/PatrolTest.cs): ResumesPatrolling()|
-|9-13|[PatrolTest.cs](https://github.com/taurheim/Fungi/blob/master/Follicle%20Abduction/Assets/Tests/PlayMode/PatrolTest.cs): CapturesTarget()|
-|9-14|[PhoneNodeTests.cs](https://github.com/taurheim/Fungi/blob/master/Follicle%20Abduction/Assets/Tests/Editor/PhoneNodeTests.cs): PhoneRingAttractsGuard(),  PhoneRingDoesNotAttractGuard(),  PhoneStopsRingingNoLongerAttractsGuard() , [RadioNodeTests.cs](https://github.com/taurheim/Fungi/blob/master/Follicle%20Abduction/Assets/Tests/Editor/RadioNodeTests.cs): MusicAttractsGuard(), MusicDoesNotAttractGuard(), MusicStopsNoLongerAttractsGuard()|
-|9-15|The alien is presented with a 2D-map of the level, this is not testable|
-|9-16|[Manual Test ](https://github.com/taurheim/Fungi/wiki/Manual-Network-tests) 5.1|
-|9-17|[AlienTests.cs](https://github.com/taurheim/Fungi/blob/master/Follicle%20Abduction/Assets/Tests/Editor/AlienTests.cs): MoveTest()|
-|9-18|[NodeTests.cs](https://github.com/taurheim/Fungi/blob/master/Follicle%20Abduction/Assets/Tests/Editor/NodeTests.cs): UnlockNode(), UnlockNodeWithChildren()|
-|9-19|[NodeTests.cs](https://github.com/taurheim/Fungi/blob/master/Follicle%20Abduction/Assets/Tests/Editor/NodeTests.cs): CompleteNode(), CantCompleteLockedNode()|
-|9-23|The main menu exists, this is not testable|
-|9-24|[MenuTests.cs](https://github.com/taurheim/Fungi/blob/master/Follicle%20Abduction/Assets/Tests/Editor/MenuTests.cs): JoinGame()|
-|9-25|[MenuTests.cs](https://github.com/taurheim/Fungi/blob/master/Follicle%20Abduction/Assets/Tests/Editor/MenuTests.cs): EnterPort(), EnterIP()|
-|9-26|[MenuTests.cs](https://github.com/taurheim/Fungi/blob/master/Follicle%20Abduction/Assets/Tests/Editor/MenuTests.cs): HostGame()|
-|9-27|[MenuTests.cs](https://github.com/taurheim/Fungi/blob/master/Follicle%20Abduction/Assets/Tests/Editor/MenuTests.cs): EnterPort()|
-|9-28|[MenuTests.cs](https://github.com/taurheim/Fungi/blob/master/Follicle%20Abduction/Assets/Tests/Editor/MenuTests.cs): JoinGame(), HostGame()|
-|9-29|The levels can be selected in the menu, this is not testable|
+|9-11|[HumanPlayerTests.cs](https://github.com/taurheim/Fungi/blob/master/Follicle%20Abduction/Assets/Tests/Editor/HumanPlayerTests.cs): HumanDoesNotPickUpObject(), HumanPicksUpObject(), HumanPositionReset() , [PhoneNodeTests.cs](https://github.com/taurheim/Fungi/blob/master/Follicle%20Abduction/Assets/Tests/Editor/PhoneNodeTests.cs): PhoneRingAttractsGuard(),  PhoneRingDoesNotAttractGuard(),  PhoneStopsRingingNoLongerAttractsGuard() , [RadioNodeTests.cs](https://github.com/taurheim/Fungi/blob/master/Follicle%20Abduction/Assets/Tests/Editor/RadioNodeTests.cs): MusicAttractsGuard(), MusicDoesNotAttractGuard(), MusicStopsNoLongerAttractsGuard()| All Pass |
+|9-12|[PatrolTest.cs](https://github.com/taurheim/Fungi/blob/master/Follicle%20Abduction/Assets/Tests/PlayMode/PatrolTest.cs): ResumesPatrolling()| Fail |
+|9-13|[PatrolTest.cs](https://github.com/taurheim/Fungi/blob/master/Follicle%20Abduction/Assets/Tests/PlayMode/PatrolTest.cs): CapturesTarget()| Fail |
+|9-14|[PhoneNodeTests.cs](https://github.com/taurheim/Fungi/blob/master/Follicle%20Abduction/Assets/Tests/Editor/PhoneNodeTests.cs): PhoneRingAttractsGuard(),  PhoneRingDoesNotAttractGuard(),  PhoneStopsRingingNoLongerAttractsGuard() , [RadioNodeTests.cs](https://github.com/taurheim/Fungi/blob/master/Follicle%20Abduction/Assets/Tests/Editor/RadioNodeTests.cs): MusicAttractsGuard(), MusicDoesNotAttractGuard(), MusicStopsNoLongerAttractsGuard()| All Pass |
+|9-15|The alien is presented with a 2D-map of the level, this is not testable| - |
+|9-16|[Manual Test ](https://github.com/taurheim/Fungi/wiki/Manual-Network-tests) 5.1| Pass |
+|9-17|[AlienTests.cs](https://github.com/taurheim/Fungi/blob/master/Follicle%20Abduction/Assets/Tests/Editor/AlienTests.cs): MoveTest()| Fail |
+|9-18|[NodeTests.cs](https://github.com/taurheim/Fungi/blob/master/Follicle%20Abduction/Assets/Tests/Editor/NodeTests.cs): UnlockNode(), UnlockNodeWithChildren()| Fail, Pass |
+|9-19|[NodeTests.cs](https://github.com/taurheim/Fungi/blob/master/Follicle%20Abduction/Assets/Tests/Editor/NodeTests.cs): CompleteNode(), CantCompleteLockedNode()| Fail, Fail |
+|9-23|The main menu exists, this is not testable| - |
+|9-24|[MenuTests.cs](https://github.com/taurheim/Fungi/blob/master/Follicle%20Abduction/Assets/Tests/Editor/MenuTests.cs): JoinGame()| Pass |
+|9-25|[MenuTests.cs](https://github.com/taurheim/Fungi/blob/master/Follicle%20Abduction/Assets/Tests/Editor/MenuTests.cs): EnterPort(), EnterIP()| Pass, Pass |
+|9-26|[MenuTests.cs](https://github.com/taurheim/Fungi/blob/master/Follicle%20Abduction/Assets/Tests/Editor/MenuTests.cs): HostGame()| Pass |
+|9-27|[MenuTests.cs](https://github.com/taurheim/Fungi/blob/master/Follicle%20Abduction/Assets/Tests/Editor/MenuTests.cs): EnterPort()| Pass |
+|9-28|[MenuTests.cs](https://github.com/taurheim/Fungi/blob/master/Follicle%20Abduction/Assets/Tests/Editor/MenuTests.cs): JoinGame(), HostGame()| Pass, Pass |
+|9-29|The levels can be selected in the menu, this is not testable| - |
 |9-30|------------------|
-|9-31|[MenuTests.cs](https://github.com/taurheim/Fungi/blob/master/Follicle%20Abduction/Assets/Tests/Editor/MenuTests.cs): LevelsInOrder()|
-|9-32|[MenuTests.cs](https://github.com/taurheim/Fungi/blob/master/Follicle%20Abduction/Assets/Tests/Editor/MenuTests.cs): Settings()||
-|9-33|[InGameMenuTests.cs](https://github.com/taurheim/Fungi/blob/master/Follicle%20Abduction/Assets/Tests/Editor/IngameMenuTest.cs): ShowMenu()|
-|9-34|[MenuTests.cs](https://github.com/taurheim/Fungi/blob/master/Follicle%20Abduction/Assets/Tests/Editor/MenuTests.cs): GameBeginsAfterRolesChosen()|
-|9-35|[MenuTests.cs](https://github.com/taurheim/Fungi/blob/master/Follicle%20Abduction/Assets/Tests/Editor/MenuTests.cs): SelectPlayerRole()|
-|9-36|[MenuTests.cs](https://github.com/taurheim/Fungi/blob/master/Follicle%20Abduction/Assets/Tests/Editor/MenuTests.cs): SelectPlayerRole()|
+|9-31|[MenuTests.cs](https://github.com/taurheim/Fungi/blob/master/Follicle%20Abduction/Assets/Tests/Editor/MenuTests.cs): LevelsInOrder()| Fail |
+|9-32|[MenuTests.cs](https://github.com/taurheim/Fungi/blob/master/Follicle%20Abduction/Assets/Tests/Editor/MenuTests.cs): Settings()| Fail |
+|9-33|[InGameMenuTests.cs](https://github.com/taurheim/Fungi/blob/master/Follicle%20Abduction/Assets/Tests/Editor/IngameMenuTest.cs): ShowMenu()| Pass |
+|9-34|[MenuTests.cs](https://github.com/taurheim/Fungi/blob/master/Follicle%20Abduction/Assets/Tests/Editor/MenuTests.cs): GameBeginsAfterRolesChosen()| Pass |
+|9-35|[MenuTests.cs](https://github.com/taurheim/Fungi/blob/master/Follicle%20Abduction/Assets/Tests/Editor/MenuTests.cs): SelectPlayerRole()| Pass |
+|9-36|[MenuTests.cs](https://github.com/taurheim/Fungi/blob/master/Follicle%20Abduction/Assets/Tests/Editor/MenuTests.cs): SelectPlayerRole()| Pass |
 |9-37|------------------|
 |9-38|------------------|
 |9-39|[PatrolTest.cs](https://github.com/taurheim/Fungi/blob/master/Follicle%20Abduction/Assets/Tests/Editor/PatrolTest.cs): ResumesPatrolling()|
