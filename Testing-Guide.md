@@ -1,4 +1,4 @@
-# Verification & Validation (Rev 0)
+# Verification & Validation (Rev 1)
 
 Prepared by: Team Fungi
 
@@ -40,7 +40,7 @@ Because the game is fully networked, many of the requirements and issues relate 
 |1|Traversing the World|------------------|
 |2|Directing the Camera|[Manual Movement Test 2.1](https://github.com/taurheim/Fungi/wiki/Manual-Movement-Tests), [PlayerControllerTest.cs](https://github.com/taurheim/Fungi/blob/master/Follicle%20Abduction/Assets/Tests/PlayMode/PlayerControllerTest.cs): MouseTest()|
 |3|Interacting with World Objects|------------------|
-|4|Selecting a Node|[NodeTests.cs](https://github.com/taurheim/Fungi/blob/master/Follicle%20Abduction/Assets/Tests/Editor/NodeTests.cs): SelectNode(), AlienTests.cs [MoveTests()](https://github.com/taurheim/Fungi/blob/master/Follicle%20Abduction/Assets/Tests/Editor/AlienTests.cs#L50)|
+|4|Selecting a Node|[NodeTests.cs](https://github.com/taurheim/Fungi/blob/master/Follicle%20Abduction/Assets/Tests/Editor/NodeTests.cs): SelectNode(), [AlienTests.cs](https://github.com/taurheim/Fungi/blob/master/Follicle%20Abduction/Assets/Tests/Editor/AlienTests.cs#L50): MoveTests()|
 |5|Completing a Node| [NodeTests.cs](https://github.com/taurheim/Fungi/blob/master/Follicle%20Abduction/Assets/Tests/Editor/NodeTests.cs): CompleteNode(), CantCompleteLockedNode(), UnlockNode(), UnlockChildrenOnCompletion(), UnlockNoChildrenWithoutError()|
 |6|Use a completed node|[NodeTests.cs](https://github.com/taurheim/Fungi/blob/master/Follicle%20Abduction/Assets/Tests/Editor/NodeTests.cs): UseNode(), CantUseIncompleteNode()|
 |7|Getting Caught (Human)|------------------|
@@ -65,9 +65,9 @@ Because the game is fully networked, many of the requirements and issues relate 
 | Req # | Tests |
 |:---:|------------------|
 |9-1|[Manual Test ](https://github.com/taurheim/Fungi/wiki/Manual-Network-tests) 3.1, 3.2, 3.3|
-|9-2|------------------|
+|9-2|[Manual Test ](https://github.com/taurheim/Fungi/wiki/Manual-Network-tests) 4.1, 4.2, 4.3|
 |9-3|[PatrolTest.cs](https://github.com/taurheim/Fungi/blob/master/Follicle%20Abduction/Assets/Tests/PlayMode/PatrolTest.cs): CaptureRestartsLevel()|
-|9-4|------------------|
+|9-4|[Manual Test ](https://github.com/taurheim/Fungi/wiki/Manual-Network-tests) 5.1|
 |9-5|------------------|
 |9-6|[MenuTests.cs](https://github.com/taurheim/Fungi/blob/master/Follicle%20Abduction/Assets/Tests/Editor/MenuTests.cs): LevelsInOrder()|
 |9-7|------------------|
@@ -79,10 +79,10 @@ Because the game is fully networked, many of the requirements and issues relate 
 |9-13|[PatrolTest.cs](https://github.com/taurheim/Fungi/blob/master/Follicle%20Abduction/Assets/Tests/PlayMode/PatrolTest.cs): CapturesTarget()|
 |9-14|------------------|
 |9-15|------------------|
-|9-16|------------------|
-|9-17|------------------|
-|9-18|------------------|
-|9-19|------------------|
+|9-16|[Manual Test ](https://github.com/taurheim/Fungi/wiki/Manual-Network-tests) 5.1|
+|9-17|[AlienTests.cs](https://github.com/taurheim/Fungi/blob/master/Follicle%20Abduction/Assets/Tests/Editor/AlienTests.cs): MoveTest()|
+|9-18|[NodeTests.cs](https://github.com/taurheim/Fungi/blob/master/Follicle%20Abduction/Assets/Tests/Editor/NodeTests.cs): UnlockNode(), UnlockNodeWithChildren()|
+|9-19|[NodeTests.cs](https://github.com/taurheim/Fungi/blob/master/Follicle%20Abduction/Assets/Tests/Editor/NodeTests.cs): CompleteNode(), CantCompleteLockedNode()|
 |9-20|------------------|
 |9-21|------------------|
 |9-22|------------------|
