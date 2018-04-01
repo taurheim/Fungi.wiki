@@ -34,3 +34,37 @@ Implements movement and animation for characters along a given path. Used for th
 
 ## Objects and Environment
 
+### ChangeScene.cs
+Changes scene on trigger. Used by the Teleporter prefab to allow for switching of levels.
+
+### ButtonPress.cs (& ButtonAnimation.cs)
+
+### DoorLogic.cs (& DoorAnimation)
+
+### SymbolMatchDoorPuzzle.cs
+
+### Float.cs
+
+### OnHoverHighlight.cs
+
+### Phone.cs
+
+### PhoneNode.cs
+
+### RadioNode.cs
+
+## Networking
+
+### CustomNetworkingHUD.cs
+
+### CustomNetworkManager.cs
+
+### LevelManager.cs
+
+### NetworkedObject.cs
+
+### NetworkedPlayer.cs
+
+### DemoCustomNetworkManager.ca
+
+### NetworkTestSphere.cs
