@@ -1,13 +1,12 @@
 # Implementation Roadmap
 
-An overview of the scripts in the project. Component/behaviour scripts are categorized by which assets they are primarily attached to, and Tests and Shaders are tacked onto the end.
+An overview of the scripts in the project. Component/behaviour scripts are categorized by which assets to which they are primarily attached.
 
 - Players
 - Nodes
 - NPCs
 - Objects and Environment
 - Networking
-
 
 ## Player Scripts
 
