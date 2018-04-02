@@ -93,12 +93,7 @@ Component of: Simple Button Door
 ### DoorAnimation.cs
 Encapsulated door animation, since the animations are various.
 
-Component of: Simple Button Door.
-
-### SymbolMatchDoorPuzzle.cs
-Logic for a specific puzzle that combines doors and buttons.
-
-Component of: Symbol Matching  Door
+Component of: Simple Button Door, Symbol Match Door Puzzle (asset in Level 3).
 
 ### Float.cs
 Makes an object float up and down. Currently used as a visual indication for pickup objects.
