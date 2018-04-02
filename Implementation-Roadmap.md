@@ -37,21 +37,29 @@ Implements movement and animation for characters along a given path. Used for th
 ### ChangeScene.cs
 Changes scene on trigger. Used by the Teleporter prefab to allow for switching of levels.
 
-### ButtonPress.cs (& ButtonAnimation.cs)
+### ButtonPress.cs
+Uses ray-casting to check and respond when the Human clicks on the button. Used to open doors and solve puzzles.
 
-### DoorLogic.cs (& DoorAnimation)
+### DoorLogic.cs
+Responsible for opening and closing doors. Ensures that the door is not interrupted when in the middle of opening or closing. Used for puzzles and exploring.
+
+### DoorAnimation.cs
+Encapsulated door animation, since it has a few different animations.
 
 ### SymbolMatchDoorPuzzle.cs
+Logic for a specific puzzle that combines doors and buttons.
 
 ### Float.cs
+Makes an object float up and down. Currently used as a visual indication for pickup objects.
 
 ### OnHoverHighlight.cs
-
-### Phone.cs
+Using ray-casting, checks when the object is hovered over by the Human player. On hover, it swaps the shader of the object with one that creates a coloured highlight on the object. Used as a visual indicator for interactive objects, such as buttons and teleporters.
 
 ### PhoneNode.cs
+A child of the Node.cs class. The extra functionality allows the Alien player to hack/ring the phone.
 
 ### RadioNode.cs
+A child of the Node.cs class. The extra functionality facilitates a challenge for Alien player, which is inputting the correct song into the radio to play music and distract guards with music they enjoy. This class in particular provides the input field for the Alien so that they are able to make a selection, and handles the logic of playing the song and, if it is correct, distracting the guards.
 
 ## Networking
 
