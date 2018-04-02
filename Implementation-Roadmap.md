@@ -1,16 +1,7 @@
 # Implementation Roadmap
 
-The Unity project is fairly straightforward in its overall structure. Here follows an overview of the folder and project structure:
-
-(insert some folder structure thing)
-
+The Unity project is fairly straightforward in its folder structure, since it is relatively flat. The most important aspects of our project to give an overview of are the prefabs and the scripts. 
 Following is an overview of the scripts in the project and indicate which prefabs/assets they are components of (if any).
-
-- Players
-- Nodes
-- NPCs
-- Objects and Environment
-- Networking
 
 ## Player Scripts
 
@@ -49,6 +40,11 @@ Implements movement and animation for characters along a given path. Used for th
 Component of: Human NPC filler
 
 ## Objects and Environment
+
+### MapObject.cs
+Icon objects are added to GameObjects on the "Minimap" layer to make them visible to the Alien player camera. This script identifies a GameObject as one that is indeed visible on the map, and toggles the visibility of the Icon depending on the locked/unlocked state of some nodes.
+
+Component of: HumanPlayer, various walls and environmental objects.
 
 ### ChangeScene.cs
 Changes scene on trigger.
