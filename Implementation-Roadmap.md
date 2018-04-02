@@ -61,6 +61,11 @@ A child of the Node.cs class. The extra functionality allows the Alien player to
 ### RadioNode.cs
 A child of the Node.cs class. The extra functionality facilitates a challenge for Alien player, which is inputting the correct song into the radio to play music and distract guards with music they enjoy. This class in particular provides the input field for the Alien so that they are able to make a selection, and handles the logic of playing the song and, if it is correct, distracting the guards.
 
+## Menus
+
+### IngameMenu.cs
+Toggles visibility of the ingame menu and provides pause, unpause, volume adjust, and return to main menu functionality.
+
 ## Networking
 
 ### CustomNetworkingHUD.cs
