@@ -5,7 +5,7 @@ Following is an overview of the scripts in the project and indicate which prefab
 
 ## Player Scripts
 
-### Alien.cs
+### AlienPlayer.cs
 Responsible for Alien player movement. Required to keep track of the Alien's current node location, read the player's input, and move them along to the next node in the direction indicated if possible.
 
 Component of: Alien Player
