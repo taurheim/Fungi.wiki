@@ -113,24 +113,26 @@ A component used to animate the camera in the main menu screens. Although the me
 ## Networking
 
 ### CustomNetworkingHUD.cs
-?
+Used in the demo networking scene. This script overrides some of the default networkinghud provided by unity to make it easier to debug in both server and client mode. The demo networking scene is used to debug any networking related issues in a sandbox without needing to run the full game where other bugs may interfere.
 
 ### CustomNetworkManager.cs
-We implemented our own network manager because...
-
-### NetworkedObject.cs
-A component used to create a common interface with the 
+We implemented our own network manager because the default unity networking manager is built for a very specific type of game - a multiplayer FPS with a "host" and many "clients" of the same type. Because of our unique requirements of a 2 player asymmetric game, we built our own NetworkManager to extend the existing functionality. For example, instead of spawning identical player objects each time, the CustomNetworkManager knows about what role each player is playing as and will spawn them accordingly. This CustomNetworkManager is implemented to allow for either the human or the alien to be the host.
 
 ### NetworkedPlayer.cs
 NetworkedPlayer is what allows us to leverage Unity's built in networking. By default, Unity allows ONE object to be controlled by the player, and everything else is controlled by the server. This has a number of drawbacks, notably that if a player wants to control any objects in the world, the player object needs to be the one communicating with the server. As an example, if a player were to press a button that had its own functionality on press:
 LocalButton -> Player -> Server -> ServerButton -> LocalButton
 The other option would be for the player to notify the server whenever it wanted to do anything, which once again adds unnecessary complexity to the player class (each action requires a new method on the player script). To remedy this, we've developed our own messaging system that routes through the player. NetworkedPlayer acts as a hub for messages going client->server, where they are smartly passed off to the server version of the object to be executed. In this way, we can keep the networked code on each object rather than on the player.
 
+(Note that the original reason for this design is to prevent cheating by manipulating the game world on one client and broadcasting to other clients, as in a game like CS:GO. We however do not need to worry about cheating as the primary fun of our game is in solving challenges together - cheating would render the reward meaningless.)
+
+### NetworkedObject.cs
+As explained above, this script allows for a generic interface to network a game object, making it easy to silo code within the object that needs it, as opposed to adding bulky functionality to the player each time.
+
 ### DemoCustomNetworkManager.ca
 This script is used in the demo scene. The demo networking scene is used to debug any networking related issues in a sandbox without needing to run the full game where other bugs may interfere.
 
 ### NetworkTestSphere.cs
-An simple script used (and attached to a Sphere GameObject) used to test our networking functionality, and help debug when we make any changes
+An simple script used (and attached to a Sphere GameObject) used to test our networking functionality, and help debug when we make any changes.
 
 ## Other
 
