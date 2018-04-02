@@ -49,7 +49,7 @@ Component of: Human NPC filler
 ## Objects and Environment
 
 ### ChangeScene.cs
-Changes scene on trigger.
+Changes scene on trigger by calling on LevelManager.
 
 Component of: Teleporter
 
