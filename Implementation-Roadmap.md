@@ -83,7 +83,7 @@ Component of: Fuel Cell
 ### OnHoverHighlight.cs
 Using ray-casting, checks when the object is hovered over by the Human player. On hover, it swaps the shader of the object with one that creates a coloured highlight on the object. Used as a visual indicator for interactive objects.
 
-Component of: Button, Teleporter
+Component of: Button, Teleporter, Fuel Cell
 
 ### PhoneNode.cs
 A child of the Node.cs class. The extra functionality allows the Alien player to hack/ring the phone.
