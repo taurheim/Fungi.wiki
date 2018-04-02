@@ -15,7 +15,7 @@ Responsible for Human player capabilities, besides the movement that is already 
 
 Component of: Human Player
 
-## Node Scripts
+## Alien/Console View Scripts
 
 ### ConsoleManager.cs
 Holds information on the current state of the Alien's console. It provides an interface for selecting nodes, and is primarily needed to display appropriate node data based on which node is selected.
@@ -26,6 +26,11 @@ Component of: Console
 Responsible for everything else node related! Each node has one of these scripts, as such or through a child class. It keeps track of the hierarchy between itself and other nodes, draws the lines to represent the hierarchy, provides an interface for unlocking nodes, provides a generic action interface to be overrode by child classes, and more. It's needed to create most of the Alien gameplay.
 
 Component of: Node, Phone, Radio
+
+### MapObject.cs
+Icon objects are added to GameObjects on the "Minimap" layer to make them visible to the Alien player camera. This script identifies a GameObject as one that is indeed visible on the map, and toggles the visibility of the Icon depending on the locked/unlocked state of some nodes.
+
+Component of: HumanPlayer, various walls and environmental objects.
 
 ## NPC Scripts
 
@@ -40,11 +45,6 @@ Implements movement and animation for characters along a given path. Used for th
 Component of: Human NPC filler
 
 ## Objects and Environment
-
-### MapObject.cs
-Icon objects are added to GameObjects on the "Minimap" layer to make them visible to the Alien player camera. This script identifies a GameObject as one that is indeed visible on the map, and toggles the visibility of the Icon depending on the locked/unlocked state of some nodes.
-
-Component of: HumanPlayer, various walls and environmental objects.
 
 ### ChangeScene.cs
 Changes scene on trigger.
