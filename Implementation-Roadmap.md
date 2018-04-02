@@ -1,5 +1,9 @@
 # Implementation Roadmap
 
+The Unity project is fairly straightforward in its overall structure. Here follows an overview of the folder and project structure:
+
+(insert some folder structure thing)
+
 An overview of the scripts in the project. Component/behaviour scripts are categorized by which assets to which they are primarily attached.
 
 - Players
@@ -13,8 +17,12 @@ An overview of the scripts in the project. Component/behaviour scripts are categ
 ### Alien.cs
 Responsible for Alien player movement. Required to keep track of the Alien's current node location, read the player's input, and move them along to the next node in the direction indicated if possible.
 
+Component of:
+
 ### HumanPlayer.cs 
 Responsible for Human player capabilities, besides the movement that is already handled by Unity's FirstPersonController. This includes picking up objects, keeping track of pickups, and ensuring the player stays within bounds of the level.
+
+Component of:
 
 ## Node Scripts
 
