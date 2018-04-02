@@ -3,6 +3,8 @@
 The Unity project is fairly straightforward in its folder structure, since it is relatively flat. The most important aspects of our project to give an overview of are the prefabs and the scripts. 
 Following is an overview of the scripts in the project and indicate which prefabs/assets they are components of (if any).
 
+Although many scripts are components of only one prefab, we hope that we have written them to be reusable in case we want to add these behaviours to new features in our game, or to use them in other games.
+
 ## Player Scripts
 
 ### AlienPlayer.cs
