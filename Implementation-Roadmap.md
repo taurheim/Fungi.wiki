@@ -115,15 +115,24 @@ A component used to animate the camera in the main menu screens. Although the me
 ## Networking
 
 ### CustomNetworkingHUD.cs
+?
 
 ### CustomNetworkManager.cs
-
-### LevelManager.cs
+We implemented our own network manager because...
 
 ### NetworkedObject.cs
+A component used to create a common interface with the 
 
 ### NetworkedPlayer.cs
+?
 
 ### DemoCustomNetworkManager.ca
+?
 
 ### NetworkTestSphere.cs
+An simple script used (and attached to a Sphere GameObject) used to test our networking functionality, and help debug when we make any changes
+
+## Other
+
+### LevelManager.cs
+A level manager is needed to encapsulate the action of loading different scenes and containing references to all the scenes in the game. It also keeps track of which levels have been completed so far, and thus which are available.
